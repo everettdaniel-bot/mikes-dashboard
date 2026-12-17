@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:01:45.143Z",
+ "updated": "2026-12-17T19:41:53.148Z",
  "water": {
   "rhein": {
    "flow": 820.08,
@@ -15,10 +15,10 @@
  "news": {
   "bbc": [
    {
-    "title": "Analysis: Burnham's plan felt like the launch of a personal manifesto",
-    "summary": "The plan includes an eye-catching pledge to abolish the Lords but little detail on how powers will be devolved from Westminster.",
-    "link": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T13:23:16.000Z"
+    "title": "Watch: Will PM's 10-year plan build more council homes in England?",
+    "summary": "Prime Minister Andy Burnham has unveiled his 10-year plan, including a scheme to invest £60bn in social and affordable housing over the next decade.",
+    "link": "https://www.bbc.co.uk/news/videos/c6z0kkn8e8kmo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T18:48:11.000Z"
    },
    {
     "title": "What's in the prime minister's 10-year plan?",
@@ -27,28 +27,40 @@
     "time": "2026-12-17T14:24:29.000Z"
    },
    {
-    "title": "BBC presses PM following plan announcement",
-    "summary": "The prime minister announced a raft of plans his government aims to achieve within 10 years.",
-    "link": "https://www.bbc.co.uk/news/videos/cm20vv157qxeo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T13:16:22.000Z"
+    "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+    "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
+    "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T17:26:57.000Z"
    },
    {
-    "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-    "summary": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
-    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T14:19:13.000Z"
+    "title": "Does Andy Burnham's 10-year plan add up?",
+    "summary": "BBC Verify shows the government has laid out how will pay for parts of the plan - but major gaps remain.",
+    "link": "https://www.bbc.co.uk/news/articles/cwvg22nvemm7o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T17:14:37.000Z"
    },
    {
-    "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-    "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-    "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T14:04:59.000Z"
+    "title": "What is the House of Lords and how is Andy Burnham proposing to change it?",
+    "summary": "The unelected second chamber contains almost 800 members and would be reformed under the prime minister's 10-year plan.",
+    "link": "https://www.bbc.co.uk/news/articles/cw33gg677lxno?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T17:48:25.000Z"
    },
    {
-    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-    "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-    "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T14:03:48.000Z"
+    "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+    "summary": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
+    "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T18:26:09.000Z"
+   },
+   {
+    "title": "How MI5 stopped an Iran 'assassination' plot in London",
+    "summary": "Mostafa Sepahvand, 41, and Farhad Javadi Manesh, 46, were convicted of assisting Iran's Islamic Revolutionary Guard Corps in the UK.",
+    "link": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T18:28:09.000Z"
+   },
+   {
+    "title": "Medical experts submit new report to challenge Letby appeal evidence",
+    "summary": "The Criminal Cases Review Commission is examining Letby's application for an appeal against her convictions.",
+    "link": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T15:52:53.000Z"
    },
    {
     "title": "Flu warning ahead of Christmas parties",
@@ -57,34 +69,22 @@
     "time": "2026-12-17T13:38:04.000Z"
    },
    {
-    "title": "Avengers director tells fans to 'form your own opinions' following poor reviews",
-    "summary": "Joe Russo tells fans the hotly anticipated Avengers: Doomsday was not intended to be a \"safe movie\".",
-    "link": "https://www.bbc.co.uk/news/articles/cwj3kkrr60l1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T12:17:37.000Z"
+    "title": "Five countries first to receive cash from UN loss and damage climate fund",
+    "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+    "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T16:38:34.000Z"
    },
    {
-    "title": "Killer who kept woman's body in freezer jailed for at least 35 years",
-    "summary": "George Gordon killed Delia McInerney days before she was due to move to Portugal to start a new life.",
-    "link": "https://www.bbc.co.uk/news/articles/c3vg2x87ly7po?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T12:34:02.000Z"
+    "title": "Fiona Harvey denies antisemitic harassment of lawyer",
+    "summary": "Fiona Harvey has pleaded not guilty to racially and religiously motivated harrassment.",
+    "link": "https://www.bbc.co.uk/news/articles/c38x00rw0qvxo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T17:21:41.000Z"
    },
    {
-    "title": "BBC board discussing £150 licence fee plan as director general welcomes 'clarity'",
-    "summary": "The BBC's board meets amid a political row and some negative reaction to a plan for a new £150 fee.",
-    "link": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T13:22:47.000Z"
-   },
-   {
-    "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-    "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-    "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T13:27:38.000Z"
-   },
-   {
-    "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-    "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
-    "link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T12:55:51.000Z"
+    "title": "US population grows at lowest rate since records began, as more people leave than enter",
+    "summary": "New US Census Bureau data covers a 12-month period during which President Trump has carried out an immigration crackdown.",
+    "link": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T16:27:47.000Z"
    }
   ],
   "twenty": [
@@ -97,12 +97,12 @@
     "time": "2026-12-16T10:10:34.000Z"
    },
    {
-    "title": "Gigi Oeri on the FC Basel crisis: “The problem is not David Degen”",
-    "titleDe": "Gigi Oeri zur FC-Basel-Krise: «Das Problem ist nicht David Degen»",
+    "title": "Measles in Basel: The sick person was in three hospitals - authorities are looking for contact persons",
+    "titleDe": "Masern in Basel: Erkrankte Person war in drei Spitälern – Behörden suchen Kontaktpersonen",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeTNXUTFYaWx3dERyam1IRUlqNnpGc1puUTIyei1MOGhaaEVGTEtnNTFHeUFPSG1FNVpwaGhjbXpDQjJOX1BVSFZZQ3N3UjJCV3FwelhxNHNTWTVOblNlTUZSVzlzMFdPdzFmOHZWVnByX2dkb2dwYlVKbWtLT3JKTmxiMjRZbGxvS3RfemRCaGNkZEE1NFRBcHVfUDNUdWZDaC1KQ3VSUU5ldDlP?oc=5",
-    "time": "2026-12-14T18:46:12.000Z"
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcm11UXBIMURWSlpDM21JUlM1RVBWSlFFU3hkS2JrT040ZlNkejdoNFRmWWphWERPTXEwWjlLMHdMdF9saEZ2UW1DYk91eWtkWjR5YndfS29TYmpuc2pGNmxzeVp1OTJxLXB3d09GYkhURG1nSURGVEI2RXdxYjB4SFZPZklpUHh0T3ozQXZVOHZ1WEdTTVZmM1MyMm1uZndEM05lUklOTVZhYlVOMXdqMlF3?oc=5",
+    "time": "2026-12-17T09:09:21.000Z"
    },
    {
     "title": "Instead of an impersonal standard email: Basler Pharmacy surprises over 300 applicants",
@@ -129,20 +129,20 @@
     "time": "2026-12-15T07:46:51.000Z"
    },
    {
-    "title": "Basler (32) goes partially blind in one eye after Wegovy: What is known about the risk of weight loss injections",
-    "titleDe": "Baslerin (32) erblindet nach Wegovy teils auf einem Auge: Was zum Risiko von Abnehmspritzen bekannt ist",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMjdPcjhmTlhwdTdKbDU3ekRpaTUxQWNxM3JTLTdFUFBxaFR6eW93MGx0ak13Qnk5SW45RnlBckNlaXM5enVCTnhvc3hGSDl3aGRXMzUxeDZVNXFwMUV6YU9jcUQ1UmlVUzhPdjVsUXcxT3p4NENtblpMNkYzenZQT0VIc3NFX2FuTWdUVnVob2ZMTEs5SjhiWGVfaHRWZ3h6?oc=5",
-    "time": "2026-12-16T03:54:30.000Z"
-   },
-   {
     "title": "“I lost 25 kilos thanks to Wegovy – now I’m almost blind”",
     "titleDe": "«Ich nahm dank Wegovy 25 Kilo ab – jetzt bin ich fast blind»",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOWxTQjRjR0ZGbHVwdGUxcWNKZFAzV0VPS2RxeTQ2Q0dQTlhtU2Y0cXROUUNCaXdUYkNfUFJ4RDk1YVRrWnVCMG5FWTNVaDhobGJkcHE5cG9GaTA2V1hnZHgwVENMaUgzOWpxLWpfTWxfdXBWWTliNHM4LVpTM09kWlZaZU81eWhCR0hhcmxubUVvSmVVbThmNGxySm9lbVUtWlhmT1FPNA?oc=5",
     "time": "2026-12-16T03:54:23.000Z"
+   },
+   {
+    "title": "Basler (32) goes partially blind in one eye after Wegovy: What is known about the risk of weight loss injections",
+    "titleDe": "Baslerin (32) erblindet nach Wegovy teils auf einem Auge: Was zum Risiko von Abnehmspritzen bekannt ist",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMjdPcjhmTlhwdTdKbDU3ekRpaTUxQWNxM3JTLTdFUFBxaFR6eW93MGx0ak13Qnk5SW45RnlBckNlaXM5enVCTnhvc3hGSDl3aGRXMzUxeDZVNXFwMUV6YU9jcUQ1UmlVUzhPdjVsUXcxT3p4NENtblpMNkYzenZQT0VIc3NFX2FuTWdUVnVob2ZMTEs5SjhiWGVfaHRWZ3h6?oc=5",
+    "time": "2026-12-16T03:54:30.000Z"
    },
    {
     "title": "Aargau beats everyone: This is the canton with the freest citizens in Switzerland",
@@ -153,20 +153,20 @@
     "time": "2026-12-16T04:00:02.000Z"
    },
    {
+    "title": "“We will soon see the first failures of critical infrastructure”",
+    "titleDe": "«Werden bald erste Ausfälle kritischer Infrastruktur sehen»",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZFJxS2JFYzZCNGkzR195QUxHcldwck9ybXVTQ1JSLXkyMzRrcmlxUV8ydDg4elZuU0hyN0EtQjFVZ09Va2hNaHVyWkVaZVM0ckxSQ1EyclF1ZmV3anFCMGlSYUFGSVRuZlNmRlJUQVo0UnZYNFBjYi1EUm50ME5SaWhNTVpiMlBlZVBPNHpQT1VUUHJmUVVYbExadnpUYWhDM0IzMmRDQ0dfd0tYMTNSWG92VlhDYjg3?oc=5",
+    "time": "2026-12-17T14:59:21.000Z"
+   },
+   {
     "title": "Francine Jordi raps with stress and Jule X: “De Santa Claus brings vodka” brings the room to a boil",
     "titleDe": "Francine Jordi rappt mit Stress und Jule X: «De Samichlaus bringt Vodka» bringt den Saal zum Kochen",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUzF0d3lHSzFsMmp0ZGpxTzRoS0ZFeDFDdTNKOU44SXg4ak94bEk5bTlFQVMzVFQtcmJEN3ZGdGFuLTNuTk9GOUFhRzJBS0Y5LUVfMUZ3Qjdnc2pPNVZNSVJaT3ZqY3hmellLWTdFQUJ3M2ZPb0tDU01VRERxQWo3ZzJkUkFnaHAweTZPamN0MlEzTGFEazBTdVRIUUtnS3pJMklBQw?oc=5",
     "time": "2026-12-16T22:01:14.000Z"
-   },
-   {
-    "title": "Why do parents kill their children? A psychiatrist classifies the Steinach case",
-    "titleDe": "Warum töten Eltern ihre Kinder? Ein Psychiater ordnet nach dem Fall Steinach ein",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNG1wV0I5d3l3MjVITUpZcjI3a2NNWGJjQnpVUUY2MF9Jc3BGMmpnTVhwYXJrMDBnUEJpWU9WVG1XSzhUbExqSUVsOHZXa0hEU2pXS0JyRnVzMWRnalI5b0t0Z2JhMlc3WGFfVXhQSkh5cjZ1OTZGdkZUbExpNU14ZHh1WS1idGhrQkFuRmRtX0lfWFE2c1EzMGxjREpyNDZYc1Y4?oc=5",
-    "time": "2026-12-15T10:21:13.000Z"
    }
   ]
  },
@@ -184,7 +184,7 @@
     "time": "2026-12-17T10:52:11.000Z"
    },
    {
-    "title": "Smith poised to join Hearn's expanding rugby stable",
+    "title": "Smith joins Hearn's expanding rugby stable",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-17T13:17:33.000Z"
    },
@@ -194,49 +194,54 @@
     "time": "2026-12-17T12:34:27.000Z"
    },
    {
+    "title": "Burke signs new Saracens contract",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c65y11pdqxngo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T17:42:16.000Z"
+   },
+   {
+    "title": "Harlequins bring in three internationals",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cq0mddl3l10ro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T15:24:55.000Z"
+   },
+   {
+    "title": "Baloucoune returns as provinces name URC line-ups",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cqy7rrpkdrr8o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T14:32:22.000Z"
+   },
+   {
     "title": "Welsh teams 'not a serious option' to join Prem",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-16T18:28:51.000Z"
-   },
-   {
-    "title": "RFU warns Cleall for verbally abusing ex-England team-mate",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6p3eg0vp870o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T12:51:29.000Z"
-   },
-   {
-    "title": "Thomas signs new Cardiff deal and targets Wales recall",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmwy4dyw15zwo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T19:30:11.000Z"
-   },
-   {
-    "title": "Cowan-Dickie signs new Sale Sharks contract",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cq074x8jdy3no?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T11:16:54.000Z"
    }
   ]
  },
  "cricket": {
   "live": [
    {
-    "title": "South Africa v England 310/8 *",
+    "title": "South Africa v England 342/9 *",
     "link": "https://www.cricinfo.com/ci/engine/match/1525671.html?CMP=OTC-RSS"
    }
   ],
   "headlines": [
+   {
+    "title": "How debutant Tribe seized the day in the Bullring",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T19:32:40.000Z"
+   },
+   {
+    "title": "Nortje derails England's solid start to Fleming era",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T15:43:03.000Z"
+   },
    {
     "title": "Talksport apologises for Nicholas' suicide remark",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-17T13:17:53.000Z"
    },
    {
-    "title": "Who is England's new batter Asa Tribe?",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/crn4kkjgej1xo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T10:50:41.000Z"
-   },
-   {
-    "title": "Smith out of first Test with illness, Tribe debuts",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/c83vggwg2x9ro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T07:11:59.000Z"
+    "title": "Nortje nicks England wickets in Proteas fightback",
+    "link": "https://www.bbc.co.uk/sounds/play/p0pttywr?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T17:27:00.000Z"
    },
    {
     "title": "Two brothers, two international 50s, one proud dad",
@@ -244,9 +249,9 @@
     "time": "2026-12-17T14:59:17.000Z"
    },
    {
-    "title": "After slow revolution, England run the Bullring",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2j6j0mnzgo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T17:30:54.000Z"
+    "title": "Smith out of first Test with illness, Tribe debuts",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/c83vggwg2x9ro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T07:11:59.000Z"
    },
    {
     "title": "Baker becomes IPL's most expensive England player & Stokes returns",
@@ -257,17 +262,12 @@
     "title": "Batter McKinney ruled out of England tour",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-16T15:26:19.000Z"
-   },
-   {
-    "title": "Root 'grateful' for grandfather's influence",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-15T17:43:09.000Z"
    }
   ]
  },
  "fresh": {
   "bbc": true,
-  "twenty": false,
+  "twenty": true,
   "rhein": true,
   "thunersee": true,
   "rugby": false,
