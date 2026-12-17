@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:41:53.148Z",
+ "updated": "2026-12-17T23:35:11.107Z",
  "water": {
   "rhein": {
    "flow": 820.08,
@@ -15,34 +15,22 @@
  "news": {
   "bbc": [
    {
-    "title": "Watch: Will PM's 10-year plan build more council homes in England?",
-    "summary": "Prime Minister Andy Burnham has unveiled his 10-year plan, including a scheme to invest £60bn in social and affordable housing over the next decade.",
-    "link": "https://www.bbc.co.uk/news/videos/c6z0kkn8e8kmo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T18:48:11.000Z"
+    "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+    "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+    "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T20:47:12.000Z"
    },
    {
-    "title": "What's in the prime minister's 10-year plan?",
+    "title": "What's in the prime minister's plan?",
     "summary": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
     "link": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-17T14:24:29.000Z"
    },
    {
-    "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-    "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
-    "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T17:26:57.000Z"
-   },
-   {
-    "title": "Does Andy Burnham's 10-year plan add up?",
-    "summary": "BBC Verify shows the government has laid out how will pay for parts of the plan - but major gaps remain.",
-    "link": "https://www.bbc.co.uk/news/articles/cwvg22nvemm7o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T17:14:37.000Z"
-   },
-   {
-    "title": "What is the House of Lords and how is Andy Burnham proposing to change it?",
-    "summary": "The unelected second chamber contains almost 800 members and would be reformed under the prime minister's 10-year plan.",
-    "link": "https://www.bbc.co.uk/news/articles/cw33gg677lxno?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T17:48:25.000Z"
+    "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+    "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+    "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T22:21:37.000Z"
    },
    {
     "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
@@ -81,10 +69,22 @@
     "time": "2026-12-17T17:21:41.000Z"
    },
    {
-    "title": "US population grows at lowest rate since records began, as more people leave than enter",
-    "summary": "New US Census Bureau data covers a 12-month period during which President Trump has carried out an immigration crackdown.",
-    "link": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T16:27:47.000Z"
+    "title": "Medics viewed tiger attack victim's body without permission, inquest told",
+    "summary": "William Chapman, 24, was killed after climbing into a tiger enclosure at Yorkshire Wildlife Park.",
+    "link": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T20:27:27.000Z"
+   },
+   {
+    "title": "Sicily to offer €500 a month to stop young people leaving",
+    "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+    "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T15:54:00.000Z"
+   },
+   {
+    "title": "British equestrian stars 'blindsided' by Brisbane 2032 decision",
+    "summary": "British equestrian stars tell BBC Sport they are \"worried\" that the sport's disciplines have missed out on an automatic spot at the Brisbane 2032 Olympics.",
+    "link": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T19:25:59.000Z"
    }
   ],
   "twenty": [
@@ -103,6 +103,14 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcm11UXBIMURWSlpDM21JUlM1RVBWSlFFU3hkS2JrT040ZlNkejdoNFRmWWphWERPTXEwWjlLMHdMdF9saEZ2UW1DYk91eWtkWjR5YndfS29TYmpuc2pGNmxzeVp1OTJxLXB3d09GYkhURG1nSURGVEI2RXdxYjB4SFZPZklpUHh0T3ozQXZVOHZ1WEdTTVZmM1MyMm1uZndEM05lUklOTVZhYlVOMXdqMlF3?oc=5",
     "time": "2026-12-17T09:09:21.000Z"
+   },
+   {
+    "title": "Basel - Zurich in the live ticker: All goals & highlights",
+    "titleDe": "Basel - Zürich im Liveticker: Alle Tore & Highlights",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMEY0VGptcWc3VF9yMXVRNE56dWp0eFZzeHVLQVV6Z3ozTkFiY0lkYzlEUG52V2o3MzY5ekxDQkhxVHJkUTU2Rk4wSFR6MU13X0FLbWJaOEVnYTVTdkpzNG9QRHF4a081em1sU2h5VjBpcEFoM0FSS3h2dkVXNVdyTm9VSS1MMUt0Wm0yQVZVaFpBTVRmbnhfcDVjSTVWdw?oc=5",
+    "time": "2026-12-17T23:01:56.000Z"
    },
    {
     "title": "Instead of an impersonal standard email: Basler Pharmacy surprises over 300 applicants",
@@ -129,20 +137,20 @@
     "time": "2026-12-15T07:46:51.000Z"
    },
    {
-    "title": "“I lost 25 kilos thanks to Wegovy – now I’m almost blind”",
-    "titleDe": "«Ich nahm dank Wegovy 25 Kilo ab – jetzt bin ich fast blind»",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOWxTQjRjR0ZGbHVwdGUxcWNKZFAzV0VPS2RxeTQ2Q0dQTlhtU2Y0cXROUUNCaXdUYkNfUFJ4RDk1YVRrWnVCMG5FWTNVaDhobGJkcHE5cG9GaTA2V1hnZHgwVENMaUgzOWpxLWpfTWxfdXBWWTliNHM4LVpTM09kWlZaZU81eWhCR0hhcmxubUVvSmVVbThmNGxySm9lbVUtWlhmT1FPNA?oc=5",
-    "time": "2026-12-16T03:54:23.000Z"
-   },
-   {
     "title": "Basler (32) goes partially blind in one eye after Wegovy: What is known about the risk of weight loss injections",
     "titleDe": "Baslerin (32) erblindet nach Wegovy teils auf einem Auge: Was zum Risiko von Abnehmspritzen bekannt ist",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMjdPcjhmTlhwdTdKbDU3ekRpaTUxQWNxM3JTLTdFUFBxaFR6eW93MGx0ak13Qnk5SW45RnlBckNlaXM5enVCTnhvc3hGSDl3aGRXMzUxeDZVNXFwMUV6YU9jcUQ1UmlVUzhPdjVsUXcxT3p4NENtblpMNkYzenZQT0VIc3NFX2FuTWdUVnVob2ZMTEs5SjhiWGVfaHRWZ3h6?oc=5",
     "time": "2026-12-16T03:54:30.000Z"
+   },
+   {
+    "title": "“I lost 25 kilos thanks to Wegovy – now I’m almost blind”",
+    "titleDe": "«Ich nahm dank Wegovy 25 Kilo ab – jetzt bin ich fast blind»",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOWxTQjRjR0ZGbHVwdGUxcWNKZFAzV0VPS2RxeTQ2Q0dQTlhtU2Y0cXROUUNCaXdUYkNfUFJ4RDk1YVRrWnVCMG5FWTNVaDhobGJkcHE5cG9GaTA2V1hnZHgwVENMaUgzOWpxLWpfTWxfdXBWWTliNHM4LVpTM09kWlZaZU81eWhCR0hhcmxubUVvSmVVbThmNGxySm9lbVUtWlhmT1FPNA?oc=5",
+    "time": "2026-12-16T03:54:23.000Z"
    },
    {
     "title": "Aargau beats everyone: This is the canton with the freest citizens in Switzerland",
@@ -159,14 +167,6 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZFJxS2JFYzZCNGkzR195QUxHcldwck9ybXVTQ1JSLXkyMzRrcmlxUV8ydDg4elZuU0hyN0EtQjFVZ09Va2hNaHVyWkVaZVM0ckxSQ1EyclF1ZmV3anFCMGlSYUFGSVRuZlNmRlJUQVo0UnZYNFBjYi1EUm50ME5SaWhNTVpiMlBlZVBPNHpQT1VUUHJmUVVYbExadnpUYWhDM0IzMmRDQ0dfd0tYMTNSWG92VlhDYjg3?oc=5",
     "time": "2026-12-17T14:59:21.000Z"
-   },
-   {
-    "title": "Francine Jordi raps with stress and Jule X: “De Santa Claus brings vodka” brings the room to a boil",
-    "titleDe": "Francine Jordi rappt mit Stress und Jule X: «De Samichlaus bringt Vodka» bringt den Saal zum Kochen",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUzF0d3lHSzFsMmp0ZGpxTzRoS0ZFeDFDdTNKOU44SXg4ak94bEk5bTlFQVMzVFQtcmJEN3ZGdGFuLTNuTk9GOUFhRzJBS0Y5LUVfMUZ3Qjdnc2pPNVZNSVJaT3ZqY3hmellLWTdFQUJ3M2ZPb0tDU01VRERxQWo3ZzJkUkFnaHAweTZPamN0MlEzTGFEazBTdVRIUUtnS3pJMklBQw?oc=5",
-    "time": "2026-12-16T22:01:14.000Z"
    }
   ]
  },
@@ -234,9 +234,9 @@
     "time": "2026-12-17T15:43:03.000Z"
    },
    {
-    "title": "Talksport apologises for Nicholas' suicide remark",
+    "title": "Talksport commentator Nicholas apologises for suicide remark",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T13:17:53.000Z"
+    "time": "2026-12-17T22:05:43.000Z"
    },
    {
     "title": "Nortje nicks England wickets in Proteas fightback",
@@ -268,8 +268,8 @@
  "fresh": {
   "bbc": true,
   "twenty": true,
-  "rhein": true,
-  "thunersee": true,
+  "rhein": false,
+  "thunersee": false,
   "rugby": false,
   "cricket": true
  }
