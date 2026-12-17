@@ -1,90 +1,90 @@
 {
- "updated": "2026-12-17T07:45:35.203Z",
+ "updated": "2026-12-17T15:01:45.143Z",
  "water": {
   "rhein": {
-   "flow": 779.58,
+   "flow": 820.08,
    "temp": null,
-   "time": "2026-12-17T07:30:00.000Z"
+   "time": "2026-12-17T12:20:00.000Z"
   },
   "thunersee": {
-   "temp": 8.4,
+   "temp": 8.5,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-17T07:30:00.000Z"
+   "time": "2026-12-17T12:20:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
-    "title": "UK had its warmest year in 2026, Met Office says data will show",
-    "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
-    "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T00:51:09.000Z"
+    "title": "Analysis: Burnham's plan felt like the launch of a personal manifesto",
+    "summary": "The plan includes an eye-catching pledge to abolish the Lords but little detail on how powers will be devolved from Westminster.",
+    "link": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T13:23:16.000Z"
    },
    {
-    "title": "Trump vetoes Epstein files bill minutes before deadline",
-    "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
-    "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T07:32:21.000Z"
+    "title": "What's in the prime minister's 10-year plan?",
+    "summary": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
+    "link": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T14:24:29.000Z"
    },
    {
-    "title": "Britain's tap water is overwhelmingly safe. So why are some people worried?",
-    "summary": "Concerns about tap water are believed to be fuelling Britain's thirst for bottled. Are they justified?",
-    "link": "https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T01:02:16.000Z"
+    "title": "BBC presses PM following plan announcement",
+    "summary": "The prime minister announced a raft of plans his government aims to achieve within 10 years.",
+    "link": "https://www.bbc.co.uk/news/videos/cm20vv157qxeo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T13:16:22.000Z"
    },
    {
-    "title": "Interest rate vote on knife-edge ahead of decision",
-    "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+    "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+    "summary": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
     "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T00:07:29.000Z"
+    "time": "2026-12-17T14:19:13.000Z"
    },
    {
-    "title": "Miscarriage of justice victims deserve payouts for failings, report urges",
-    "summary": "Wrongly convicted people have faced an almost impossible test by having to prove their innocence in order to get a payout, the Law Commission says.",
-    "link": "https://www.bbc.co.uk/news/articles/ck868z8017p6o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T07:12:47.000Z"
+    "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+    "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+    "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T14:04:59.000Z"
    },
    {
-    "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
-    "summary": "The first two episodes of the new Harry Potter adaptation are being released on Christmas Day.",
-    "link": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T19:41:08.000Z"
+    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+    "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+    "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T14:03:48.000Z"
    },
    {
-    "title": "New BBC £150 licence fee plan for every household set out by culture secretary",
-    "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
-    "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T21:27:42.000Z"
+    "title": "Flu warning ahead of Christmas parties",
+    "summary": "Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned.",
+    "link": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T13:38:04.000Z"
    },
    {
-    "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-    "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
-    "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T00:59:09.000Z"
+    "title": "Avengers director tells fans to 'form your own opinions' following poor reviews",
+    "summary": "Joe Russo tells fans the hotly anticipated Avengers: Doomsday was not intended to be a \"safe movie\".",
+    "link": "https://www.bbc.co.uk/news/articles/cwj3kkrr60l1o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T12:17:37.000Z"
    },
    {
-    "title": "Nvidia boss Huang admitted more sexual encounters to US Congress",
-    "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-    "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T00:18:13.000Z"
+    "title": "Killer who kept woman's body in freezer jailed for at least 35 years",
+    "summary": "George Gordon killed Delia McInerney days before she was due to move to Portugal to start a new life.",
+    "link": "https://www.bbc.co.uk/news/articles/c3vg2x87ly7po?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T12:34:02.000Z"
    },
    {
-    "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-    "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-    "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T05:13:55.000Z"
+    "title": "BBC board discussing £150 licence fee plan as director general welcomes 'clarity'",
+    "summary": "The BBC's board meets amid a political row and some negative reaction to a plan for a new £150 fee.",
+    "link": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T13:22:47.000Z"
    },
    {
-    "title": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
-    "summary": "O negative, B negative and Ro blood types are in short supply with officials urging donors to book appointments.",
-    "link": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T03:09:13.000Z"
+    "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+    "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+    "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T13:27:38.000Z"
    },
    {
-    "title": "How much money will the BBC get from the new licence fee?",
-    "summary": "BBC Verify looks at how the government's proposed new system to fund the BBC, will impact the BBC’s income.",
-    "link": "https://www.bbc.co.uk/news/videos/cv62pypr4wryo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T17:30:17.000Z"
+    "title": "Teacher fined for taping children's mouths in Swedish preschool class",
+    "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
+    "link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T12:55:51.000Z"
    }
   ],
   "twenty": [
@@ -174,9 +174,24 @@
   "matches": [],
   "headlines": [
    {
+    "title": "Wade resumes record chase as Newcastle host Bath",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvy0erd79713o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T12:51:16.000Z"
+   },
+   {
     "title": "Allianz Stadium to stage more events to boost revenue",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T07:43:18.000Z"
+    "time": "2026-12-17T10:52:11.000Z"
+   },
+   {
+    "title": "Smith poised to join Hearn's expanding rugby stable",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T13:17:33.000Z"
+   },
+   {
+    "title": "Dragons aim to secure new deal for Wales lock Carter",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c90k60m5165zo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T12:34:27.000Z"
    },
    {
     "title": "Welsh teams 'not a serious option' to join Prem",
@@ -197,36 +212,36 @@
     "title": "Cowan-Dickie signs new Sale Sharks contract",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cq074x8jdy3no?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-16T11:16:54.000Z"
-   },
-   {
-    "title": "How unfinished business brought globe-trotting Stooke to Tigers",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6n83drpr88no?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T08:21:53.000Z"
-   },
-   {
-    "title": "Northampton prop Kundiona signs new deal",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6ly5kq3345wo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T13:42:19.000Z"
-   },
-   {
-    "title": "Inside Dragons: Welsh rugby's great contradiction",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cr3eglljlvkdo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T16:17:42.000Z"
    }
   ]
  },
  "cricket": {
   "live": [
    {
-    "title": "South Africa v England",
+    "title": "South Africa v England 310/8 *",
     "link": "https://www.cricinfo.com/ci/engine/match/1525671.html?CMP=OTC-RSS"
    }
   ],
   "headlines": [
    {
+    "title": "Talksport apologises for Nicholas' suicide remark",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T13:17:53.000Z"
+   },
+   {
+    "title": "Who is England's new batter Asa Tribe?",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/crn4kkjgej1xo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T10:50:41.000Z"
+   },
+   {
     "title": "Smith out of first Test with illness, Tribe debuts",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/c83vggwg2x9ro?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-17T07:11:59.000Z"
+   },
+   {
+    "title": "Two brothers, two international 50s, one proud dad",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cq0l33kpxejlo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T14:59:17.000Z"
    },
    {
     "title": "After slow revolution, England run the Bullring",
@@ -234,40 +249,25 @@
     "time": "2026-12-16T17:30:54.000Z"
    },
    {
-    "title": "Batter McKinney ruled out of England tour",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T15:26:19.000Z"
-   },
-   {
     "title": "Baker becomes IPL's most expensive England player & Stokes returns",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-16T09:14:47.000Z"
    },
    {
+    "title": "Batter McKinney ruled out of England tour",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-16T15:26:19.000Z"
+   },
+   {
     "title": "Root 'grateful' for grandfather's influence",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-15T17:43:09.000Z"
-   },
-   {
-    "title": "PSL's big-money offers have 'rocked foundations' - Fleming",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-15T12:06:46.000Z"
-   },
-   {
-    "title": "Battles England must win to have any chance of beating SA",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-14T07:32:21.000Z"
-   },
-   {
-    "title": "Ex-England batter Trott appointed Bangladesh coach",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cwx2e8lkk5v2o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-15T08:15:45.000Z"
    }
   ]
  },
  "fresh": {
   "bbc": true,
-  "twenty": true,
+  "twenty": false,
   "rhein": true,
   "thunersee": true,
   "rugby": false,
