@@ -1,24 +1,30 @@
 {
- "updated": "2026-12-16T20:15:28.734Z",
+ "updated": "2026-12-17T01:35:29.177Z",
  "water": {
   "rhein": {
-   "flow": 796,
+   "flow": 758.57,
    "temp": null,
-   "time": "2026-12-16T20:15:28.734Z"
+   "time": "2026-12-17T01:20:00.000Z"
   },
   "thunersee": {
-   "temp": 8.5,
+   "temp": 8.4,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-16T10:50:00.000Z"
+   "time": "2026-12-17T01:20:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
+    "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+    "summary": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+    "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-16T22:31:12.000Z"
+   },
+   {
     "title": "New BBC licence fee plan for every household set out by culture secretary",
     "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
     "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T20:13:46.000Z"
+    "time": "2026-12-16T21:27:42.000Z"
    },
    {
     "title": "What does the new BBC funding plan mean for you?",
@@ -27,28 +33,40 @@
     "time": "2026-12-16T16:00:47.000Z"
    },
    {
-    "title": "Man who plotted terror attacks jailed for 20 years",
-    "summary": "Ilyas Akhtar's preparations had \"reached an advanced stage and were near completion\", a court hears.",
-    "link": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T18:44:57.000Z"
+    "title": "2026 will be warmest year ever for UK, Met Office says",
+    "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
+    "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T00:51:09.000Z"
    },
    {
-    "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
-    "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T19:24:43.000Z"
+    "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+    "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+    "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T00:59:09.000Z"
    },
    {
-    "title": "Tommy Robinson given suspended jail sentence for harassing journalists",
-    "summary": "Robinson used \"bully-boy, intimidatory tactics\" to frighten reporters Andrew Young and Jacob Dirnhuber.",
-    "link": "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T16:56:12.000Z"
+    "title": "Britain's tap water is overwhelmingly safe. So why are some people worried?",
+    "summary": "Concerns about tap water are believed to be fuelling Britain's thirst for bottled. Are they justified?",
+    "link": "https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T01:02:16.000Z"
    },
    {
-    "title": "Banksy reveals he's behind smiley yellow balloon artwork in Wales",
-    "summary": "The artwork, which Banksy has named \"the office party\", has appeared in Skinner Street in Newport.",
-    "link": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T15:33:19.000Z"
+    "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+    "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+    "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T00:18:13.000Z"
+   },
+   {
+    "title": "Miscarriage of justice victims deserve payouts for failings, report urges",
+    "summary": "Wrongly convicted people have faced an almost impossible test by having to prove their innocence in order to get a payout, the Law Commission says.",
+    "link": "https://www.bbc.co.uk/news/articles/ck868z8017p6o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T01:09:39.000Z"
+   },
+   {
+    "title": "Interest rate vote on knife-edge ahead of decision",
+    "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T00:07:29.000Z"
    },
    {
     "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
@@ -57,37 +75,27 @@
     "time": "2026-12-16T19:41:08.000Z"
    },
    {
-    "title": "Landlords who fail to fix properties face fast-track seizure",
-    "summary": "Fast-track compulsory purchase orders will form part of Andy Burnham's 10-year plan, due to be published on Thursday.",
-    "link": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T14:34:08.000Z"
+    "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+    "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T01:00:52.000Z"
    },
    {
-    "title": "Ex-MP guilty of sexually assaulting woman",
-    "summary": "Conor McGinn, 42, kissed and groped the woman at the Arts Theatre Club in Soho, London in 2022.",
-    "link": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T17:53:35.000Z"
-   },
-   {
-    "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-    "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-    "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T09:11:30.000Z"
-   },
-   {
-    "title": "Travelodge criticised for ending bookings for rough sleepers",
-    "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
-    "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T14:12:01.000Z"
-   },
-   {
-    "title": "How much money will the BBC get from the new licence fee?",
-    "summary": "BBC Verify looks at how the government's proposed new system to fund the BBC, will impact the BBC’s income.",
-    "link": "https://www.bbc.co.uk/news/videos/cv62pypr4wryo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T17:30:17.000Z"
+    "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+    "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+    "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-16T21:15:58.000Z"
    }
   ],
   "twenty": [
+   {
+    "title": "“The store is doing well” – but this local denner is still closing",
+    "titleDe": "«Der Laden läuft gut» – trotzdem schliesst dieser Quartier-Denner",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSGliNXhsWnZnRzA0T0YweW4tUUtEeVJNZFQwQkZfREptT3BTODNWMG9kWmJ3SUJNNWNiaTdEYWF1N0pyck1tS0Q2cGNzNVpEMFczUUNXN2VyeUd3dTU1U0lIYjlreUNzVmk5Y0YtU0hScjRsd1BmbmdoTUJLTzJLMy1HY01nSE9YWUlQbWZNbHJ5OTRPLTU5Mi05bUJ6UzA?oc=5",
+    "time": "2026-12-16T10:10:34.000Z"
+   },
    {
     "title": "Gigi Oeri on the FC Basel crisis: “The problem is not David Degen”",
     "titleDe": "Gigi Oeri zur FC-Basel-Krise: «Das Problem ist nicht David Degen»",
@@ -105,20 +113,20 @@
     "time": "2026-12-15T16:06:14.000Z"
    },
    {
-    "title": "Frame, Zeidler, Weiler or Fink: Who will take over FC Basel after Jokanovic?",
-    "titleDe": "Rahmen, Zeidler, Weiler oder Fink: Wer übernimmt den FC Basel nach Jokanovic?",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN3lKNkkwQ2VYX2JaZnJGSjd2dUR0VlBiQkdUZDZTcmM3MGR4M2xCOXNiZE5WNzB1bmc2dkd4VVg1QzFFZUxIbDN3U2hmVEJHVTYzLXZHQ05lMmt5V2l0TEFxSGowTjdNMjB6ZnpxYUVaT3d0cE80S2xHVE9peHJXSGZIbTY3YkhMcUdkZ2xwN252cEJ5aE9reXExMGZkX2tfR3FXY1VhdG8yRWYzczlORm96eWMtRDhQ?oc=5",
-    "time": "2026-12-15T07:46:51.000Z"
-   },
-   {
     "title": "“Football God” returns: Oliver Kreuzer becomes the new sports director of FC Basel",
     "titleDe": "«Fussballgott» kehrt zurück: Oliver Kreuzer wird neuer Sportdirektor des FC Basel",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVjB0WUtPY2VUbmFJZUNMcHhQTkxQQmN4RXFNeXVBUXNUaER3VFR0Yno4enE0NkFaa21IY0hWY3JZclNHMFAxZms0RllJdVRydkg2WXRXT2x3OV9pLWFmS3M4Z3l3T0VtbklzWDlwZEludjRYNUxIQXRidHA4RVNXdURYNGE4X2FpLXFybDF6Z0hJSXBmQTZWUzFn?oc=5",
     "time": "2026-12-15T12:38:02.000Z"
+   },
+   {
+    "title": "Frame, Zeidler, Weiler or Fink: Who will take over FC Basel after Jokanovic?",
+    "titleDe": "Rahmen, Zeidler, Weiler oder Fink: Wer übernimmt den FC Basel nach Jokanovic?",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN3lKNkkwQ2VYX2JaZnJGSjd2dUR0VlBiQkdUZDZTcmM3MGR4M2xCOXNiZE5WNzB1bmc2dkd4VVg1QzFFZUxIbDN3U2hmVEJHVTYzLXZHQ05lMmt5V2l0TEFxSGowTjdNMjB6ZnpxYUVaT3d0cE80S2xHVE9peHJXSGZIbTY3YkhMcUdkZ2xwN252cEJ5aE9reXExMGZkX2tfR3FXY1VhdG8yRWYzczlORm96eWMtRDhQ?oc=5",
+    "time": "2026-12-15T07:46:51.000Z"
    },
    {
     "title": "“Degen has no idea” – the tree is ablaze at FCB",
@@ -145,14 +153,6 @@
     "time": "2026-12-16T03:54:23.000Z"
    },
    {
-    "title": "“The store is doing well” – but this local denner is still closing",
-    "titleDe": "«Der Laden läuft gut» – trotzdem schliesst dieser Quartier-Denner",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSGliNXhsWnZnRzA0T0YweW4tUUtEeVJNZFQwQkZfREptT3BTODNWMG9kWmJ3SUJNNWNiaTdEYWF1N0pyck1tS0Q2cGNzNVpEMFczUUNXN2VyeUd3dTU1U0lIYjlreUNzVmk5Y0YtU0hScjRsd1BmbmdoTUJLTzJLMy1HY01nSE9YWUlQbWZNbHJ5OTRPLTU5Mi05bUJ6UzA?oc=5",
-    "time": "2026-12-16T10:10:34.000Z"
-   },
-   {
     "title": "Aargau beats everyone: This is the canton with the freest citizens in Switzerland",
     "titleDe": "Aargau schlägt alle: Das ist der Kanton mit den freiesten Bürgern der Schweiz",
     "translated": true,
@@ -161,12 +161,12 @@
     "time": "2026-12-16T04:00:02.000Z"
    },
    {
-    "title": "Why do parents kill their children? A psychiatrist classifies the Steinach case",
-    "titleDe": "Warum töten Eltern ihre Kinder? Ein Psychiater ordnet nach dem Fall Steinach ein",
+    "title": "Francine Jordi raps with stress and Jule X: “De Santa Claus brings vodka” brings the room to a boil",
+    "titleDe": "Francine Jordi rappt mit Stress und Jule X: «De Samichlaus bringt Vodka» bringt den Saal zum Kochen",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNG1wV0I5d3l3MjVITUpZcjI3a2NNWGJjQnpVUUY2MF9Jc3BGMmpnTVhwYXJrMDBnUEJpWU9WVG1XSzhUbExqSUVsOHZXa0hEU2pXS0JyRnVzMWRnalI5b0t0Z2JhMlc3WGFfVXhQSkh5cjZ1OTZGdkZUbExpNU14ZHh1WS1idGhrQkFuRmRtX0lfWFE2c1EzMGxjREpyNDZYc1Y4?oc=5",
-    "time": "2026-12-15T10:21:13.000Z"
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUzF0d3lHSzFsMmp0ZGpxTzRoS0ZFeDFDdTNKOU44SXg4ak94bEk5bTlFQVMzVFQtcmJEN3ZGdGFuLTNuTk9GOUFhRzJBS0Y5LUVfMUZ3Qjdnc2pPNVZNSVJaT3ZqY3hmellLWTdFQUJ3M2ZPb0tDU01VRERxQWo3ZzJkUkFnaHAweTZPamN0MlEzTGFEazBTdVRIUUtnS3pJMklBQw?oc=5",
+    "time": "2026-12-16T22:01:14.000Z"
    }
   ]
  },
@@ -216,7 +216,12 @@
   ]
  },
  "cricket": {
-  "live": [],
+  "live": [
+   {
+    "title": "South Africa v England",
+    "link": "https://www.cricinfo.com/ci/engine/match/1525671.html?CMP=OTC-RSS"
+   }
+  ],
   "headlines": [
    {
     "title": "After slow revolution, England run the Bullring",
@@ -239,14 +244,14 @@
     "time": "2026-12-15T17:43:09.000Z"
    },
    {
-    "title": "PSL's big-money offers have 'rocked foundations' - Fleming",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-15T12:06:46.000Z"
-   },
-   {
     "title": "Battles England must win to have any chance of beating SA",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-14T07:32:21.000Z"
+   },
+   {
+    "title": "PSL's big-money offers have 'rocked foundations' - Fleming",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-15T12:06:46.000Z"
    },
    {
     "title": "Ex-England batter Trott appointed Bangladesh coach",
@@ -254,9 +259,9 @@
     "time": "2026-12-15T08:15:45.000Z"
    },
    {
-    "title": "Carse recalled and in contention for first Test",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-14T13:55:25.000Z"
+    "title": "Afghan players may be barred from English cricket",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-14T14:28:57.000Z"
    }
   ]
  },
@@ -264,7 +269,7 @@
   "bbc": true,
   "twenty": true,
   "rhein": true,
-  "thunersee": false,
+  "thunersee": true,
   "rugby": false,
   "cricket": true
  }
