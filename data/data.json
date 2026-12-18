@@ -1,36 +1,30 @@
 {
- "updated": "2026-12-18T02:43:01.493Z",
+ "updated": "2026-12-18T09:26:59.008Z",
  "water": {
   "rhein": {
-   "flow": 820.08,
+   "flow": 749.74,
    "temp": null,
-   "time": "2026-12-17T12:20:00.000Z"
+   "time": "2026-12-18T09:10:00.000Z"
   },
   "thunersee": {
-   "temp": 8.5,
+   "temp": 8.4,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-17T12:20:00.000Z"
+   "time": "2026-12-18T09:10:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
-    "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-    "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
-    "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T20:47:12.000Z"
+    "title": "Palace statement was 'reasonable', Burnham says",
+    "summary": "The prime minister says the statement released by Buckingham Palace following his announcement was \"very reasonable\".",
+    "link": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T08:37:28.000Z"
    },
    {
-    "title": "What's in the prime minister's plan?",
-    "summary": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
-    "link": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T14:24:29.000Z"
-   },
-   {
-    "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+    "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
     "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
     "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T23:57:19.000Z"
+    "time": "2026-12-18T05:44:39.000Z"
    },
    {
     "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
@@ -39,13 +33,13 @@
     "time": "2026-12-18T02:38:57.000Z"
    },
    {
-    "title": "How MI5 stopped an Iran 'assassination' plot in London",
-    "summary": "Mostafa Sepahvand, 41, and Farhad Javadi Manesh, 46, were convicted of assisting Iran's Islamic Revolutionary Guard Corps in the UK.",
-    "link": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T18:28:09.000Z"
+    "title": "Drivers risking lives for online views at illegal street races and car meets, police warn",
+    "summary": "Car meets where people take huge risks can have lethal consequences. The police say they must be stopped.",
+    "link": "https://www.bbc.co.uk/news/articles/cm8e08nerdz7o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T06:04:01.000Z"
    },
    {
-    "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+    "title": "How one AI tool is supercharging hacking",
     "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
     "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-18T00:32:48.000Z"
@@ -57,16 +51,28 @@
     "time": "2026-12-18T00:01:55.000Z"
    },
    {
-    "title": "Medical experts submit new report to challenge Letby appeal evidence",
-    "summary": "The Criminal Cases Review Commission is examining Letby's application for an appeal against her convictions.",
-    "link": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T15:52:53.000Z"
+    "title": "Grand Theft Auto VI release boosts UK retail sales",
+    "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+    "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T08:45:54.000Z"
    },
    {
-    "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
-    "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
-    "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T00:34:48.000Z"
+    "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+    "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
+    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T08:07:32.000Z"
+   },
+   {
+    "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+    "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+    "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T07:48:21.000Z"
+   },
+   {
+    "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
+    "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
+    "link": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T06:03:26.000Z"
    },
    {
     "title": "With one week to go will it be a white Christmas?",
@@ -75,16 +81,10 @@
     "time": "2026-12-18T00:37:14.000Z"
    },
    {
-    "title": "Medics viewed tiger attack victim's body without permission, inquest told",
-    "summary": "William Chapman, 24, was killed after climbing into a tiger enclosure at Yorkshire Wildlife Park.",
-    "link": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T20:27:27.000Z"
-   },
-   {
-    "title": "British equestrian stars 'blindsided' by Brisbane 2032 decision",
-    "summary": "British equestrian stars tell BBC Sport they are \"worried\" that the sport's disciplines have missed out on an automatic spot at the Brisbane 2032 Olympics.",
-    "link": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T19:25:59.000Z"
+    "title": "This year's whimsical Christmas trend is easy to create at home - here's how",
+    "summary": "Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's how you can create it.",
+    "link": "https://www.bbc.co.uk/news/articles/cjdx1py4dx2go?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T07:47:59.000Z"
    }
   ],
   "twenty": [
@@ -121,6 +121,14 @@
     "time": "2026-12-15T16:06:14.000Z"
    },
    {
+    "title": "Damaged again: Basel emergency call center will be out of service over the holidays",
+    "titleDe": "Schon wieder beschädigt: Basler Notrufsäule fällt über die Festtage aus",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcU9heTU2NGRib3JwTFlfOHR6R2cxRk5nVEJueWNZczk4QWhYZEpvMkZySXB0SEgzNUZZakVHZXdOYUNpODFKZlBRR1ZPMDNFMjdsYWxNaUlGeTRCUHFLd1ZFcVV1MXN3YjFTZFRLTTFlbFpIUTYwVVg4WnFiNktMdmtwakVoLTVtWFNaOGJHSGctUE5RUGVpU21uLTN6MHhJeFE?oc=5",
+    "time": "2026-12-15T13:56:29.000Z"
+   },
+   {
     "title": "“Football God” returns: Oliver Kreuzer becomes the new sports director of FC Basel",
     "titleDe": "«Fussballgott» kehrt zurück: Oliver Kreuzer wird neuer Sportdirektor des FC Basel",
     "translated": true,
@@ -129,12 +137,12 @@
     "time": "2026-12-15T12:38:02.000Z"
    },
    {
-    "title": "Frame, Zeidler, Weiler or Fink: Who will take over FC Basel after Jokanovic?",
-    "titleDe": "Rahmen, Zeidler, Weiler oder Fink: Wer übernimmt den FC Basel nach Jokanovic?",
+    "title": "Kanye West stands out with a Chüelig belt",
+    "titleDe": "Kanye West fällt mit einem Chüeligurt auf",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN3lKNkkwQ2VYX2JaZnJGSjd2dUR0VlBiQkdUZDZTcmM3MGR4M2xCOXNiZE5WNzB1bmc2dkd4VVg1QzFFZUxIbDN3U2hmVEJHVTYzLXZHQ05lMmt5V2l0TEFxSGowTjdNMjB6ZnpxYUVaT3d0cE80S2xHVE9peHJXSGZIbTY3YkhMcUdkZ2xwN252cEJ5aE9reXExMGZkX2tfR3FXY1VhdG8yRWYzczlORm96eWMtRDhQ?oc=5",
-    "time": "2026-12-15T07:46:51.000Z"
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWHI0dnJFQnZIRzNmbF9SaS1wRkdtNW9TZ2c3M2VqV0NMQVNHelBGY2s5blVwLUJmSEo2UWVsd3BnbzgyVnJaWmJzX3drQU96N3NGeHdQa0hQSGZJWmNpWnpxN0JRcGhic3ROWG8temVyV3BfTEVYbzZ5a2pya295Qm1LczU0VXZMQ3VwNGRtS25RTE5CMU8tVEpwVGVFRUprNlJWTUVUcUhueS1zWm1ZTWtnMmx5bUpfR25YXw?oc=5",
+    "time": "2026-12-18T03:52:52.000Z"
    },
    {
     "title": "Basler (32) goes partially blind in one eye after Wegovy: What is known about the risk of weight loss injections",
@@ -159,14 +167,6 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX2E2eHQ4QmJrQVJ1TzRJcFR6T2dFbzI1YkhSczFhLWVfZHdVOEMzUTY5Wmpic1Y2b2NhWVp6c0JYcjNyR05QLXhoTjVfN3ZtVXJoS0k4X0puNHd0X2VNZ0U4WV9fbkt3ZG51UU9kTGIySnlPbG9NVmJ0Um1NYzFGZjVBVGlYaEVNZ0htVFd5VDhYaWFiREgxTEpJUDNtZksyVFh3?oc=5",
     "time": "2026-12-16T04:00:02.000Z"
-   },
-   {
-    "title": "“We will soon see the first failures of critical infrastructure”",
-    "titleDe": "«Werden bald erste Ausfälle kritischer Infrastruktur sehen»",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZFJxS2JFYzZCNGkzR195QUxHcldwck9ybXVTQ1JSLXkyMzRrcmlxUV8ydDg4elZuU0hyN0EtQjFVZ09Va2hNaHVyWkVaZVM0ckxSQ1EyclF1ZmV3anFCMGlSYUFGSVRuZlNmRlJUQVo0UnZYNFBjYi1EUm50ME5SaWhNTVpiMlBlZVBPNHpQT1VUUHJmUVVYbExadnpUYWhDM0IzMmRDQ0dfd0tYMTNSWG92VlhDYjg3?oc=5",
-    "time": "2026-12-17T14:59:21.000Z"
    }
   ]
  },
@@ -218,7 +218,7 @@
  "cricket": {
   "live": [
    {
-    "title": "South Africa v England 342/9 *",
+    "title": "South Africa 29/3 * v England 372/10",
     "link": "https://www.cricinfo.com/ci/engine/match/1525671.html?CMP=OTC-RSS"
    }
   ],
@@ -259,9 +259,9 @@
     "time": "2026-12-16T09:14:47.000Z"
    },
    {
-    "title": "Batter McKinney ruled out of England tour",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-16T15:26:19.000Z"
+    "title": "Test Match Special Podcast",
+    "link": "https://www.bbc.co.uk/sounds/play/p0pr1bwj?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-02T13:08:00.000Z"
    }
   ]
  },
