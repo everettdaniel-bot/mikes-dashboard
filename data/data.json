@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:35:11.107Z",
+ "updated": "2026-12-18T02:43:01.493Z",
  "water": {
   "rhein": {
    "flow": 820.08,
@@ -30,13 +30,13 @@
     "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
     "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
     "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T22:21:37.000Z"
+    "time": "2026-12-17T23:57:19.000Z"
    },
    {
-    "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-    "summary": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
+    "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+    "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
     "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T18:26:09.000Z"
+    "time": "2026-12-18T02:38:57.000Z"
    },
    {
     "title": "How MI5 stopped an Iran 'assassination' plot in London",
@@ -45,40 +45,40 @@
     "time": "2026-12-17T18:28:09.000Z"
    },
    {
+    "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+    "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+    "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T00:32:48.000Z"
+   },
+   {
+    "title": "Why some cyclists run red lights - and what could stop them",
+    "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+    "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T00:01:55.000Z"
+   },
+   {
     "title": "Medical experts submit new report to challenge Letby appeal evidence",
     "summary": "The Criminal Cases Review Commission is examining Letby's application for an appeal against her convictions.",
     "link": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-17T15:52:53.000Z"
    },
    {
-    "title": "Flu warning ahead of Christmas parties",
-    "summary": "Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned.",
-    "link": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T13:38:04.000Z"
+    "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+    "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+    "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T00:34:48.000Z"
    },
    {
-    "title": "Five countries first to receive cash from UN loss and damage climate fund",
-    "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-    "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T16:38:34.000Z"
-   },
-   {
-    "title": "Fiona Harvey denies antisemitic harassment of lawyer",
-    "summary": "Fiona Harvey has pleaded not guilty to racially and religiously motivated harrassment.",
-    "link": "https://www.bbc.co.uk/news/articles/c38x00rw0qvxo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T17:21:41.000Z"
+    "title": "With one week to go will it be a white Christmas?",
+    "summary": "The Christmas Day forecast is not yet set in stone, but does it look like snow will be likely or not? BBC Weather Presenter Matt Taylor offers his expertise.",
+    "link": "https://www.bbc.co.uk/weather/articles/cq4gnne4p849o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T00:37:14.000Z"
    },
    {
     "title": "Medics viewed tiger attack victim's body without permission, inquest told",
     "summary": "William Chapman, 24, was killed after climbing into a tiger enclosure at Yorkshire Wildlife Park.",
     "link": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-17T20:27:27.000Z"
-   },
-   {
-    "title": "Sicily to offer €500 a month to stop young people leaving",
-    "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
-    "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T15:54:00.000Z"
    },
    {
     "title": "British equestrian stars 'blindsided' by Brisbane 2032 decision",
@@ -268,8 +268,8 @@
  "fresh": {
   "bbc": true,
   "twenty": true,
-  "rhein": false,
-  "thunersee": false,
+  "rhein": true,
+  "thunersee": true,
   "rugby": false,
   "cricket": true
  }
