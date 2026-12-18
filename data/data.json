@@ -1,19 +1,25 @@
 {
- "updated": "2026-12-18T20:28:41.108Z",
+ "updated": "2026-12-18T23:52:25.664Z",
  "water": {
   "rhein": {
-   "flow": 721.13,
+   "flow": 714.98,
    "temp": null,
-   "time": "2026-12-18T20:20:00.000Z"
+   "time": "2026-12-18T23:40:00.000Z"
   },
   "thunersee": {
-   "temp": 8.4,
+   "temp": 8.3,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-18T20:10:00.000Z"
+   "time": "2026-12-18T23:40:00.000Z"
   }
  },
  "news": {
   "bbc": [
+   {
+    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "summary": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
+    "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T22:41:40.000Z"
+   },
    {
     "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
     "summary": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
@@ -36,7 +42,7 @@
     "title": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
     "summary": "Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance.",
     "link": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T20:00:37.000Z"
+    "time": "2026-12-18T21:12:38.000Z"
    },
    {
     "title": "Government publishes data on foreign national convictions after legal challenge",
@@ -57,34 +63,28 @@
     "time": "2026-12-18T19:55:02.000Z"
    },
    {
-    "title": "Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto",
-    "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-    "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T02:38:57.000Z"
+    "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
+    "summary": "Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.",
+    "link": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T22:46:45.000Z"
    },
    {
     "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
     "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
     "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T18:22:59.000Z"
+    "time": "2026-12-18T21:45:15.000Z"
    },
    {
-    "title": "Justin Timberlake tells documentary he was abused as a toddler",
-    "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-    "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T12:49:23.000Z"
+    "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+    "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+    "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T20:23:54.000Z"
    },
    {
     "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
     "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
     "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-18T14:21:37.000Z"
-   },
-   {
-    "title": "This year's whimsical Christmas trend is easy to create at home - here's how",
-    "summary": "Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's how you can create it.",
-    "link": "https://www.bbc.co.uk/news/articles/cjdx1py4dx2go?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T11:35:17.000Z"
    }
   ],
   "twenty": [
@@ -174,6 +174,21 @@
   "matches": [],
   "headlines": [
    {
+    "title": "Russell leads Bath to record away win at Newcastle",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T23:07:20.000Z"
+   },
+   {
+    "title": "Eight-try Ulster thrash Ospreys in Belfast",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwy7r7kjvlxvo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T22:07:28.000Z"
+   },
+   {
+    "title": "Munster grind out win against determined Scarlets",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6qx5x8229jdo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T21:59:15.000Z"
+   },
+   {
     "title": "Quins' Furbank out with second head injury of season",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvy0erd79713o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-18T14:01:45.000Z"
@@ -197,28 +212,13 @@
     "title": "Smith joins Hearn's expanding rugby stable",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-17T13:17:33.000Z"
-   },
-   {
-    "title": "Allianz Stadium to stage more events to boost revenue",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T10:52:11.000Z"
-   },
-   {
-    "title": "Harlequins bring in three internationals",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cq0mddl3l10ro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T15:24:55.000Z"
-   },
-   {
-    "title": "Dragons aim to secure new deal for Wales lock Carter",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c90k60m5165zo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T12:34:27.000Z"
    }
   ]
  },
  "cricket": {
   "live": [
    {
-    "title": "South Africa 150/10 v England 372/10 & 88/2 *",
+    "title": "South Africa 150/10 v England 88/2 & 372/10 *",
     "link": "https://www.cricinfo.com/ci/engine/match/1525671.html?CMP=OTC-RSS"
    }
   ],
