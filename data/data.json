@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-18T15:56:20.512Z",
+ "updated": "2026-12-18T20:28:41.108Z",
  "water": {
   "rhein": {
-   "flow": 785.67,
+   "flow": 721.13,
    "temp": null,
-   "time": "2026-12-18T15:40:00.000Z"
+   "time": "2026-12-18T20:20:00.000Z"
   },
   "thunersee": {
-   "temp": 8.5,
+   "temp": 8.4,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-18T15:40:00.000Z"
+   "time": "2026-12-18T20:10:00.000Z"
   }
  },
  "news": {
@@ -18,31 +18,31 @@
     "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
     "summary": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
     "link": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T15:55:23.000Z"
+    "time": "2026-12-18T16:03:19.000Z"
    },
    {
-    "title": "Why has the King got involved in Burnham's Lords plan?",
-    "summary": "The prime minister's 10-year plan, announced on Thursday, prompted a rare response from Buckingham Palace.",
-    "link": "https://www.bbc.co.uk/news/videos/cjlyddyg22rxo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T13:00:09.000Z"
+    "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
+    "summary": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
+    "link": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T16:36:56.000Z"
    },
    {
-    "title": "Sir Ranulph Fiennes' wife has power of attorney suspended by judge",
-    "summary": "Concerns had been raised relatives about the welfare of the 82-year-old British explorer",
+    "title": "Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'",
+    "summary": "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.",
     "link": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T15:48:17.000Z"
+    "time": "2026-12-18T20:19:17.000Z"
    },
    {
-    "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-    "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-    "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T10:44:25.000Z"
+    "title": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
+    "summary": "Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance.",
+    "link": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T20:00:37.000Z"
    },
    {
-    "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
-    "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-    "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T02:38:57.000Z"
+    "title": "Government publishes data on foreign national convictions after legal challenge",
+    "summary": "The department warned the data has \"considerable limitations\" and should not be used to compare offending rates between nationalities.",
+    "link": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T19:55:04.000Z"
    },
    {
     "title": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
@@ -51,28 +51,28 @@
     "time": "2026-12-18T12:28:24.000Z"
    },
    {
+    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+    "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+    "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T19:55:02.000Z"
+   },
+   {
+    "title": "Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto",
+    "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+    "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T02:38:57.000Z"
+   },
+   {
     "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
     "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
     "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T15:16:26.000Z"
-   },
-   {
-    "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
-    "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
-    "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T10:28:56.000Z"
+    "time": "2026-12-18T18:22:59.000Z"
    },
    {
     "title": "Justin Timberlake tells documentary he was abused as a toddler",
     "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
     "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-18T12:49:23.000Z"
-   },
-   {
-    "title": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
-    "summary": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
-    "link": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T10:22:03.000Z"
    },
    {
     "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
@@ -89,14 +89,6 @@
   ],
   "twenty": [
    {
-    "title": "“The store is doing well” – but this local denner is still closing",
-    "titleDe": "«Der Laden läuft gut» – trotzdem schliesst dieser Quartier-Denner",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSGliNXhsWnZnRzA0T0YweW4tUUtEeVJNZFQwQkZfREptT3BTODNWMG9kWmJ3SUJNNWNiaTdEYWF1N0pyck1tS0Q2cGNzNVpEMFczUUNXN2VyeUd3dTU1U0lIYjlreUNzVmk5Y0YtU0hScjRsd1BmbmdoTUJLTzJLMy1HY01nSE9YWUlQbWZNbHJ5OTRPLTU5Mi05bUJ6UzA?oc=5",
-    "time": "2026-12-16T10:10:34.000Z"
-   },
-   {
     "title": "Measles in Basel: The sick person was in three hospitals - authorities are looking for contact persons",
     "titleDe": "Masern in Basel: Erkrankte Person war in drei Spitälern – Behörden suchen Kontaktpersonen",
     "translated": true,
@@ -111,14 +103,6 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMEY0VGptcWc3VF9yMXVRNE56dWp0eFZzeHVLQVV6Z3ozTkFiY0lkYzlEUG52V2o3MzY5ekxDQkhxVHJkUTU2Rk4wSFR6MU13X0FLbWJaOEVnYTVTdkpzNG9QRHF4a081em1sU2h5VjBpcEFoM0FSS3h2dkVXNVdyTm9VSS1MMUt0Wm0yQVZVaFpBTVRmbnhfcDVjSTVWdw?oc=5",
     "time": "2026-12-17T23:01:56.000Z"
-   },
-   {
-    "title": "Instead of an impersonal standard email: Basler Pharmacy surprises over 300 applicants",
-    "titleDe": "Statt unpersönlicher Standard-Mail: Basler Drogerie überrascht über 300 Bewerber",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMzRaNWw1V0FKTjJxLXlDeC01VUxhUFdwenRBSWhxVTdTZVJaWHdpczBySVdWSEs2cjltUzJRQXNUeGZJMVFKOGZ6eldsaW5nWVYzTThFcVBQUGJtWVpINDlCeGtfQ1NtenQ2NU85bzVlMVkyZzhSX3duZ3hHRGRtSkd6NUx2Y2tHc2c1MWplUGVVLVowTU15M1NGVlVvZDFjVjhqS2h4aw?oc=5",
-    "time": "2026-12-15T16:06:14.000Z"
    },
    {
     "title": "Kanye West stands out with a Chüelig belt",
@@ -145,12 +129,20 @@
     "time": "2026-12-16T03:54:23.000Z"
    },
    {
-    "title": "Son sends father middle finger emojis: Father wins and still pays more",
-    "titleDe": "Sohn schickt Vater Mittelfinger-Emojis: Der Vater gewinnt und zahlt trotzdem mehr",
+    "title": "Father reports son for middle finger emojis, is proven right – and still pays more than son",
+    "titleDe": "Vater zeigt Sohn wegen Mittelfinger-Emojis an, bekommt recht – und zahlt trotzdem mehr als der Sohn",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdHBjWXE5Wk93ZHF2OXBNSDkwRDl4SXVNV2w5OEpJRVU4SlVyVjFPRFZmcUtTWlZpTkNjYWw5elg3a1lLTGFDTldKR0ZxbTlWREJ3SGFLMU5mYmUtdm5GTTZMRGtyeHgxeEczT2duNFAxTkxkcDJ5dXBPTGJXQlBycnFuRXNHV0xqYmVsVzJVcEE2NFNqUV9scngzU1RaRkN1NXdNeVJHc2NqdmVq?oc=5",
     "time": "2026-12-18T12:55:56.000Z"
+   },
+   {
+    "title": "“The store is doing well” – but this local denner is still closing",
+    "titleDe": "«Der Laden läuft gut» – trotzdem schliesst dieser Quartier-Denner",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSGliNXhsWnZnRzA0T0YweW4tUUtEeVJNZFQwQkZfREptT3BTODNWMG9kWmJ3SUJNNWNiaTdEYWF1N0pyck1tS0Q2cGNzNVpEMFczUUNXN2VyeUd3dTU1U0lIYjlreUNzVmk5Y0YtU0hScjRsd1BmbmdoTUJLTzJLMy1HY01nSE9YWUlQbWZNbHJ5OTRPLTU5Mi05bUJ6UzA?oc=5",
+    "time": "2026-12-16T10:10:34.000Z"
    },
    {
     "title": "Aargau beats everyone: This is the canton with the freest citizens in Switzerland",
@@ -167,6 +159,14 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZFJxS2JFYzZCNGkzR195QUxHcldwck9ybXVTQ1JSLXkyMzRrcmlxUV8ydDg4elZuU0hyN0EtQjFVZ09Va2hNaHVyWkVaZVM0ckxSQ1EyclF1ZmV3anFCMGlSYUFGSVRuZlNmRlJUQVo0UnZYNFBjYi1EUm50ME5SaWhNTVpiMlBlZVBPNHpQT1VUUHJmUVVYbExadnpUYWhDM0IzMmRDQ0dfd0tYMTNSWG92VlhDYjg3?oc=5",
     "time": "2026-12-17T14:59:21.000Z"
+   },
+   {
+    "title": "Francine Jordi raps with stress and Jule X: “De Santa Claus brings vodka” brings the room to a boil",
+    "titleDe": "Francine Jordi rappt mit Stress und Jule X: «De Samichlaus bringt Vodka» bringt den Saal zum Kochen",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUzF0d3lHSzFsMmp0ZGpxTzRoS0ZFeDFDdTNKOU44SXg4ak94bEk5bTlFQVMzVFQtcmJEN3ZGdGFuLTNuTk9GOUFhRzJBS0Y5LUVfMUZ3Qjdnc2pPNVZNSVJaT3ZqY3hmellLWTdFQUJ3M2ZPb0tDU01VRERxQWo3ZzJkUkFnaHAweTZPamN0MlEzTGFEazBTdVRIUUtnS3pJMklBQw?oc=5",
+    "time": "2026-12-16T22:01:14.000Z"
    }
   ]
  },
@@ -184,14 +184,14 @@
     "time": "2026-12-18T12:02:25.000Z"
    },
    {
-    "title": "Has Ulster's season turned the corner?",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cr9300k780zlo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T08:09:05.000Z"
-   },
-   {
     "title": "Wales back row Basham signs new Cardiff deal",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwp9dd9vv15eo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T13:01:18.000Z"
+    "time": "2026-12-18T16:10:37.000Z"
+   },
+   {
+    "title": "Gilmore wants Quins repeat against Bristol",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmn8087w2dj3o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T16:06:02.000Z"
    },
    {
     "title": "Smith joins Hearn's expanding rugby stable",
@@ -204,14 +204,14 @@
     "time": "2026-12-17T10:52:11.000Z"
    },
    {
-    "title": "Dragons aim to secure new deal for Wales lock Carter",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c90k60m5165zo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T12:34:27.000Z"
-   },
-   {
     "title": "Harlequins bring in three internationals",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cq0mddl3l10ro?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-17T15:24:55.000Z"
+   },
+   {
+    "title": "Dragons aim to secure new deal for Wales lock Carter",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c90k60m5165zo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T12:34:27.000Z"
    }
   ]
  },
@@ -224,9 +224,19 @@
   ],
   "headlines": [
    {
+    "title": "A day later, England show glimpses of new era",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T19:41:25.000Z"
+   },
+   {
     "title": "Superb England take charge of first Test in SA",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-18T15:48:04.000Z"
+   },
+   {
+    "title": "Middlesex & Cornish guilty of conduct breaches against female staff",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T17:41:19.000Z"
    },
    {
     "title": "How debutant Tribe seized the day in the Bullring",
@@ -249,19 +259,9 @@
     "time": "2026-12-17T14:59:17.000Z"
    },
    {
-    "title": "Smith out of first Test with illness, Tribe debuts",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/c83vggwg2x9ro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T07:11:59.000Z"
-   },
-   {
     "title": "Nortje nicks England wickets in Proteas fightback",
     "link": "https://www.bbc.co.uk/sounds/play/p0pttywr?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-17T17:27:00.000Z"
-   },
-   {
-    "title": "Test Match Special Podcast",
-    "link": "https://www.bbc.co.uk/sounds/play/p0pr1bwj?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-02T13:08:00.000Z"
    }
   ]
  },
