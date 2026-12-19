@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T15:51:31.517Z",
+ "updated": "2026-12-19T19:47:03.926Z",
  "water": {
   "rhein": {
-   "flow": 752.46,
+   "flow": 796,
    "temp": null,
-   "time": "2026-12-19T15:40:00.000Z"
+   "time": "2026-12-19T19:46:54.229Z"
   },
   "thunersee": {
    "temp": 8.4,
@@ -16,9 +16,9 @@
   "bbc": [
    {
     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-    "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+    "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
     "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T15:05:05.000Z"
+    "time": "2026-12-19T17:22:40.000Z"
    },
    {
     "title": "Cambridge chancellor denies misconduct towards students after university investigation",
@@ -27,28 +27,16 @@
     "time": "2026-12-19T14:49:15.000Z"
    },
    {
-    "title": "Glasgow carnival ride accident 'was like watching a car crash'",
-    "summary": "A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.",
-    "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T12:59:24.000Z"
-   },
-   {
     "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
     "summary": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
     "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-19T10:21:20.000Z"
    },
    {
-    "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-    "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-    "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T12:37:58.000Z"
-   },
-   {
-    "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
-    "summary": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.",
-    "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T13:17:05.000Z"
+    "title": "Glasgow carnival ride accident 'was like watching a car crash'",
+    "summary": "Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.",
+    "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T17:16:57.000Z"
    },
    {
     "title": "Your ultimate guide to 2026's best albums and songs - plus the stories behind them",
@@ -81,10 +69,22 @@
     "time": "2026-12-18T23:01:59.000Z"
    },
    {
-    "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
-    "summary": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
-    "link": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T00:27:37.000Z"
+    "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
+    "summary": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.",
+    "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T13:17:05.000Z"
+   },
+   {
+    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+    "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T15:59:59.000Z"
+   },
+   {
+    "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+    "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T12:37:58.000Z"
    }
   ],
   "twenty": [
@@ -95,14 +95,6 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdHBjWXE5Wk93ZHF2OXBNSDkwRDl4SXVNV2w5OEpJRVU4SlVyVjFPRFZmcUtTWlZpTkNjYWw5elg3a1lLTGFDTldKR0ZxbTlWREJ3SGFLMU5mYmUtdm5GTTZMRGtyeHgxeEczT2duNFAxTkxkcDJ5dXBPTGJXQlBycnFuRXNHV0xqYmVsVzJVcEE2NFNqUV9scngzU1RaRkN1NXdNeVJHc2NqdmVq?oc=5",
     "time": "2026-12-18T12:55:56.000Z"
-   },
-   {
-    "title": "Basel - Zurich in the live ticker: All goals & highlights",
-    "titleDe": "Basel - Zürich im Liveticker: Alle Tore & Highlights",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMEY0VGptcWc3VF9yMXVRNE56dWp0eFZzeHVLQVV6Z3ozTkFiY0lkYzlEUG52V2o3MzY5ekxDQkhxVHJkUTU2Rk4wSFR6MU13X0FLbWJaOEVnYTVTdkpzNG9QRHF4a081em1sU2h5VjBpcEFoM0FSS3h2dkVXNVdyTm9VSS1MMUt0Wm0yQVZVaFpBTVRmbnhfcDVjSTVWdw?oc=5",
-    "time": "2026-12-17T23:01:56.000Z"
    },
    {
     "title": "Measles in Basel: The sick person was in three hospitals - authorities are looking for contact persons",
@@ -137,6 +129,14 @@
     "time": "2026-12-19T03:28:24.000Z"
    },
    {
+    "title": "Definitive forecast: This is what the weather will be like at Christmas",
+    "titleDe": "Definitive Prognose: So wird das Wetter an Weihnachten",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNazFMWGZaX2sxMllITlM0aWUyMU5RT1d1b3NvV2ZlRWpaUWdzLXdaVTRUakdqd2dnRVpfbm5SalpIdVY0UTd3Z2JwOElhRWM0VUNqdUkxZVY4MFl2ZThfMkFnU0hPN1E0cjJ4OURZc3d2aVNKWWg1RnZvTk1MaHltYmJUcHlHajZHSTduQlhyVVgwd1Jm?oc=5",
+    "time": "2026-12-19T09:44:28.000Z"
+   },
+   {
     "title": "Francine Jordi raps with stress and Jule X: “De Santa Claus brings vodka” brings the room to a boil",
     "titleDe": "Francine Jordi rappt mit Stress und Jule X: «De Samichlaus bringt Vodka» bringt den Saal zum Kochen",
     "translated": true,
@@ -166,6 +166,31 @@
   "matches": [],
   "headlines": [
    {
+    "title": "Ford guides Sale to shock win at leaders Leicester",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmj4r7neknr9o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T17:13:03.000Z"
+   },
+   {
+    "title": "Sheehan treble as seven-try Leinster beat Glasgow",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T19:27:52.000Z"
+   },
+   {
+    "title": "Williams stars in Sarries win on Gloucester return",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cxvg2yj773y1o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T19:38:13.000Z"
+   },
+   {
+    "title": "Cardiff continue derby dominance against Dragons",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c65y1y383lnro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T17:13:29.000Z"
+   },
+   {
+    "title": "Northampton and Exeter play out entertaining draw",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw4gn1m7e90zo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T19:45:53.000Z"
+   },
+   {
     "title": "Beauden who? Russell shows off Prem star quality",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmwy0y7x4pgno?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-19T10:54:13.000Z"
@@ -179,46 +204,26 @@
     "title": "Munster grind out win against determined Scarlets",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6qx5x8229jdo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-18T21:59:15.000Z"
-   },
-   {
-    "title": "Quins' Furbank out with second head injury of season",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvy0erd79713o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T14:01:45.000Z"
-   },
-   {
-    "title": "Russell leads Bath to record away win at Newcastle",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T23:07:20.000Z"
-   },
-   {
-    "title": "Dragons aim to end Cardiff's decade of dominance",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3n8n790o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T12:02:25.000Z"
-   },
-   {
-    "title": "Wales back row Basham signs new Cardiff deal",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwp9dd9vv15eo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T16:10:37.000Z"
-   },
-   {
-    "title": "Gilmore wants Quins repeat against Bristol",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmn8087w2dj3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T16:06:02.000Z"
    }
   ]
  },
  "cricket": {
   "live": [
    {
-    "title": "South Africa 160/2 & 150/10 * v England 328/8 & 372/10",
+    "title": "South Africa 160/2 & 150/10 * v England 372/10 & 328/8",
     "link": "https://www.cricinfo.com/ci/engine/match/1525671.html?CMP=OTC-RSS"
    }
   ],
   "headlines": [
    {
+    "title": "Brook defended after ugly dismissal in first Test",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T18:09:04.000Z"
+   },
+   {
     "title": "Emotional Root leads England before Ackerman ton",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T15:44:54.000Z"
+    "time": "2026-12-19T15:53:14.000Z"
    },
    {
     "title": "A day later, England show glimpses of new era",
@@ -249,11 +254,6 @@
     "title": "How debutant Tribe seized the day in the Bullring",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-17T19:32:40.000Z"
-   },
-   {
-    "title": "Nortje derails England's solid start to Fleming era",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T15:43:03.000Z"
    }
   ]
  },
@@ -261,7 +261,7 @@
   "bbc": true,
   "twenty": true,
   "rhein": true,
-  "thunersee": true,
+  "thunersee": false,
   "rugby": false,
   "cricket": true
  }
