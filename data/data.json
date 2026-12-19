@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-19T04:58:41.022Z",
+ "updated": "2026-12-19T10:41:18.564Z",
  "water": {
   "rhein": {
-   "flow": 689.62,
+   "flow": 686.87,
    "temp": null,
-   "time": "2026-12-19T04:40:00.000Z"
+   "time": "2026-12-19T10:30:00.000Z"
   },
   "thunersee": {
-   "temp": 8.2,
+   "temp": 8.3,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-19T04:40:00.000Z"
+   "time": "2026-12-19T10:30:00.000Z"
   }
  },
  "news": {
@@ -18,7 +18,13 @@
     "title": "Cambridge chancellor denies misconduct towards students after university investigation",
     "summary": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
     "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T03:02:12.000Z"
+    "time": "2026-12-19T10:25:40.000Z"
+   },
+   {
+    "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+    "summary": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
+    "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T10:21:20.000Z"
    },
    {
     "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
@@ -27,22 +33,46 @@
     "time": "2026-12-18T23:54:54.000Z"
    },
    {
-    "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-    "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-    "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T00:16:22.000Z"
-   },
-   {
-    "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
-    "summary": "The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.",
-    "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T04:28:08.000Z"
-   },
-   {
     "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
     "summary": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
     "link": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-19T00:27:37.000Z"
+   },
+   {
+    "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+    "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+    "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T03:33:24.000Z"
+   },
+   {
+    "title": "Chinese premiere of Dune: Part Three cancelled",
+    "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T08:04:25.000Z"
+   },
+   {
+    "title": "The best albums and songs of 2026",
+    "summary": "From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.",
+    "link": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T00:00:00.000Z"
+   },
+   {
+    "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
+    "summary": "Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.",
+    "link": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T05:57:02.000Z"
+   },
+   {
+    "title": "You love your partner, but who wins the fight over where to spend Christmas?",
+    "summary": "From alternating between families to going separate ways - couples tell us how they're spending it.",
+    "link": "https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T01:09:04.000Z"
+   },
+   {
+    "title": "How the 'barefoot-luxury' tourism boom in Mexico's Tulum went bust",
+    "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+    "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T01:58:10.000Z"
    },
    {
     "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
@@ -51,43 +81,21 @@
     "time": "2026-12-18T16:36:56.000Z"
    },
    {
-    "title": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
-    "summary": "Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance.",
-    "link": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T21:12:38.000Z"
-   },
-   {
     "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
     "summary": "Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.",
     "link": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T22:46:45.000Z"
-   },
-   {
-    "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-    "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-    "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T03:33:24.000Z"
-   },
-   {
-    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T21:45:15.000Z"
-   },
-   {
-    "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-    "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-    "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T00:33:50.000Z"
-   },
-   {
-    "title": "The best albums and songs of 2026",
-    "summary": "We compiled more than 40 end-of-year lists to create a definitive ranking, including artists from Olivia Rodrigo to Madonna.",
-    "link": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T00:00:00.000Z"
+    "time": "2026-12-19T10:17:07.000Z"
    }
   ],
   "twenty": [
+   {
+    "title": "Father reports son for middle finger emojis, is proven right – and still pays more than son",
+    "titleDe": "Vater zeigt Sohn wegen Mittelfinger-Emojis an, bekommt recht – und zahlt trotzdem mehr als der Sohn",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdHBjWXE5Wk93ZHF2OXBNSDkwRDl4SXVNV2w5OEpJRVU4SlVyVjFPRFZmcUtTWlZpTkNjYWw5elg3a1lLTGFDTldKR0ZxbTlWREJ3SGFLMU5mYmUtdm5GTTZMRGtyeHgxeEczT2duNFAxTkxkcDJ5dXBPTGJXQlBycnFuRXNHV0xqYmVsVzJVcEE2NFNqUV9scngzU1RaRkN1NXdNeVJHc2NqdmVq?oc=5",
+    "time": "2026-12-18T12:55:56.000Z"
+   },
    {
     "title": "Basel - Zurich in the live ticker: All goals & highlights",
     "titleDe": "Basel - Zürich im Liveticker: Alle Tore & Highlights",
@@ -113,28 +121,20 @@
     "time": "2026-12-18T03:52:52.000Z"
    },
    {
-    "title": "Father reports son for middle finger emojis, is proven right – and still pays more than son",
-    "titleDe": "Vater zeigt Sohn wegen Mittelfinger-Emojis an, bekommt recht – und zahlt trotzdem mehr als der Sohn",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdHBjWXE5Wk93ZHF2OXBNSDkwRDl4SXVNV2w5OEpJRVU4SlVyVjFPRFZmcUtTWlZpTkNjYWw5elg3a1lLTGFDTldKR0ZxbTlWREJ3SGFLMU5mYmUtdm5GTTZMRGtyeHgxeEczT2duNFAxTkxkcDJ5dXBPTGJXQlBycnFuRXNHV0xqYmVsVzJVcEE2NFNqUV9scngzU1RaRkN1NXdNeVJHc2NqdmVq?oc=5",
-    "time": "2026-12-18T12:55:56.000Z"
-   },
-   {
-    "title": "“The store is doing well” – but this local denner is still closing",
-    "titleDe": "«Der Laden läuft gut» – trotzdem schliesst dieser Quartier-Denner",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSGliNXhsWnZnRzA0T0YweW4tUUtEeVJNZFQwQkZfREptT3BTODNWMG9kWmJ3SUJNNWNiaTdEYWF1N0pyck1tS0Q2cGNzNVpEMFczUUNXN2VyeUd3dTU1U0lIYjlreUNzVmk5Y0YtU0hScjRsd1BmbmdoTUJLTzJLMy1HY01nSE9YWUlQbWZNbHJ5OTRPLTU5Mi05bUJ6UzA?oc=5",
-    "time": "2026-12-16T10:10:34.000Z"
-   },
-   {
     "title": "“We will soon see the first failures of critical infrastructure”",
     "titleDe": "«Werden bald erste Ausfälle kritischer Infrastruktur sehen»",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZFJxS2JFYzZCNGkzR195QUxHcldwck9ybXVTQ1JSLXkyMzRrcmlxUV8ydDg4elZuU0hyN0EtQjFVZ09Va2hNaHVyWkVaZVM0ckxSQ1EyclF1ZmV3anFCMGlSYUFGSVRuZlNmRlJUQVo0UnZYNFBjYi1EUm50ME5SaWhNTVpiMlBlZVBPNHpQT1VUUHJmUVVYbExadnpUYWhDM0IzMmRDQ0dfd0tYMTNSWG92VlhDYjg3?oc=5",
     "time": "2026-12-17T14:59:21.000Z"
+   },
+   {
+    "title": "“I make money from people’s insecurity”: Dermatologist stops using Botox and fillers after 20 years",
+    "titleDe": "«Ich verdiene an der Unsicherheit der Menschen»: Hautarzt hört nach 20 Jahren mit Botox und Fillern auf",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVjlrRFdSTjBBV2VnV3JCVVRjTWpOQTNXQUpiRDVMQzNTTjNZV3BaMmlRVVZCbzhyWXY1QXVhRW5JbURtVXAyNE5KeHJyUTZUemljM05Fd3dZLWM2NG1iNS1Pa3dSU2lWR1N6dUx3STZsUE95WUJCNVlPZUlPM19kNGpJckxKSEpKemlERHFNVEtYUnB2VGhJb0JWcHgtYWtpSk9V?oc=5",
+    "time": "2026-12-19T03:28:24.000Z"
    },
    {
     "title": "Francine Jordi raps with stress and Jule X: “De Santa Claus brings vodka” brings the room to a boil",
@@ -210,7 +210,7 @@
  "cricket": {
   "live": [
    {
-    "title": "South Africa 150/10 v England 372/10 & 88/2 *",
+    "title": "South Africa 150/10 v England 187/5 & 372/10 *",
     "link": "https://www.cricinfo.com/ci/engine/match/1525671.html?CMP=OTC-RSS"
    }
   ],
@@ -231,16 +231,6 @@
     "time": "2026-12-18T17:41:19.000Z"
    },
    {
-    "title": "How debutant Tribe seized the day in the Bullring",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T19:32:40.000Z"
-   },
-   {
-    "title": "Nortje derails England's solid start to Fleming era",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T15:43:03.000Z"
-   },
-   {
     "title": "Talksport commentator Nicholas apologises for suicide remark",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-17T22:05:43.000Z"
@@ -249,6 +239,16 @@
     "title": "Two brothers, two international 50s, one proud dad",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cq0l33kpxejlo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-17T14:59:17.000Z"
+   },
+   {
+    "title": "How debutant Tribe seized the day in the Bullring",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T19:32:40.000Z"
+   },
+   {
+    "title": "Nortje derails England's solid start to Fleming era",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-17T15:43:03.000Z"
    },
    {
     "title": "Nortje nicks England wickets in Proteas fightback",
