@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-19T19:47:03.926Z",
+ "updated": "2026-12-19T22:57:59.243Z",
  "water": {
   "rhein": {
-   "flow": 796,
+   "flow": 780.26,
    "temp": null,
-   "time": "2026-12-19T19:46:54.229Z"
+   "time": "2026-12-19T22:40:00.000Z"
   },
   "thunersee": {
    "temp": 8.4,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-19T15:40:00.000Z"
+   "time": "2026-12-19T22:40:00.000Z"
   }
  },
  "news": {
@@ -21,10 +21,22 @@
     "time": "2026-12-19T17:22:40.000Z"
    },
    {
-    "title": "Cambridge chancellor denies misconduct towards students after university investigation",
-    "summary": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
-    "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T14:49:15.000Z"
+    "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+    "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T20:38:17.000Z"
+   },
+   {
+    "title": "Strictly Come Dancing crowns its latest winner",
+    "summary": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
+    "link": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T21:49:01.000Z"
+   },
+   {
+    "title": "King's Christmas message to come from Highgrove for first time",
+    "summary": "The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.",
+    "link": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T22:02:29.000Z"
    },
    {
     "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
@@ -37,6 +49,12 @@
     "summary": "Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.",
     "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-19T17:16:57.000Z"
+   },
+   {
+    "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
+    "summary": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.",
+    "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T13:17:05.000Z"
    },
    {
     "title": "Your ultimate guide to 2026's best albums and songs - plus the stories behind them",
@@ -63,24 +81,6 @@
     "time": "2026-12-19T01:09:04.000Z"
    },
    {
-    "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
-    "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
-    "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T23:01:59.000Z"
-   },
-   {
-    "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
-    "summary": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.",
-    "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T13:17:05.000Z"
-   },
-   {
-    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-    "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-    "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T15:59:59.000Z"
-   },
-   {
     "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
     "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
     "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
@@ -88,6 +88,22 @@
    }
   ],
   "twenty": [
+   {
+    "title": "FC Basel – FC Zurich: Classic canceled due to heavy rain in St. Jakob-Park",
+    "titleDe": "FC Basel – FC Zürich: Klassiker wegen Starkregen im St. Jakob-Park abgebrochen",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU0hvUVV3SW1YVDlhb3VmT3p0Q0lacDFtZ3NsTHU1elp2a0pHTlZaWnJUbmdvTlNRZmtkYmwtTk5YWkdHbDBOemFWSVh3SF90eDRXSGE1Zm95QnNIc3pfY3B1Z3M2SUlPdHZvOS0xNURMV1lzQXZaeW40Qk9lZXg2UzhMdFJaZkZ0NVhONUg1TVRVOFQ5VG5uNkRPdHNpVE5ZTzh4Zk5fdFVSamtMdk9FdVpFUUZVTklLanpDSE05ZXQ?oc=5",
+    "time": "2026-12-19T20:51:57.000Z"
+   },
+   {
+    "title": "Info | Basel - Zurich | 18th matchday Super League 2026/2027",
+    "titleDe": "Info | Basel - Zürich | 18. Spieltag Super League 2026/2027",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeFJDeG5XV1kxbFhnOVZNekxzVmo2MEVBaU02dnhLcFI2ZTc4RVlFQi1GTTJGSGlUMWRWX1RSbVVDMjVBTlBBVDVPakhNNnItcEh2UzUtSXcybnJxdlFVdVBNTVg1UmlNNFI4MUdwY1NzRmhidEEzRHVGU3R6WWstZmJDQVJyamV5WXBlR1IySmo0NEUxZDBpWktkOA?oc=5",
+    "time": "2026-12-19T20:20:00.000Z"
+   },
    {
     "title": "Father reports son for middle finger emojis, is proven right – and still pays more than son",
     "titleDe": "Vater zeigt Sohn wegen Mittelfinger-Emojis an, bekommt recht – und zahlt trotzdem mehr als der Sohn",
@@ -113,6 +129,14 @@
     "time": "2026-12-18T03:52:52.000Z"
    },
    {
+    "title": "“It hurts a lot”: Referee Schärer explains FCB’s abandonment against FCZ after 13 minutes",
+    "titleDe": "«Es tut sehr weh»: Schiri Schärer erklärt den Abbruch von FCB gegen FCZ nach 13 Minuten",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPelNmcVBCNzVUbm05NkNoZFdlblBvVGhQencxb0ZSRDlkMk9pT1VvQ3p3cl9Ldk9DSXBJX0hYMXhkRDNmanhlaGE5UzBUSkRDaGhhcjFVN3BXVHRyVkQ4cG1SbWcycWtTUjd2amFWM0J1aFhNb20tbzFtTUEwLWZRSGRfTUpYQ1haazU0N1Z1cFFna0pWZHhmLXI1ZXY5dU9GaGkybGQtVWpDaW5jb2RrWjdkbTZOSER4Q3c?oc=5",
+    "time": "2026-12-19T21:50:14.000Z"
+   },
+   {
     "title": "“We will soon see the first failures of critical infrastructure”",
     "titleDe": "«Werden bald erste Ausfälle kritischer Infrastruktur sehen»",
     "translated": true,
@@ -127,22 +151,6 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVjlrRFdSTjBBV2VnV3JCVVRjTWpOQTNXQUpiRDVMQzNTTjNZV3BaMmlRVVZCbzhyWXY1QXVhRW5JbURtVXAyNE5KeHJyUTZUemljM05Fd3dZLWM2NG1iNS1Pa3dSU2lWR1N6dUx3STZsUE95WUJCNVlPZUlPM19kNGpJckxKSEpKemlERHFNVEtYUnB2VGhJb0JWcHgtYWtpSk9V?oc=5",
     "time": "2026-12-19T03:28:24.000Z"
-   },
-   {
-    "title": "Definitive forecast: This is what the weather will be like at Christmas",
-    "titleDe": "Definitive Prognose: So wird das Wetter an Weihnachten",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNazFMWGZaX2sxMllITlM0aWUyMU5RT1d1b3NvV2ZlRWpaUWdzLXdaVTRUakdqd2dnRVpfbm5SalpIdVY0UTd3Z2JwOElhRWM0VUNqdUkxZVY4MFl2ZThfMkFnU0hPN1E0cjJ4OURZc3d2aVNKWWg1RnZvTk1MaHltYmJUcHlHajZHSTduQlhyVVgwd1Jm?oc=5",
-    "time": "2026-12-19T09:44:28.000Z"
-   },
-   {
-    "title": "Francine Jordi raps with stress and Jule X: “De Santa Claus brings vodka” brings the room to a boil",
-    "titleDe": "Francine Jordi rappt mit Stress und Jule X: «De Samichlaus bringt Vodka» bringt den Saal zum Kochen",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUzF0d3lHSzFsMmp0ZGpxTzRoS0ZFeDFDdTNKOU44SXg4ak94bEk5bTlFQVMzVFQtcmJEN3ZGdGFuLTNuTk9GOUFhRzJBS0Y5LUVfMUZ3Qjdnc2pPNVZNSVJaT3ZqY3hmellLWTdFQUJ3M2ZPb0tDU01VRERxQWo3ZzJkUkFnaHAweTZPamN0MlEzTGFEazBTdVRIUUtnS3pJMklBQw?oc=5",
-    "time": "2026-12-16T22:01:14.000Z"
    },
    {
     "title": "Christmas Eve and New Year's Eve: This is how early the retailers close their shops",
@@ -188,7 +196,7 @@
    {
     "title": "Northampton and Exeter play out entertaining draw",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw4gn1m7e90zo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T19:45:53.000Z"
+    "time": "2026-12-19T20:16:21.000Z"
    },
    {
     "title": "Beauden who? Russell shows off Prem star quality",
@@ -196,21 +204,21 @@
     "time": "2026-12-19T10:54:13.000Z"
    },
    {
+    "title": "Connacht beat Edinburgh in nine-try thriller",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmewvwqr5g0go?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T21:48:44.000Z"
+   },
+   {
     "title": "Eight-try Ulster thrash Ospreys in Belfast",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwy7r7kjvlxvo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-18T22:07:28.000Z"
-   },
-   {
-    "title": "Munster grind out win against determined Scarlets",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6qx5x8229jdo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T21:59:15.000Z"
    }
   ]
  },
  "cricket": {
   "live": [
    {
-    "title": "South Africa 160/2 & 150/10 * v England 372/10 & 328/8",
+    "title": "South Africa 160/2 & 150/10 * v England 328/8 & 372/10",
     "link": "https://www.cricinfo.com/ci/engine/match/1525671.html?CMP=OTC-RSS"
    }
   ],
@@ -261,7 +269,7 @@
   "bbc": true,
   "twenty": true,
   "rhein": true,
-  "thunersee": false,
+  "thunersee": true,
   "rugby": false,
   "cricket": true
  }
