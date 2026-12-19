@@ -1,24 +1,36 @@
 {
- "updated": "2026-12-19T10:41:18.564Z",
+ "updated": "2026-12-19T15:51:31.517Z",
  "water": {
   "rhein": {
-   "flow": 686.87,
+   "flow": 752.46,
    "temp": null,
-   "time": "2026-12-19T10:30:00.000Z"
+   "time": "2026-12-19T15:40:00.000Z"
   },
   "thunersee": {
-   "temp": 8.3,
+   "temp": 8.4,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-19T10:30:00.000Z"
+   "time": "2026-12-19T15:40:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
+    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+    "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T15:05:05.000Z"
+   },
+   {
     "title": "Cambridge chancellor denies misconduct towards students after university investigation",
     "summary": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
     "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T10:25:40.000Z"
+    "time": "2026-12-19T14:49:15.000Z"
+   },
+   {
+    "title": "Glasgow carnival ride accident 'was like watching a car crash'",
+    "summary": "A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.",
+    "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T12:59:24.000Z"
    },
    {
     "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
@@ -27,31 +39,19 @@
     "time": "2026-12-19T10:21:20.000Z"
    },
    {
-    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-    "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-    "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T23:54:54.000Z"
-   },
-   {
-    "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
-    "summary": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
-    "link": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T00:27:37.000Z"
-   },
-   {
-    "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-    "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-    "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T03:33:24.000Z"
-   },
-   {
-    "title": "Chinese premiere of Dune: Part Three cancelled",
+    "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
     "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
     "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T08:04:25.000Z"
+    "time": "2026-12-19T12:37:58.000Z"
    },
    {
-    "title": "The best albums and songs of 2026",
+    "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
+    "summary": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.",
+    "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T13:17:05.000Z"
+   },
+   {
+    "title": "Your ultimate guide to 2026's best albums and songs - plus the stories behind them",
     "summary": "From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.",
     "link": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-19T00:00:00.000Z"
@@ -63,28 +63,28 @@
     "time": "2026-12-19T05:57:02.000Z"
    },
    {
-    "title": "You love your partner, but who wins the fight over where to spend Christmas?",
+    "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+    "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+    "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T01:13:58.000Z"
+   },
+   {
+    "title": "You love your partner, but whose family gets you for Christmas?",
     "summary": "From alternating between families to going separate ways - couples tell us how they're spending it.",
     "link": "https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-19T01:09:04.000Z"
    },
    {
-    "title": "How the 'barefoot-luxury' tourism boom in Mexico's Tulum went bust",
-    "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
-    "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T01:58:10.000Z"
+    "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
+    "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
+    "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T23:01:59.000Z"
    },
    {
-    "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
-    "summary": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
-    "link": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T16:36:56.000Z"
-   },
-   {
-    "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
-    "summary": "Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.",
-    "link": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T10:17:07.000Z"
+    "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+    "summary": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
+    "link": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T00:27:37.000Z"
    }
   ],
   "twenty": [
@@ -166,9 +166,9 @@
   "matches": [],
   "headlines": [
    {
-    "title": "Russell leads Bath to record away win at Newcastle",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T23:07:20.000Z"
+    "title": "Beauden who? Russell shows off Prem star quality",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmwy0y7x4pgno?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T10:54:13.000Z"
    },
    {
     "title": "Eight-try Ulster thrash Ospreys in Belfast",
@@ -186,6 +186,11 @@
     "time": "2026-12-18T14:01:45.000Z"
    },
    {
+    "title": "Russell leads Bath to record away win at Newcastle",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T23:07:20.000Z"
+   },
+   {
     "title": "Dragons aim to end Cardiff's decade of dominance",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3n8n790o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-18T12:02:25.000Z"
@@ -199,22 +204,22 @@
     "title": "Gilmore wants Quins repeat against Bristol",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmn8087w2dj3o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-18T16:06:02.000Z"
-   },
-   {
-    "title": "Smith joins Hearn's expanding rugby stable",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T13:17:33.000Z"
    }
   ]
  },
  "cricket": {
   "live": [
    {
-    "title": "South Africa 150/10 v England 187/5 & 372/10 *",
+    "title": "South Africa 160/2 & 150/10 * v England 328/8 & 372/10",
     "link": "https://www.cricinfo.com/ci/engine/match/1525671.html?CMP=OTC-RSS"
    }
   ],
   "headlines": [
+   {
+    "title": "Emotional Root leads England before Ackerman ton",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T15:44:54.000Z"
+   },
    {
     "title": "A day later, England show glimpses of new era",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss",
@@ -249,11 +254,6 @@
     "title": "Nortje derails England's solid start to Fleming era",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-17T15:43:03.000Z"
-   },
-   {
-    "title": "Nortje nicks England wickets in Proteas fightback",
-    "link": "https://www.bbc.co.uk/sounds/play/p0pttywr?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T17:27:00.000Z"
    }
   ]
  },
