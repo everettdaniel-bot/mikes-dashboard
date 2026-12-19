@@ -1,30 +1,48 @@
 {
- "updated": "2026-12-18T23:52:25.664Z",
+ "updated": "2026-12-19T04:58:41.022Z",
  "water": {
   "rhein": {
-   "flow": 714.98,
+   "flow": 689.62,
    "temp": null,
-   "time": "2026-12-18T23:40:00.000Z"
+   "time": "2026-12-19T04:40:00.000Z"
   },
   "thunersee": {
-   "temp": 8.3,
+   "temp": 8.2,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-18T23:40:00.000Z"
+   "time": "2026-12-19T04:40:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
-    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-    "summary": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
-    "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T22:41:40.000Z"
+    "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+    "summary": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+    "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T03:02:12.000Z"
    },
    {
-    "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
-    "summary": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
-    "link": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T16:03:19.000Z"
+    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+    "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-18T23:54:54.000Z"
+   },
+   {
+    "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+    "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+    "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T00:16:22.000Z"
+   },
+   {
+    "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
+    "summary": "The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.",
+    "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T04:28:08.000Z"
+   },
+   {
+    "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+    "summary": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
+    "link": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T00:27:37.000Z"
    },
    {
     "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
@@ -33,34 +51,10 @@
     "time": "2026-12-18T16:36:56.000Z"
    },
    {
-    "title": "Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'",
-    "summary": "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.",
-    "link": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T20:19:17.000Z"
-   },
-   {
     "title": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
     "summary": "Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance.",
     "link": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-18T21:12:38.000Z"
-   },
-   {
-    "title": "Government publishes data on foreign national convictions after legal challenge",
-    "summary": "The department warned the data has \"considerable limitations\" and should not be used to compare offending rates between nationalities.",
-    "link": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T19:55:04.000Z"
-   },
-   {
-    "title": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
-    "summary": "Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.",
-    "link": "https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T12:28:24.000Z"
-   },
-   {
-    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-    "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-    "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T19:55:02.000Z"
    },
    {
     "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
@@ -69,33 +63,31 @@
     "time": "2026-12-18T22:46:45.000Z"
    },
    {
+    "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+    "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+    "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T03:33:24.000Z"
+   },
+   {
     "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
     "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
     "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-18T21:45:15.000Z"
    },
    {
-    "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-    "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+    "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+    "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
     "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T20:23:54.000Z"
+    "time": "2026-12-19T00:33:50.000Z"
    },
    {
-    "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-    "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-    "link": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T14:21:37.000Z"
+    "title": "The best albums and songs of 2026",
+    "summary": "We compiled more than 40 end-of-year lists to create a definitive ranking, including artists from Olivia Rodrigo to Madonna.",
+    "link": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T00:00:00.000Z"
    }
   ],
   "twenty": [
-   {
-    "title": "Measles in Basel: The sick person was in three hospitals - authorities are looking for contact persons",
-    "titleDe": "Masern in Basel: Erkrankte Person war in drei Spitälern – Behörden suchen Kontaktpersonen",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcm11UXBIMURWSlpDM21JUlM1RVBWSlFFU3hkS2JrT040ZlNkejdoNFRmWWphWERPTXEwWjlLMHdMdF9saEZ2UW1DYk91eWtkWjR5YndfS29TYmpuc2pGNmxzeVp1OTJxLXB3d09GYkhURG1nSURGVEI2RXdxYjB4SFZPZklpUHh0T3ozQXZVOHZ1WEdTTVZmM1MyMm1uZndEM05lUklOTVZhYlVOMXdqMlF3?oc=5",
-    "time": "2026-12-17T09:09:21.000Z"
-   },
    {
     "title": "Basel - Zurich in the live ticker: All goals & highlights",
     "titleDe": "Basel - Zürich im Liveticker: Alle Tore & Highlights",
@@ -105,28 +97,20 @@
     "time": "2026-12-17T23:01:56.000Z"
    },
    {
+    "title": "Measles in Basel: The sick person was in three hospitals - authorities are looking for contact persons",
+    "titleDe": "Masern in Basel: Erkrankte Person war in drei Spitälern – Behörden suchen Kontaktpersonen",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcm11UXBIMURWSlpDM21JUlM1RVBWSlFFU3hkS2JrT040ZlNkejdoNFRmWWphWERPTXEwWjlLMHdMdF9saEZ2UW1DYk91eWtkWjR5YndfS29TYmpuc2pGNmxzeVp1OTJxLXB3d09GYkhURG1nSURGVEI2RXdxYjB4SFZPZklpUHh0T3ozQXZVOHZ1WEdTTVZmM1MyMm1uZndEM05lUklOTVZhYlVOMXdqMlF3?oc=5",
+    "time": "2026-12-17T09:09:21.000Z"
+   },
+   {
     "title": "Kanye West stands out with a Chüelig belt",
     "titleDe": "Kanye West fällt mit einem Chüeligurt auf",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWHI0dnJFQnZIRzNmbF9SaS1wRkdtNW9TZ2c3M2VqV0NMQVNHelBGY2s5blVwLUJmSEo2UWVsd3BnbzgyVnJaWmJzX3drQU96N3NGeHdQa0hQSGZJWmNpWnpxN0JRcGhic3ROWG8temVyV3BfTEVYbzZ5a2pya295Qm1LczU0VXZMQ3VwNGRtS25RTE5CMU8tVEpwVGVFRUprNlJWTUVUcUhueS1zWm1ZTWtnMmx5bUpfR25YXw?oc=5",
     "time": "2026-12-18T03:52:52.000Z"
-   },
-   {
-    "title": "Basler (32) goes partially blind in one eye after Wegovy: What is known about the risk of weight loss injections",
-    "titleDe": "Baslerin (32) erblindet nach Wegovy teils auf einem Auge: Was zum Risiko von Abnehmspritzen bekannt ist",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMjdPcjhmTlhwdTdKbDU3ekRpaTUxQWNxM3JTLTdFUFBxaFR6eW93MGx0ak13Qnk5SW45RnlBckNlaXM5enVCTnhvc3hGSDl3aGRXMzUxeDZVNXFwMUV6YU9jcUQ1UmlVUzhPdjVsUXcxT3p4NENtblpMNkYzenZQT0VIc3NFX2FuTWdUVnVob2ZMTEs5SjhiWGVfaHRWZ3h6?oc=5",
-    "time": "2026-12-16T03:54:30.000Z"
-   },
-   {
-    "title": "“I lost 25 kilos thanks to Wegovy – now I’m almost blind”",
-    "titleDe": "«Ich nahm dank Wegovy 25 Kilo ab – jetzt bin ich fast blind»",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOWxTQjRjR0ZGbHVwdGUxcWNKZFAzV0VPS2RxeTQ2Q0dQTlhtU2Y0cXROUUNCaXdUYkNfUFJ4RDk1YVRrWnVCMG5FWTNVaDhobGJkcHE5cG9GaTA2V1hnZHgwVENMaUgzOWpxLWpfTWxfdXBWWTliNHM4LVpTM09kWlZaZU81eWhCR0hhcmxubUVvSmVVbThmNGxySm9lbVUtWlhmT1FPNA?oc=5",
-    "time": "2026-12-16T03:54:23.000Z"
    },
    {
     "title": "Father reports son for middle finger emojis, is proven right – and still pays more than son",
@@ -145,14 +129,6 @@
     "time": "2026-12-16T10:10:34.000Z"
    },
    {
-    "title": "Aargau beats everyone: This is the canton with the freest citizens in Switzerland",
-    "titleDe": "Aargau schlägt alle: Das ist der Kanton mit den freiesten Bürgern der Schweiz",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX2E2eHQ4QmJrQVJ1TzRJcFR6T2dFbzI1YkhSczFhLWVfZHdVOEMzUTY5Wmpic1Y2b2NhWVp6c0JYcjNyR05QLXhoTjVfN3ZtVXJoS0k4X0puNHd0X2VNZ0U4WV9fbkt3ZG51UU9kTGIySnlPbG9NVmJ0Um1NYzFGZjVBVGlYaEVNZ0htVFd5VDhYaWFiREgxTEpJUDNtZksyVFh3?oc=5",
-    "time": "2026-12-16T04:00:02.000Z"
-   },
-   {
     "title": "“We will soon see the first failures of critical infrastructure”",
     "titleDe": "«Werden bald erste Ausfälle kritischer Infrastruktur sehen»",
     "translated": true,
@@ -167,6 +143,22 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUzF0d3lHSzFsMmp0ZGpxTzRoS0ZFeDFDdTNKOU44SXg4ak94bEk5bTlFQVMzVFQtcmJEN3ZGdGFuLTNuTk9GOUFhRzJBS0Y5LUVfMUZ3Qjdnc2pPNVZNSVJaT3ZqY3hmellLWTdFQUJ3M2ZPb0tDU01VRERxQWo3ZzJkUkFnaHAweTZPamN0MlEzTGFEazBTdVRIUUtnS3pJMklBQw?oc=5",
     "time": "2026-12-16T22:01:14.000Z"
+   },
+   {
+    "title": "Christmas Eve and New Year's Eve: This is how early the retailers close their shops",
+    "titleDe": "Heiligabend und Silvester: So früh schliessen die Detailhändler ihre Läden",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWG9LZUVBTVJFOGRUQmhRblp2VlpnaG5fbDJCTy1HcDZFVEdmRjNYVEdqNENWVEFjQWs4ODNrVnpWZ1hxNV9pcGhGaUt2OVRZR0JIQVViUGdYMk5vRDZqNGg2a1BFTE9va3lCd3NHRDgzRWd2Y2FSc3BCLTExNF9sN3Nua2RteDhYdkJZYV9xS1ZBYW1BbExCZVBDd3E5YjBaR2dkTFNUZzFHcTNOaFFiUFRLT3lIa25IQWUtVQ?oc=5",
+    "time": "2026-12-17T13:01:42.000Z"
+   },
+   {
+    "title": "Horoscope",
+    "titleDe": "Horoscope",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE80T0RBb2ZVeVRMUnZlSDdFQkl2ZDNyYllmcmxicERSaC1fdGVFSURVOTNGMDRRN1ZTdU12R3JRaGU?oc=5",
+    "time": "2026-12-18T21:51:43.000Z"
    }
   ]
  },
@@ -218,7 +210,7 @@
  "cricket": {
   "live": [
    {
-    "title": "South Africa 150/10 v England 88/2 & 372/10 *",
+    "title": "South Africa 150/10 v England 372/10 & 88/2 *",
     "link": "https://www.cricinfo.com/ci/engine/match/1525671.html?CMP=OTC-RSS"
    }
   ],
