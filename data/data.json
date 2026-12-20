@@ -1,24 +1,30 @@
 {
- "updated": "2026-12-19T22:57:59.243Z",
+ "updated": "2026-12-20T01:50:54.408Z",
  "water": {
   "rhein": {
-   "flow": 780.26,
+   "flow": 787.7,
    "temp": null,
-   "time": "2026-12-19T22:40:00.000Z"
+   "time": "2026-12-20T01:40:00.000Z"
   },
   "thunersee": {
    "temp": 8.4,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-19T22:40:00.000Z"
+   "time": "2026-12-20T01:40:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
-    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-    "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-    "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T17:22:40.000Z"
+    "title": "Briefings against King over Lords plan must stop, says No 10",
+    "summary": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+    "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T23:21:26.000Z"
+   },
+   {
+    "title": "Police officers injured as Israel anti-government protests turn violent",
+    "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+    "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T00:05:23.000Z"
    },
    {
     "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
@@ -33,16 +39,16 @@
     "time": "2026-12-19T21:49:01.000Z"
    },
    {
+    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+    "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T17:22:40.000Z"
+   },
+   {
     "title": "King's Christmas message to come from Highgrove for first time",
     "summary": "The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.",
     "link": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-19T22:02:29.000Z"
-   },
-   {
-    "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
-    "summary": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
-    "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T10:21:20.000Z"
    },
    {
     "title": "Glasgow carnival ride accident 'was like watching a car crash'",
@@ -51,57 +57,51 @@
     "time": "2026-12-19T17:16:57.000Z"
    },
    {
-    "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
-    "summary": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.",
-    "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T13:17:05.000Z"
+    "title": "Discovering birdsong's secret language during my painful year",
+    "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+    "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T00:17:49.000Z"
    },
    {
-    "title": "Your ultimate guide to 2026's best albums and songs - plus the stories behind them",
-    "summary": "From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music.",
-    "link": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T00:00:00.000Z"
+    "title": "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'",
+    "summary": "The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.",
+    "link": "https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T00:51:47.000Z"
    },
    {
-    "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
-    "summary": "Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.",
-    "link": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T05:57:02.000Z"
+    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+    "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+    "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T23:05:29.000Z"
    },
    {
-    "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-    "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-    "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T01:13:58.000Z"
+    "title": "I asked an AI bot to make my phone calls. Here's what happened",
+    "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+    "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T00:40:33.000Z"
    },
    {
-    "title": "You love your partner, but whose family gets you for Christmas?",
-    "summary": "From alternating between families to going separate ways - couples tell us how they're spending it.",
-    "link": "https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T01:09:04.000Z"
-   },
-   {
-    "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-    "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-    "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T12:37:58.000Z"
+    "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+    "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+    "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T00:49:44.000Z"
    }
   ],
   "twenty": [
    {
-    "title": "FC Basel – FC Zurich: Classic canceled due to heavy rain in St. Jakob-Park",
-    "titleDe": "FC Basel – FC Zürich: Klassiker wegen Starkregen im St. Jakob-Park abgebrochen",
+    "title": "Why did the referee whistle the game at all?",
+    "titleDe": "Warum pfiff der Schiedsrichter das Spiel überhaupt an?",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU0hvUVV3SW1YVDlhb3VmT3p0Q0lacDFtZ3NsTHU1elp2a0pHTlZaWnJUbmdvTlNRZmtkYmwtTk5YWkdHbDBOemFWSVh3SF90eDRXSGE1Zm95QnNIc3pfY3B1Z3M2SUlPdHZvOS0xNURMV1lzQXZaeW40Qk9lZXg2UzhMdFJaZkZ0NVhONUg1TVRVOFQ5VG5uNkRPdHNpVE5ZTzh4Zk5fdFVSamtMdk9FdVpFUUZVTklLanpDSE05ZXQ?oc=5",
     "time": "2026-12-19T20:51:57.000Z"
    },
    {
-    "title": "Info | Basel - Zurich | 18th matchday Super League 2026/2027",
-    "titleDe": "Info | Basel - Zürich | 18. Spieltag Super League 2026/2027",
+    "title": "Lineup | Basel - Zurich | 18th matchday Super League 2026/2027",
+    "titleDe": "Aufstellung | Basel - Zürich | 18. Spieltag Super League 2026/2027",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeFJDeG5XV1kxbFhnOVZNekxzVmo2MEVBaU02dnhLcFI2ZTc4RVlFQi1GTTJGSGlUMWRWX1RSbVVDMjVBTlBBVDVPakhNNnItcEh2UzUtSXcybnJxdlFVdVBNTVg1UmlNNFI4MUdwY1NzRmhidEEzRHVGU3R6WWstZmJDQVJyamV5WXBlR1IySmo0NEUxZDBpWktkOA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcmRndWJtWlp5ejRYdEdUXzN4WG10Tm9zNkhSWjBLWTlqYUpwTk01M1NfQTJEZDdMY056cGtPQWw4RC00MWJ2OHAzeU5MMURUYzRJZlN5LUN1SEZSSHlmU2F6enNCeEE4TWZ3MWtURE41eFZKRlNTR2RkNVNsb1ZXeEUxRnhmeGpYZFVuMkczN3cyUlY1VnlXRXBsSXFSZw?oc=5",
     "time": "2026-12-19T20:20:00.000Z"
    },
    {
@@ -113,7 +113,7 @@
     "time": "2026-12-18T12:55:56.000Z"
    },
    {
-    "title": "Measles in Basel: The sick person was in three hospitals - authorities are looking for contact persons",
+    "title": "Measles in Basel: The sick person was in three hospitals – authorities are looking for contact persons",
     "titleDe": "Masern in Basel: Erkrankte Person war in drei Spitälern – Behörden suchen Kontaktpersonen",
     "translated": true,
     "summary": "",
@@ -134,7 +134,7 @@
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPelNmcVBCNzVUbm05NkNoZFdlblBvVGhQencxb0ZSRDlkMk9pT1VvQ3p3cl9Ldk9DSXBJX0hYMXhkRDNmanhlaGE5UzBUSkRDaGhhcjFVN3BXVHRyVkQ4cG1SbWcycWtTUjd2amFWM0J1aFhNb20tbzFtTUEwLWZRSGRfTUpYQ1haazU0N1Z1cFFna0pWZHhmLXI1ZXY5dU9GaGkybGQtVWpDaW5jb2RrWjdkbTZOSER4Q3c?oc=5",
-    "time": "2026-12-19T21:50:14.000Z"
+    "time": "2026-12-19T21:40:36.000Z"
    },
    {
     "title": "“We will soon see the first failures of critical infrastructure”",
@@ -218,7 +218,7 @@
  "cricket": {
   "live": [
    {
-    "title": "South Africa 160/2 & 150/10 * v England 328/8 & 372/10",
+    "title": "South Africa 160/2 & 150/10 * v England 372/10 & 328/8",
     "link": "https://www.cricinfo.com/ci/engine/match/1525671.html?CMP=OTC-RSS"
    }
   ],
