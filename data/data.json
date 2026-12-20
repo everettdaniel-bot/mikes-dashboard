@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:25:09.447Z",
+ "updated": "2026-12-20T18:48:25.428Z",
  "water": {
   "rhein": {
    "flow": 848.32,
@@ -15,34 +15,46 @@
  "news": {
   "bbc": [
    {
+    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+    "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+    "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T17:57:08.000Z"
+   },
+   {
+    "title": "Watch: BBC reports from Hezbollah protest in Beirut",
+    "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+    "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T16:23:27.000Z"
+   },
+   {
     "title": "Briefings against King over Lords plan must stop, says No 10",
     "summary": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
     "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T11:56:22.000Z"
+    "time": "2026-12-20T16:20:24.000Z"
    },
    {
-    "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
-    "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-    "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T11:14:22.000Z"
-   },
-   {
-    "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
-    "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-    "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T04:15:07.000Z"
-   },
-   {
-    "title": "William dragging tree with family among festive images as Christmas card released",
+    "title": "William drags Christmas tree as family laugh in festive photos",
     "summary": "The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.",
     "link": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-20T13:33:23.000Z"
    },
    {
-    "title": "Seven arrested after teenager injured in suspected shooting",
-    "summary": "Kent Police appeals for witnesses and asks those who saw anything suspicious to contact the force.",
-    "link": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T12:31:31.000Z"
+    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+    "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T15:50:30.000Z"
+   },
+   {
+    "title": "Snow is on the way - but will it last until Christmas?",
+    "summary": "Wintry conditions to start the new week in the festive run-up but milder air is on its way for Christmas itself",
+    "link": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T13:34:53.000Z"
+   },
+   {
+    "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
+    "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+    "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T15:29:13.000Z"
    },
    {
     "title": "Maldives says it has documents showing historic claim to Chagos Islands",
@@ -51,50 +63,38 @@
     "time": "2026-12-20T13:11:23.000Z"
    },
    {
+    "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+    "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+    "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T11:14:22.000Z"
+   },
+   {
+    "title": "Root leads England to statement win in South Africa",
+    "summary": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T14:42:37.000Z"
+   },
+   {
+    "title": "Iran bans sale of GTA 6 over violence and nudity",
+    "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+    "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T09:37:08.000Z"
+   },
+   {
     "title": "This family share a home with young offenders - and say it's tougher than regular prison",
     "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
     "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-20T00:49:44.000Z"
-   },
-   {
-    "title": "Discovering birdsong's secret language during my painful year",
-    "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
-    "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T00:17:49.000Z"
-   },
-   {
-    "title": "His stunning exam results sparked suspicions of cheating, then he was found dead",
-    "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-    "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T23:05:29.000Z"
-   },
-   {
-    "title": "I asked an AI bot to make my phone calls. Here's what happened",
-    "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-    "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T00:40:33.000Z"
-   },
-   {
-    "title": "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'",
-    "summary": "The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.",
-    "link": "https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T00:51:47.000Z"
-   },
-   {
-    "title": "Doctors could have saved my husband's life - but they let him die",
-    "summary": "Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.",
-    "link": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T07:27:37.000Z"
    }
   ],
   "twenty": [
    {
-    "title": "Basel versus Zurich: Jan tests the Christmas capital of Europe - and judges honestly",
-    "titleDe": "Basel gegen Zürich: Jan testet die Weihnachts-Hauptstadt Europas – und urteilt ehrlich",
+    "title": "An acquaintance alerted the police - officers found the man (67) dead",
+    "titleDe": "Eine Bekannte alarmiert die Polizei – Beamte finden Mann (67) tot",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS19TUkItT0wwc3JoZ0tsd0hNWlpVaHpqNXl1LTFFYm4tODhQQkNObW8yN2k0QmxvOGFBNDR3LUlnaWRfdWNCc21seXcxZVdELXpOZHBJTWRQS1M3SWhNUFI1aUZVZExCTjRpQW1iN1A5R0hnUzNHZUN4eTFBR0ZDb0Z5WlZFSW5sVDNYWDhLblBTd1lINzExWlotM0JjODVpWmFLU2RVeHNCTXkxZjYwZjZEMVBtM0s2eWdDbg?oc=5",
-    "time": "2026-12-20T11:03:32.000Z"
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZGtaZlJ0TlVHbjVNR1pVdEZfSFNVMUpDVW1PXzJCX0lpbFdEU2FpMkJfem5LOVN3OWw0N29hRTc5MkwybV9TS1JyeWl4dXAtYlVzaEhvQlZpc2d3OXdJRW95RTlwWmp5TW1QZ0dxdEJMUVI1dm11VjhYeU9yV0hGVGlNN1lOaUk4WjA2MkhGdW9oaGJKZVR4aFAwdHB2ZXZHenc?oc=5",
+    "time": "2026-12-20T15:05:13.000Z"
    },
    {
     "title": "Why did the referee whistle the game at all?",
@@ -129,7 +129,7 @@
     "time": "2026-12-18T03:52:52.000Z"
    },
    {
-    "title": "Seven minutes through Birsfelden, 100 franc fine – court annuls it",
+    "title": "Seven minutes through Birsfelden, 100 franc fine – court overturns it",
     "titleDe": "Sieben Minuten durch Birsfelden, 100 Franken Busse – Gericht hebt sie auf",
     "translated": true,
     "summary": "",
@@ -161,12 +161,12 @@
     "time": "2026-12-19T21:40:36.000Z"
    },
    {
-    "title": "“We will soon see the first failures of critical infrastructure”",
-    "titleDe": "«Werden bald erste Ausfälle kritischer Infrastruktur sehen»",
+    "title": "“I make money from people’s insecurity”: Dermatologist stops using Botox and fillers after 20 years",
+    "titleDe": "«Ich verdiene an der Unsicherheit der Menschen»: Hautarzt hört nach 20 Jahren mit Botox und Fillern auf",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZFJxS2JFYzZCNGkzR195QUxHcldwck9ybXVTQ1JSLXkyMzRrcmlxUV8ydDg4elZuU0hyN0EtQjFVZ09Va2hNaHVyWkVaZVM0ckxSQ1EyclF1ZmV3anFCMGlSYUFGSVRuZlNmRlJUQVo0UnZYNFBjYi1EUm50ME5SaWhNTVpiMlBlZVBPNHpQT1VUUHJmUVVYbExadnpUYWhDM0IzMmRDQ0dfd0tYMTNSWG92VlhDYjg3?oc=5",
-    "time": "2026-12-17T14:59:21.000Z"
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVjlrRFdSTjBBV2VnV3JCVVRjTWpOQTNXQUpiRDVMQzNTTjNZV3BaMmlRVVZCbzhyWXY1QXVhRW5JbURtVXAyNE5KeHJyUTZUemljM05Fd3dZLWM2NG1iNS1Pa3dSU2lWR1N6dUx3STZsUE95WUJCNVlPZUlPM19kNGpJckxKSEpKemlERHFNVEtYUnB2VGhJb0JWcHgtYWtpSk9V?oc=5",
+    "time": "2026-12-19T03:28:24.000Z"
    }
   ]
  },
@@ -174,9 +174,19 @@
   "matches": [],
   "headlines": [
    {
+    "title": "Bristol defeat Harlequins to climb third in Prem",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cklye02l0w18o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T17:01:38.000Z"
+   },
+   {
     "title": "Ford guides Sale to shock win at leaders Leicester",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmj4r7neknr9o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-19T17:13:03.000Z"
+   },
+   {
+    "title": "Sarries suffer first defeat of season - PWR round-up",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cme878e3l749o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T18:02:31.000Z"
    },
    {
     "title": "The team established on Zoom with play-off dreams",
@@ -194,44 +204,44 @@
     "time": "2026-12-19T19:38:13.000Z"
    },
    {
-    "title": "Northampton and Exeter play out entertaining draw",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw4gn1m7e90zo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T20:16:21.000Z"
+    "title": "Wales flanker Botham faces Six Nations fitness race",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwvg2gkxme44o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T18:30:46.000Z"
    },
    {
     "title": "Beauden who? Russell shows off Prem star quality",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmwy0y7x4pgno?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-19T10:54:13.000Z"
-   },
-   {
-    "title": "Connacht beat Edinburgh in nine-try thriller",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmewvwqr5g0go?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T21:48:44.000Z"
-   },
-   {
-    "title": "Cardiff continue derby dominance against Dragons",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c65y1y383lnro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T17:13:29.000Z"
    }
   ]
  },
  "cricket": {
   "live": [
    {
-    "title": "South Africa 332/9 & 150/10 * v England 372/10 & 328/8",
+    "title": "South Africa 332/10 & 150/10 * v England 372/10 & 328/8",
     "link": "https://www.cricinfo.com/ci/engine/match/1525671.html?CMP=OTC-RSS"
    }
   ],
   "headlines": [
    {
+    "title": "England still 'miles off' despite SA win - Root",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T17:47:56.000Z"
+   },
+   {
+    "title": "England begin Fleming era with statement win in South Africa",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T14:42:37.000Z"
+   },
+   {
+    "title": "Has Tribe created selection decision? SA-England player ratings",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T15:04:09.000Z"
+   },
+   {
     "title": "Brook defended after ugly dismissal in first Test",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-19T18:09:04.000Z"
-   },
-   {
-    "title": "Emotional Root leads England before Ackerman ton",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T15:53:14.000Z"
    },
    {
     "title": "A day later, England show glimpses of new era",
@@ -244,11 +254,6 @@
     "time": "2026-12-18T17:41:19.000Z"
    },
    {
-    "title": "Superb England take charge of first Test in SA",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T15:48:04.000Z"
-   },
-   {
     "title": "Talksport commentator Nicholas apologises for suicide remark",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-17T22:05:43.000Z"
@@ -257,19 +262,14 @@
     "title": "Two brothers, two international 50s, one proud dad",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cq0l33kpxejlo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-17T14:59:17.000Z"
-   },
-   {
-    "title": "How debutant Tribe seized the day in the Bullring",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T19:32:40.000Z"
    }
   ]
  },
  "fresh": {
   "bbc": true,
   "twenty": true,
-  "rhein": true,
-  "thunersee": true,
+  "rhein": false,
+  "thunersee": false,
   "rugby": false,
   "cricket": true
  }
