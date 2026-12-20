@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-20T18:48:25.428Z",
+ "updated": "2026-12-20T22:18:00.990Z",
  "water": {
   "rhein": {
-   "flow": 848.32,
+   "flow": 816.04,
    "temp": null,
-   "time": "2026-12-20T14:10:00.000Z"
+   "time": "2026-12-20T22:00:00.000Z"
   },
   "thunersee": {
-   "temp": 8.4,
+   "temp": 8.3,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-20T14:10:00.000Z"
+   "time": "2026-12-20T22:00:00.000Z"
   }
  },
  "news": {
@@ -30,7 +30,7 @@
     "title": "Briefings against King over Lords plan must stop, says No 10",
     "summary": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
     "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T16:20:24.000Z"
+    "time": "2026-12-20T19:08:49.000Z"
    },
    {
     "title": "William drags Christmas tree as family laugh in festive photos",
@@ -51,8 +51,14 @@
     "time": "2026-12-20T13:34:53.000Z"
    },
    {
+    "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+    "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+    "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T21:06:14.000Z"
+   },
+   {
     "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
-    "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+    "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
     "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-20T15:29:13.000Z"
    },
@@ -63,22 +69,16 @@
     "time": "2026-12-20T13:11:23.000Z"
    },
    {
-    "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-    "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-    "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T11:14:22.000Z"
+    "title": "Safety warning issued two years before Glasgow carnival ride accident",
+    "summary": "A child was injured and two women were badly hurt, one of them critically, when the Jumpin' Frog ride malfunctioned on Friday.",
+    "link": "https://www.bbc.co.uk/news/articles/c83vvxr5k903o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T15:38:02.000Z"
    },
    {
-    "title": "Root leads England to statement win in South Africa",
-    "summary": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T14:42:37.000Z"
-   },
-   {
-    "title": "Iran bans sale of GTA 6 over violence and nudity",
-    "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-    "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T09:37:08.000Z"
+    "title": "'Dunesday' helps smash US box office record with $465m weekend",
+    "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+    "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T20:05:13.000Z"
    },
    {
     "title": "This family share a home with young offenders - and say it's tougher than regular prison",
@@ -97,20 +97,20 @@
     "time": "2026-12-20T15:05:13.000Z"
    },
    {
-    "title": "Why did the referee whistle the game at all?",
-    "titleDe": "Warum pfiff der Schiedsrichter das Spiel überhaupt an?",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU0hvUVV3SW1YVDlhb3VmT3p0Q0lacDFtZ3NsTHU1elp2a0pHTlZaWnJUbmdvTlNRZmtkYmwtTk5YWkdHbDBOemFWSVh3SF90eDRXSGE1Zm95QnNIc3pfY3B1Z3M2SUlPdHZvOS0xNURMV1lzQXZaeW40Qk9lZXg2UzhMdFJaZkZ0NVhONUg1TVRVOFQ5VG5uNkRPdHNpVE5ZTzh4Zk5fdFVSamtMdk9FdVpFUUZVTklLanpDSE05ZXQ?oc=5",
-    "time": "2026-12-19T20:51:57.000Z"
-   },
-   {
     "title": "“I don’t know what will happen”: Will Jokanovic stay at FCB?",
     "titleDe": "«Ich weiss nicht, was passieren wird»: Bleibt Jokanovic beim FCB?",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGlCYmFCR3pNcW8tekI1TTRRRGktOU05U3VWQ1hWQmR2Mm9GQWNUVTZPc1lmakpfS3ozVjRCMEJ4dkpnc1czZzBrenpBdEhFU2NEZWNoWUNxaTVTWWtXXzNadm4xRG9MS3hzYmpZNHR0NGdFaWVfekxxaHpVeExnVHRGZ2VHbVc1RzZ4dWpFY1dBT0pfdkw5OA?oc=5",
     "time": "2026-12-20T09:17:26.000Z"
+   },
+   {
+    "title": "Why did the referee whistle the game at all?",
+    "titleDe": "Warum pfiff der Schiedsrichter das Spiel überhaupt an?",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU0hvUVV3SW1YVDlhb3VmT3p0Q0lacDFtZ3NsTHU1elp2a0pHTlZaWnJUbmdvTlNRZmtkYmwtTk5YWkdHbDBOemFWSVh3SF90eDRXSGE1Zm95QnNIc3pfY3B1Z3M2SUlPdHZvOS0xNURMV1lzQXZaeW40Qk9lZXg2UzhMdFJaZkZ0NVhONUg1TVRVOFQ5VG5uNkRPdHNpVE5ZTzh4Zk5fdFVSamtMdk9FdVpFUUZVTklLanpDSE05ZXQ?oc=5",
+    "time": "2026-12-19T20:51:57.000Z"
    },
    {
     "title": "Father reports son for middle finger emojis, is proven right – and still pays more than son",
@@ -129,7 +129,7 @@
     "time": "2026-12-18T03:52:52.000Z"
    },
    {
-    "title": "Seven minutes through Birsfelden, 100 franc fine – court overturns it",
+    "title": "Seven minutes through Birsfelden, 100 franc fine – court annuls it",
     "titleDe": "Sieben Minuten durch Birsfelden, 100 Franken Busse – Gericht hebt sie auf",
     "translated": true,
     "summary": "",
@@ -216,12 +216,7 @@
   ]
  },
  "cricket": {
-  "live": [
-   {
-    "title": "South Africa 332/10 & 150/10 * v England 372/10 & 328/8",
-    "link": "https://www.cricinfo.com/ci/engine/match/1525671.html?CMP=OTC-RSS"
-   }
-  ],
+  "live": [],
   "headlines": [
    {
     "title": "England still 'miles off' despite SA win - Root",
@@ -268,8 +263,8 @@
  "fresh": {
   "bbc": true,
   "twenty": true,
-  "rhein": false,
-  "thunersee": false,
+  "rhein": true,
+  "thunersee": true,
   "rugby": false,
   "cricket": true
  }
