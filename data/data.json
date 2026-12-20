@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-20T01:50:54.408Z",
+ "updated": "2026-12-20T07:57:52.469Z",
  "water": {
   "rhein": {
-   "flow": 787.7,
+   "flow": 824.12,
    "temp": null,
-   "time": "2026-12-20T01:40:00.000Z"
+   "time": "2026-12-20T07:40:00.000Z"
   },
   "thunersee": {
-   "temp": 8.4,
+   "temp": 8.3,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-20T01:40:00.000Z"
+   "time": "2026-12-20T07:40:00.000Z"
   }
  },
  "news": {
@@ -21,22 +21,16 @@
     "time": "2026-12-19T23:21:26.000Z"
    },
    {
-    "title": "Police officers injured as Israel anti-government protests turn violent",
+    "title": "Dozens injured as Israel anti-government protests turn violent",
     "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
     "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T00:05:23.000Z"
+    "time": "2026-12-20T05:48:41.000Z"
    },
    {
-    "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-    "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T20:38:17.000Z"
-   },
-   {
-    "title": "Strictly Come Dancing crowns its latest winner",
-    "summary": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
-    "link": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T21:49:01.000Z"
+    "title": "Vance calls out hecklers as he's booed at conservative conference",
+    "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+    "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T04:15:07.000Z"
    },
    {
     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -45,16 +39,16 @@
     "time": "2026-12-19T17:22:40.000Z"
    },
    {
+    "title": "Strictly Come Dancing crowns its latest winner",
+    "summary": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
+    "link": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T21:49:01.000Z"
+   },
+   {
     "title": "King's Christmas message to come from Highgrove for first time",
     "summary": "The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.",
     "link": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-19T22:02:29.000Z"
-   },
-   {
-    "title": "Glasgow carnival ride accident 'was like watching a car crash'",
-    "summary": "Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.",
-    "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T17:16:57.000Z"
    },
    {
     "title": "Discovering birdsong's secret language during my painful year",
@@ -63,13 +57,13 @@
     "time": "2026-12-20T00:17:49.000Z"
    },
    {
-    "title": "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'",
-    "summary": "The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.",
-    "link": "https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T00:51:47.000Z"
+    "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+    "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+    "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T00:49:44.000Z"
    },
    {
-    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+    "title": "His stunning exam results sparked suspicions of cheating - then he was found dead",
     "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
     "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-19T23:05:29.000Z"
@@ -81,10 +75,16 @@
     "time": "2026-12-20T00:40:33.000Z"
    },
    {
-    "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-    "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-    "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T00:49:44.000Z"
+    "title": "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'",
+    "summary": "The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.",
+    "link": "https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T00:51:47.000Z"
+   },
+   {
+    "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+    "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+    "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T01:15:27.000Z"
    }
   ],
   "twenty": [
@@ -97,12 +97,12 @@
     "time": "2026-12-19T20:51:57.000Z"
    },
    {
-    "title": "Lineup | Basel - Zurich | 18th matchday Super League 2026/2027",
-    "titleDe": "Aufstellung | Basel - Zürich | 18. Spieltag Super League 2026/2027",
+    "title": "Last chance for Jokanovic? FCB meets FC Zurich in the classic",
+    "titleDe": "Letzte Chance für Jokanovic? Der FCB trifft im Klassiker auf den FC Zürich",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcmRndWJtWlp5ejRYdEdUXzN4WG10Tm9zNkhSWjBLWTlqYUpwTk01M1NfQTJEZDdMY056cGtPQWw4RC00MWJ2OHAzeU5MMURUYzRJZlN5LUN1SEZSSHlmU2F6enNCeEE4TWZ3MWtURE41eFZKRlNTR2RkNVNsb1ZXeEUxRnhmeGpYZFVuMkczN3cyUlY1VnlXRXBsSXFSZw?oc=5",
-    "time": "2026-12-19T20:20:00.000Z"
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcFNyRzlkMC1JYjc5Nm0xTGZHdlN4eE5EQ3BuNGllZm80WXRObzg4bElLY2NQYmZOcV9USHNHSXNsemFhY0lMY2dCaTRwY3ktS25QVm9yTmtWWTdjYUI2OG5LLUJsanU4SXgtS0NhY2M2NGlKT3BLTFVPVEphaHBEZDFiM0tnekQwc1JoTktGclYzUGUwWnZibmQ0TnFSSTlJ?oc=5",
+    "time": "2026-12-20T07:06:00.000Z"
    },
    {
     "title": "Father reports son for middle finger emojis, is proven right – and still pays more than son",
@@ -127,6 +127,14 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWHI0dnJFQnZIRzNmbF9SaS1wRkdtNW9TZ2c3M2VqV0NMQVNHelBGY2s5blVwLUJmSEo2UWVsd3BnbzgyVnJaWmJzX3drQU96N3NGeHdQa0hQSGZJWmNpWnpxN0JRcGhic3ROWG8temVyV3BfTEVYbzZ5a2pya295Qm1LczU0VXZMQ3VwNGRtS25RTE5CMU8tVEpwVGVFRUprNlJWTUVUcUhueS1zWm1ZTWtnMmx5bUpfR25YXw?oc=5",
     "time": "2026-12-18T03:52:52.000Z"
+   },
+   {
+    "title": "“The attacks don’t hit tanks, but hospitals, communities and SMEs”: dispute over the best cyber protection",
+    "titleDe": "«Die Angriffe treffen nicht Panzer, sondern Spitäler, Gemeinden und KMU»: Streit um den besten Cyberschutz",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUW9lZkpDX2ZXT054czdqRHRWWGxZY192VFF5X2pwTUk2MkhNLTRkc0dvUnh3RG03Um5Yc21EeExPNW1IQ244ejhVSVlFRmxEYWRmUl90THhjOEpicXhHSmZnTE1YakYwQnRISTVNOWIxUm1VY2ptZmN0TnB2R2lDQkRSaHRvNlRCbGZSRVFFU3N5RklVVG9CakJRSUQ1bTBRNzZKQWhaRDI1MWpPdEZFYVU0MA?oc=5",
+    "time": "2026-12-20T03:23:20.000Z"
    },
    {
     "title": "“It hurts a lot”: Referee Schärer explains FCB’s abandonment against FCZ after 13 minutes",
@@ -159,14 +167,6 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWG9LZUVBTVJFOGRUQmhRblp2VlpnaG5fbDJCTy1HcDZFVEdmRjNYVEdqNENWVEFjQWs4ODNrVnpWZ1hxNV9pcGhGaUt2OVRZR0JIQVViUGdYMk5vRDZqNGg2a1BFTE9va3lCd3NHRDgzRWd2Y2FSc3BCLTExNF9sN3Nua2RteDhYdkJZYV9xS1ZBYW1BbExCZVBDd3E5YjBaR2dkTFNUZzFHcTNOaFFiUFRLT3lIa25IQWUtVQ?oc=5",
     "time": "2026-12-17T13:01:42.000Z"
-   },
-   {
-    "title": "Horoscope",
-    "titleDe": "Horoscope",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE80T0RBb2ZVeVRMUnZlSDdFQkl2ZDNyYllmcmxicERSaC1fdGVFSURVOTNGMDRRN1ZTdU12R3JRaGU?oc=5",
-    "time": "2026-12-18T21:51:43.000Z"
    }
   ]
  },
@@ -179,6 +179,11 @@
     "time": "2026-12-19T17:13:03.000Z"
    },
    {
+    "title": "The team established on Zoom with play-off dreams",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm4gng7prw11o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T06:23:59.000Z"
+   },
+   {
     "title": "Sheehan treble as seven-try Leinster beat Glasgow",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-19T19:27:52.000Z"
@@ -187,11 +192,6 @@
     "title": "Williams stars in Sarries win on Gloucester return",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cxvg2yj773y1o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-19T19:38:13.000Z"
-   },
-   {
-    "title": "Cardiff continue derby dominance against Dragons",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c65y1y383lnro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T17:13:29.000Z"
    },
    {
     "title": "Northampton and Exeter play out entertaining draw",
@@ -209,16 +209,16 @@
     "time": "2026-12-19T21:48:44.000Z"
    },
    {
-    "title": "Eight-try Ulster thrash Ospreys in Belfast",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwy7r7kjvlxvo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T22:07:28.000Z"
+    "title": "Cardiff continue derby dominance against Dragons",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c65y1y383lnro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T17:13:29.000Z"
    }
   ]
  },
  "cricket": {
   "live": [
    {
-    "title": "South Africa 160/2 & 150/10 * v England 372/10 & 328/8",
+    "title": "South Africa 160/2 & 150/10 * v England 328/8 & 372/10",
     "link": "https://www.cricinfo.com/ci/engine/match/1525671.html?CMP=OTC-RSS"
    }
   ],
