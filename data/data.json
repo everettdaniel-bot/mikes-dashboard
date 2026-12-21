@@ -1,90 +1,90 @@
 {
- "updated": "2026-12-21T07:50:42.375Z",
+ "updated": "2026-12-21T17:51:21.207Z",
  "water": {
   "rhein": {
-   "flow": 770.1,
+   "flow": 846.31,
    "temp": null,
-   "time": "2026-12-21T07:40:00.000Z"
+   "time": "2026-12-21T17:40:00.000Z"
   },
   "thunersee": {
-   "temp": 8.2,
+   "temp": 8.4,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-21T07:40:00.000Z"
+   "time": "2026-12-21T17:40:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
-    "title": "Joanne Young says she will look ex-husband in the eye at sentencing over abuse",
-    "summary": "Joanne Young was drugged, raped and advertised for sex online by her husband over a 13-year period.",
-    "link": "https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T06:16:59.000Z"
+    "title": "'There is hope and there is a life after this' - Joanne Young speaks after sentencing",
+    "summary": "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.",
+    "link": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T17:07:34.000Z"
    },
    {
-    "title": "Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92",
-    "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-    "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T05:35:00.000Z"
+    "title": "PM vows to take action after anonymous briefings against the King",
+    "summary": "Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.",
+    "link": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T12:58:47.000Z"
    },
    {
-    "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-    "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
-    "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T21:06:14.000Z"
+    "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
+    "summary": "Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.",
+    "link": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T17:36:01.000Z"
    },
    {
-    "title": "Councils confident they can offer all rough sleepers route off street by Christmas",
-    "summary": "The government has reported data from November after promising everyone rough sleeping in England would be offered a route off the street by Christmas.",
-    "link": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T07:37:50.000Z"
+    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+    "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T14:53:39.000Z"
    },
    {
-    "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-    "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-    "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T00:12:22.000Z"
+    "title": "Tina Daheley named as new BBC Breakfast host",
+    "summary": "The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.",
+    "link": "https://www.bbc.co.uk/news/articles/cmy88x125nz7o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T11:00:09.000Z"
    },
    {
-    "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
-    "summary": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T18:53:52.000Z"
+    "title": "Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals",
+    "summary": "There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.",
+    "link": "https://www.bbc.co.uk/news/articles/c804wxv7nl65o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T10:11:38.000Z"
    },
    {
-    "title": "Watch: Tomasz Schafernaker presents his last forecast for BBC",
-    "summary": "Tomasz Schafernaker presented his last BBC weather forecast during the News at Ten programme on Sunday night, after 25 years working for the British broadcaster.",
-    "link": "https://www.bbc.co.uk/news/videos/ckgeedqwndrro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T23:52:22.000Z"
+    "title": "Hormuz ship attacks reach new weekly record",
+    "summary": "Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and northern Gulf between 14 and 20 December.",
+    "link": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T14:02:10.000Z"
    },
    {
-    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-    "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-    "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T06:32:34.000Z"
+    "title": "Alzheimer's jab trial shows early signs of promise - but experts are cautious",
+    "summary": "The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.",
+    "link": "https://www.bbc.co.uk/news/articles/crjww3pj4pzyo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T14:44:25.000Z"
    },
    {
-    "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-    "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
-    "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T07:25:04.000Z"
+    "title": "China vows measures against US laws to restrict AI chip exports",
+    "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+    "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T15:54:41.000Z"
    },
    {
-    "title": "Briefings against King over Lords plan must stop, says No 10",
-    "summary": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
-    "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T19:08:49.000Z"
+    "title": "Two rides shut down by inspectors day before Glasgow carnival accident",
+    "summary": "The Health and Safety Executive took enforcement action after \"concerns were identified\" with the Lifting Cyclone Twist and XS Miami rides.",
+    "link": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T17:15:26.000Z"
    },
    {
-    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-    "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-    "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T03:20:39.000Z"
+    "title": "Greenland's PM says plan made in case he was seized by US",
+    "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+    "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T16:47:35.000Z"
    },
    {
-    "title": "European investigators to arrive in Serbia to help establish cause of deadly explosion",
-    "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-    "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T05:14:59.000Z"
+    "title": "When are roads busiest and have I missed the last post? Your essential guide to Christmas",
+    "summary": "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.",
+    "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T15:32:24.000Z"
    }
   ],
   "twenty": [
@@ -174,14 +174,29 @@
   "matches": [],
   "headlines": [
    {
-    "title": "Bristol defeat Harlequins to climb third in Prem",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cklye02l0w18o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T17:01:38.000Z"
+    "title": "Sale set sail, Itoje's retro role and a dual-sport draw - Prem talking points",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c9p881lynx65o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T14:22:07.000Z"
+   },
+   {
+    "title": "Baxter pleased Exeter 'turned up' in Saints draw",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmkggw9kzd7do?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T11:29:01.000Z"
    },
    {
     "title": "Four festive derbies key for Welsh URC prospects",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cknvvy535y0qo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-21T04:23:40.000Z"
+   },
+   {
+    "title": "Ex-Wales captain Dallavalle leaves Gloucester-Hartpury",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6vggezw88vlo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T12:03:53.000Z"
+   },
+   {
+    "title": "Bristol defeat Harlequins to climb third in Prem",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cklye02l0w18o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-20T17:01:38.000Z"
    },
    {
     "title": "Sarries suffer first defeat of season - PWR round-up",
@@ -194,30 +209,25 @@
     "time": "2026-12-19T17:13:03.000Z"
    },
    {
-    "title": "The team established on Zoom with play-off dreams",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm4gng7prw11o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T06:23:59.000Z"
-   },
-   {
     "title": "Sheehan treble as seven-try Leinster beat Glasgow",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-19T19:27:52.000Z"
-   },
-   {
-    "title": "Wales flanker Botham faces Six Nations fitness race",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwvg2gkxme44o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T18:30:46.000Z"
-   },
-   {
-    "title": "Williams stars in Sarries win on Gloucester return",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cxvg2yj773y1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T19:38:13.000Z"
    }
   ]
  },
  "cricket": {
   "live": [],
   "headlines": [
+   {
+    "title": "'People expected us to get smashed' - Atkinson on 'huge' win",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T12:00:06.000Z"
+   },
+   {
+    "title": "Stokes named Kolkata Knight Riders captain",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T15:34:29.000Z"
+   },
    {
     "title": "Professional & disciplined England is just what was needed - Agnew",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o?at_medium=RSS&at_campaign=rss",
@@ -247,22 +257,12 @@
     "title": "A day later, England show glimpses of new era",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-18T19:41:25.000Z"
-   },
-   {
-    "title": "Middlesex & Cornish guilty of conduct breaches against female staff",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-18T17:41:19.000Z"
-   },
-   {
-    "title": "Talksport commentator Nicholas apologises for suicide remark",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-17T22:05:43.000Z"
    }
   ]
  },
  "fresh": {
   "bbc": true,
-  "twenty": true,
+  "twenty": false,
   "rhein": true,
   "thunersee": true,
   "rugby": false,
