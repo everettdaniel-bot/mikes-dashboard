@@ -1,72 +1,78 @@
 {
- "updated": "2026-12-21T17:51:21.207Z",
+ "updated": "2026-12-22T00:26:23.539Z",
  "water": {
   "rhein": {
-   "flow": 846.31,
+   "flow": 740.22,
    "temp": null,
-   "time": "2026-12-21T17:40:00.000Z"
+   "time": "2026-12-22T00:10:00.000Z"
   },
   "thunersee": {
-   "temp": 8.4,
+   "temp": 8.3,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-21T17:40:00.000Z"
+   "time": "2026-12-22T00:10:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
-    "title": "'There is hope and there is a life after this' - Joanne Young speaks after sentencing",
+    "title": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
+    "summary": "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.",
+    "link": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T19:25:27.000Z"
+   },
+   {
+    "title": "'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing",
     "summary": "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.",
     "link": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-21T17:07:34.000Z"
    },
    {
-    "title": "PM vows to take action after anonymous briefings against the King",
-    "summary": "Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.",
-    "link": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T12:58:47.000Z"
+    "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+    "summary": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
+    "link": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-22T00:08:36.000Z"
+   },
+   {
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T22:52:24.000Z"
    },
    {
     "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
     "summary": "Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.",
     "link": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T17:36:01.000Z"
+    "time": "2026-12-21T21:13:41.000Z"
    },
    {
-    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-    "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T14:53:39.000Z"
+    "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+    "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+    "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T17:59:27.000Z"
    },
    {
-    "title": "Tina Daheley named as new BBC Breakfast host",
-    "summary": "The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.",
-    "link": "https://www.bbc.co.uk/news/articles/cmy88x125nz7o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T11:00:09.000Z"
+    "title": "Cambridge chancellor asked to step back after misconduct allegations",
+    "summary": "The University Council says furthers concerns have been raised regarding Lord Chris Smith.",
+    "link": "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T18:53:31.000Z"
    },
    {
-    "title": "Dogs, donkeys, denim: How William and Harry's Christmas cards compare with Europe's royals",
-    "summary": "There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards.",
-    "link": "https://www.bbc.co.uk/news/articles/c804wxv7nl65o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T10:11:38.000Z"
+    "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+    "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+    "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T22:44:35.000Z"
    },
    {
-    "title": "Hormuz ship attacks reach new weekly record",
-    "summary": "Thirteen vessels, mostly oil tankers, were reportedly struck in the strait and northern Gulf between 14 and 20 December.",
-    "link": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T14:02:10.000Z"
+    "title": "SpaceX successfully catches booster after Starship rocket launch",
+    "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
+    "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T22:13:31.000Z"
    },
    {
-    "title": "Alzheimer's jab trial shows early signs of promise - but experts are cautious",
-    "summary": "The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.",
-    "link": "https://www.bbc.co.uk/news/articles/crjww3pj4pzyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T14:44:25.000Z"
-   },
-   {
-    "title": "China vows measures against US laws to restrict AI chip exports",
-    "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-    "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T15:54:41.000Z"
+    "title": "Man City appeal hearing concludes with outcome expected in January",
+    "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T21:09:37.000Z"
    },
    {
     "title": "Two rides shut down by inspectors day before Glasgow carnival accident",
@@ -79,15 +85,25 @@
     "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
     "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-21T16:47:35.000Z"
-   },
-   {
-    "title": "When are roads busiest and have I missed the last post? Your essential guide to Christmas",
-    "summary": "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.",
-    "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T15:32:24.000Z"
    }
   ],
   "twenty": [
+   {
+    "title": "From Baden to Basel: Getaway car is left behind, the driver escapes",
+    "titleDe": "Von Baden bis Basel: Fluchtwagen bleibt zurück, der Fahrer entkommt",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZDRKSVFFd3JYUENyNVp0eFoyclowZlg2M2FtSTBvMmNaaGVaNDJLeGdHYnFuRWtTaDZsUDhmLTV0dmFIRWxTUTB0TWNvZXhaRHk4dFRMRlJDdkpOazctSmlrclFyRkJ5RTlaRDg3WlFJdXNsakk1SDIxY1NCVDZVRktaZTlCNHlzT2NnVHFsSVRNTGFVa1lRc2NoQ2JwZ0pzakpZQlZqZmE?oc=5",
+    "time": "2026-12-21T10:39:04.000Z"
+   },
+   {
+    "title": "Customs check in Basel: pistol in the driver's door, tomahawk next to the seat - and the driver doesn't have a driver's license",
+    "titleDe": "Zoll-Kontrolle in Basel: Pistole in der Fahrertür, Tomahawk neben dem Sitz – und der Fahrer hat keinen Führerschein",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZndHRHJDd3pwNjJEX3l1Z1l5U1F6LWZBLWV1Zk1YSVU1aE5Yc1l5elpCd1ctMUNBbGVrWWlxMmxMZEtBTGZETUU5Q3dOQjQtand0b3lnWUZVSEt2QUpwYzYwZ0Nnd053QWliMUI0aEVINE9lM3JNVldVbWJFbllNWXBQNFFDU0NwU0FCbEdhVS1sSGdFRFNURXgxak00bGNvTmV1NXl1TQ?oc=5",
+    "time": "2026-12-21T09:00:16.000Z"
+   },
    {
     "title": "An acquaintance alerted the police - officers found the man (67) dead",
     "titleDe": "Eine Bekannte alarmiert die Polizei – Beamte finden Mann (67) tot",
@@ -97,11 +113,11 @@
     "time": "2026-12-20T15:05:13.000Z"
    },
    {
-    "title": "“I don’t know what will happen”: Will Jokanovic stay at FCB?",
-    "titleDe": "«Ich weiss nicht, was passieren wird»: Bleibt Jokanovic beim FCB?",
+    "title": "“My plane leaves tomorrow – I don’t know what’s going to happen.”",
+    "titleDe": "«Morgen geht mein Flieger – weiss nicht, was passiert»",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWGlCYmFCR3pNcW8tekI1TTRRRGktOU05U3VWQ1hWQmR2Mm9GQWNUVTZPc1lmakpfS3ozVjRCMEJ4dkpnc1czZzBrenpBdEhFU2NEZWNoWUNxaTVTWWtXXzNadm4xRG9MS3hzYmpZNHR0NGdFaWVfekxxaHpVeExnVHRGZ2VHbVc1RzZ4dWpFY1dBT0pfdkw5OA?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPODQwUGNLRVhkVkh5b2huYjFxZDBkdFpzQUVOdEtLY25adzZrTUJMQm5NbmpIakxka0R6aDg2SHBLbjMzV3A5OVlhU3VoekNHTWFSUVNnWlpFdjRMOHB2YjBTYTBUb0xQUlhlVDB3Ry11ZVIzeXVadjVqRUk2NmtaNEF0WHRZQWxxS0piVjRJT1NNSTJDbVozTW50TDVReXhBRGR6angydFlyRnZFWGNV?oc=5",
     "time": "2026-12-20T09:17:26.000Z"
    },
    {
@@ -121,12 +137,12 @@
     "time": "2026-12-19T20:51:57.000Z"
    },
    {
-    "title": "Father reports son for middle finger emojis, is proven right - and still pays more than son",
-    "titleDe": "Vater zeigt Sohn wegen Mittelfinger-Emojis an, bekommt recht – und zahlt trotzdem mehr als der Sohn",
+    "title": "From pretzel king to Migros boss: This is Thomas Eisele",
+    "titleDe": "Vom Brezelkönig zum Migros-Chef: Das ist Thomas Eisele",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdHBjWXE5Wk93ZHF2OXBNSDkwRDl4SXVNV2w5OEpJRVU4SlVyVjFPRFZmcUtTWlZpTkNjYWw5elg3a1lLTGFDTldKR0ZxbTlWREJ3SGFLMU5mYmUtdm5GTTZMRGtyeHgxeEczT2duNFAxTkxkcDJ5dXBPTGJXQlBycnFuRXNHV0xqYmVsVzJVcEE2NFNqUV9scngzU1RaRkN1NXdNeVJHc2NqdmVq?oc=5",
-    "time": "2026-12-18T12:55:56.000Z"
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTi15Mk9WQU5oRDNXQnYtVnNPeU1Lak5qWHVzeGZBSER2aVo0cmltd3NBMEJGQWNqNEZsQUpHMDktN3hOcWozQWF4SkMxdDF0YVpjOHg2MEpFTHVGT2hBSmpkczVySlJScXVMdzNYMFMyZlNUUDRycUhmNlVIck1KdzQ3djlzT2VXX3N4RVlHYkZLTnZ2enNSaVpnSm1OQlE0TzJ4bUZXcHctRW93ajJoSg?oc=5",
+    "time": "2026-12-21T11:23:04.000Z"
    },
    {
     "title": "Seven minutes through Birsfelden, 100 franc fine – court annuls it",
@@ -135,14 +151,6 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaE9pbG5POWlFZHF1WjRlUm5NZ1o4LXcyYnlZQm1FTXNBclVybEJJSE5rUjloZWVySjhCYUlrcEdmd2o4SXdDal9hNzJiem9WTE9uc0JjclUyMWNORXBrdURobjkwdVdlTjdBdDB3N2NaSnhrcnBuR2dkRUU2YUNFN0pFM2ZVZDJWUGd1SFVpUlNyekNkTEE?oc=5",
     "time": "2026-12-20T13:06:30.000Z"
-   },
-   {
-    "title": "“The attacks don’t hit tanks, but hospitals, communities and SMEs”: dispute over the best cyber protection",
-    "titleDe": "«Die Angriffe treffen nicht Panzer, sondern Spitäler, Gemeinden und KMU»: Streit um den besten Cyberschutz",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUW9lZkpDX2ZXT054czdqRHRWWGxZY192VFF5X2pwTUk2MkhNLTRkc0dvUnh3RG03Um5Yc21EeExPNW1IQ244ejhVSVlFRmxEYWRmUl90THhjOEpicXhHSmZnTE1YakYwQnRISTVNOWIxUm1VY2ptZmN0TnB2R2lDQkRSaHRvNlRCbGZSRVFFU3N5RklVVG9CakJRSUQ1bTBRNzZKQWhaRDI1MWpPdEZFYVU0MA?oc=5",
-    "time": "2026-12-20T03:23:20.000Z"
    },
    {
     "title": "Wegovy and Ozempic: What doctors should explain about the risk of vision loss",
@@ -159,14 +167,6 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPelNmcVBCNzVUbm05NkNoZFdlblBvVGhQencxb0ZSRDlkMk9pT1VvQ3p3cl9Ldk9DSXBJX0hYMXhkRDNmanhlaGE5UzBUSkRDaGhhcjFVN3BXVHRyVkQ4cG1SbWcycWtTUjd2amFWM0J1aFhNb20tbzFtTUEwLWZRSGRfTUpYQ1haazU0N1Z1cFFna0pWZHhmLXI1ZXY5dU9GaGkybGQtVWpDaW5jb2RrWjdkbTZOSER4Q3c?oc=5",
     "time": "2026-12-19T21:40:36.000Z"
-   },
-   {
-    "title": "“I make money from people’s insecurity”: Dermatologist stops using Botox and fillers after 20 years",
-    "titleDe": "«Ich verdiene an der Unsicherheit der Menschen»: Hautarzt hört nach 20 Jahren mit Botox und Fillern auf",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVjlrRFdSTjBBV2VnV3JCVVRjTWpOQTNXQUpiRDVMQzNTTjNZV3BaMmlRVVZCbzhyWXY1QXVhRW5JbURtVXAyNE5KeHJyUTZUemljM05Fd3dZLWM2NG1iNS1Pa3dSU2lWR1N6dUx3STZsUE95WUJCNVlPZUlPM19kNGpJckxKSEpKemlERHFNVEtYUnB2VGhJb0JWcHgtYWtpSk9V?oc=5",
-    "time": "2026-12-19T03:28:24.000Z"
    }
   ]
  },
@@ -189,29 +189,29 @@
     "time": "2026-12-21T04:23:40.000Z"
    },
    {
+    "title": "Byrne joins Castres on loan for rest of season",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c68jjlz8vme4o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T18:53:08.000Z"
+   },
+   {
+    "title": "McFarland 'excited' by Kingston Park renovation",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cjn55rddwx72o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T18:22:46.000Z"
+   },
+   {
     "title": "Ex-Wales captain Dallavalle leaves Gloucester-Hartpury",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6vggezw88vlo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-21T12:03:53.000Z"
    },
    {
-    "title": "Bristol defeat Harlequins to climb third in Prem",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cklye02l0w18o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T17:01:38.000Z"
+    "title": "Munster sign fly-half Thompson on short-term deal",
+    "link": "https://www.bbc.co.uk/sport/articles/cqy776z2dzy0o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T17:38:50.000Z"
    },
    {
     "title": "Sarries suffer first defeat of season - PWR round-up",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cme878e3l749o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-20T18:02:31.000Z"
-   },
-   {
-    "title": "Ford guides Sale to shock win at leaders Leicester",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmj4r7neknr9o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T17:13:03.000Z"
-   },
-   {
-    "title": "Sheehan treble as seven-try Leinster beat Glasgow",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T19:27:52.000Z"
    }
   ]
  },
@@ -262,7 +262,7 @@
  },
  "fresh": {
   "bbc": true,
-  "twenty": false,
+  "twenty": true,
   "rhein": true,
   "thunersee": true,
   "rugby": false,
