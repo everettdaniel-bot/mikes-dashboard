@@ -1,48 +1,78 @@
 {
- "updated": "2026-12-22T14:56:15.351Z",
+ "updated": "2026-12-22T20:48:49.641Z",
  "water": {
   "rhein": {
-   "flow": 715.66,
+   "flow": 760.61,
    "temp": null,
-   "time": "2026-12-22T14:40:00.000Z"
+   "time": "2026-12-22T20:40:00.000Z"
   },
   "thunersee": {
-   "temp": 8.3,
+   "temp": 8.2,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-22T14:40:00.000Z"
+   "time": "2026-12-22T20:30:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
-    "title": "Sixth man jailed for sexual abuse of Joanne Young",
-    "summary": "Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.",
-    "link": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T14:15:43.000Z"
+    "title": "Police hunt seventh suspect in Joanne Young case",
+    "summary": "Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.",
+    "link": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-22T19:01:53.000Z"
    },
    {
-    "title": "Burnham says men and boys need to call out abuse after Joanne Young case",
-    "summary": "Rape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\".",
-    "link": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T13:31:04.000Z"
+    "title": "What we know about Ukraine's new ballistic missile",
+    "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+    "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-22T20:04:03.000Z"
    },
    {
-    "title": "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager",
-    "summary": "The boy will be sentenced next year after being found guilty of Lilly Jones' murder.",
-    "link": "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T06:15:16.000Z"
+    "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+    "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+    "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-22T15:18:27.000Z"
    },
    {
-    "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-    "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
-    "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T10:12:07.000Z"
+    "title": "SpaceX makes historic double catch of Starship rocket",
+    "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+    "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-22T20:13:34.000Z"
    },
    {
-    "title": "PM says smartphones for young children like giving them cigarettes",
-    "summary": "Andy Burnham says new guidance will help parents who are facing pressure to buy their young children phones.",
-    "link": "https://www.bbc.co.uk/news/articles/crkgg98k2j7eo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T11:33:04.000Z"
+    "title": "Six members of Maradona's medical team guilty of contributing to his death",
+    "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+    "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-22T17:58:06.000Z"
+   },
+   {
+    "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
+    "summary": "She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.",
+    "link": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-22T20:27:10.000Z"
+   },
+   {
+    "title": "Festive 1p supermarket veg sale causes farmer fury",
+    "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+    "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-22T15:02:11.000Z"
+   },
+   {
+    "title": "Pair jailed for stealing cars worth £2.6m to ship to UAE",
+    "summary": "Youcef Zourdani and Bilal Owaid cherry-picked cars - mostly new Land Rovers, Toyotas and Lexus - in supermarket car parks and on London roads.",
+    "link": "https://www.bbc.co.uk/news/articles/c61wr0jjdzp7o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-22T17:41:51.000Z"
+   },
+   {
+    "title": "Man convicted of threatening Andrew Mountbatten-Windsor",
+    "summary": "Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.",
+    "link": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-22T16:02:27.000Z"
+   },
+   {
+    "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+    "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-22T19:51:49.000Z"
    },
    {
     "title": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
@@ -51,40 +81,10 @@
     "time": "2026-12-22T12:51:13.000Z"
    },
    {
-    "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-    "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-    "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T12:57:35.000Z"
-   },
-   {
-    "title": "Iranians tell of escalating torture and executions",
-    "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-    "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T06:00:17.000Z"
-   },
-   {
-    "title": "Major Xbox outage stops some gamers from logging in and playing games",
-    "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-    "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T14:22:21.000Z"
-   },
-   {
-    "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-    "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-    "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T14:07:48.000Z"
-   },
-   {
-    "title": "Watch: Winter solstice sunrise celebrations at Stonehenge",
-    "summary": "There was drumming and chanting at Stonehenge after the UK had its shortest day of the year.",
-    "link": "https://www.bbc.co.uk/news/videos/cwvgglpy4klko?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T10:03:59.000Z"
-   },
-   {
-    "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
-    "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
-    "link": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T01:03:42.000Z"
+    "title": "Things we learned (and some we didn't) in The Legend of Zelda movie trailer",
+    "summary": "The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April.",
+    "link": "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-22T17:18:30.000Z"
    }
   ],
   "twenty": [
@@ -103,6 +103,14 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY2c5alFzUFRwTzNWZEZURFpCM2hwZ05aUVppWUtwLU56c3dWVWg2R2RHb3FiSmhKSXFFM09zQkRId3JTU2gwZmVkTGsyaUUzV214M2gtXzhPME9mbGI0VkN2UU52T3FpRzBWOTJmdjFxRC1ieDJHdnZ6NzBuNWp0ZVhRYnlUcE9tbFcxNGNxLURQLUtKV1hfTGd1TQ?oc=5",
     "time": "2026-12-22T09:26:08.000Z"
+   },
+   {
+    "title": "Measles outbreak in Basel: Can I still celebrate Christmas?",
+    "titleDe": "Masernausbruch in Basel: Kann ich trotzdem Weihnachten feiern?",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMms5MjFaemRHNzdacHlQaFEydmpNaFFnWFJoa2NYM0FkbktoaHJUMEJKX1hnMlJqdTBBQkpWQlFzSXEyc0tzMF9mdFJWN0M4ZUk4MzlZcV8yaGxNRlg4bUFNVTdlRF9RR1UxYjFtaEVHdXhjcUFDVXFteDZVMlh1TGg1QmoyU2REU3BCaEVLdWIwQ3hnTngxSDNDbHhiTE9KekswXzVGQ1Q0UkNMc2Y5YXE5alEwT0RXMzJFMlNLbzRXUQ?oc=5",
+    "time": "2026-12-22T15:48:15.000Z"
    },
    {
     "title": "Beaten, spat on, kicked: violence occurs in every 60th deployment of the Basel medical service",
@@ -159,20 +167,17 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTi15Mk9WQU5oRDNXQnYtVnNPeU1Lak5qWHVzeGZBSER2aVo0cmltd3NBMEJGQWNqNEZsQUpHMDktN3hOcWozQWF4SkMxdDF0YVpjOHg2MEpFTHVGT2hBSmpkczVySlJScXVMdzNYMFMyZlNUUDRycUhmNlVIck1KdzQ3djlzT2VXX3N4RVlHYkZLTnZ2enNSaVpnSm1OQlE0TzJ4bUZXcHctRW93ajJoSg?oc=5",
     "time": "2026-12-21T11:23:04.000Z"
-   },
-   {
-    "title": "Over 100 hours of overtime: How the post office wants to relieve the burden on its postmen in Lausen",
-    "titleDe": "Über 100 Überstunden: Wie die Post ihre Pöstler in Lausen entlasten will",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZG8wUkZ5UjIwbTJvcXVlWFJ5eThXQVQzVFNQUVJtcGtPTmkzZkE5LXBxZTd1ZWhMdTluV2NaZjBBQTJXZFgyaVBlSmxkbktEN1kzRUZxcGN0cXEyVXFvMlUxLVRST0VaSXIxVy0xNXRKTGdSU3VnOWlvazliWWxqZUpqMDR2QW1DaFNWZVhYMk1Ydk1sVWFMSGpXZEsxZ0luSEE?oc=5",
-    "time": "2026-12-21T17:03:16.000Z"
    }
   ]
  },
  "rugby": {
   "matches": [],
   "headlines": [
+   {
+    "title": "Japan 2035 Rugby World Cup 'would spark Top League boom'",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-22T17:44:23.000Z"
+   },
    {
     "title": "Newcastle centre Hutchison retires aged 28",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmvgglp261x9o?at_medium=RSS&at_campaign=rss",
@@ -184,14 +189,14 @@
     "time": "2026-12-22T12:55:27.000Z"
    },
    {
+    "title": "Ravouvou signs new Bristol contract",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cxj0047jd105o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-22T19:00:22.000Z"
+   },
+   {
     "title": "Sale set sail, Itoje's retro role and a dual-sport draw - Prem talking points",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c9p881lynx65o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-21T14:22:07.000Z"
-   },
-   {
-    "title": "Rugby Union Weekly",
-    "link": "https://www.bbc.co.uk/sounds/play/p0pvgpbs?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T17:45:00.000Z"
    },
    {
     "title": "Baxter pleased Exeter 'turned up' in Saints draw",
@@ -204,14 +209,9 @@
     "time": "2026-12-21T04:23:40.000Z"
    },
    {
-    "title": "Byrne joins Castres on loan for rest of season",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c68jjlz8vme4o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T18:53:08.000Z"
-   },
-   {
-    "title": "McFarland 'excited' by Kingston Park renovation",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cjn55rddwx72o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T18:22:46.000Z"
+    "title": "Rugby Union Weekly",
+    "link": "https://www.bbc.co.uk/sounds/play/p0pvgpbs?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T17:45:00.000Z"
    }
   ]
  },
@@ -234,14 +234,14 @@
     "time": "2026-12-22T06:00:00.000Z"
    },
    {
-    "title": "'People expected us to get smashed' - Atkinson on 'huge' win",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T12:00:06.000Z"
-   },
-   {
     "title": "Stokes named Kolkata Knight Riders captain",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-21T15:34:29.000Z"
+   },
+   {
+    "title": "'People expected us to get smashed' - Atkinson on 'huge' win",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T12:00:06.000Z"
    },
    {
     "title": "Professional & disciplined England is just what was needed - Agnew",
@@ -254,9 +254,9 @@
     "time": "2026-12-20T17:47:56.000Z"
    },
    {
-    "title": "England begin Fleming era with statement win in South Africa",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T14:42:37.000Z"
+    "title": "Brook defended after ugly dismissal in first Test",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-19T18:09:04.000Z"
    }
   ]
  },
