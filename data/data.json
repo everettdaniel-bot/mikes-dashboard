@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:17:35.414Z",
+ "updated": "2026-12-23T07:49:19.005Z",
  "water": {
   "rhein": {
    "flow": 730,
@@ -15,16 +15,16 @@
  "news": {
   "bbc": [
    {
-    "title": "Police hunt seventh suspect in Joanne Young case",
-    "summary": "Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.",
-    "link": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T19:01:53.000Z"
+    "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
+    "summary": "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.",
+    "link": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T05:21:15.000Z"
    },
    {
-    "title": "What we know about Ukraine's new ballistic missile",
-    "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-    "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T20:04:03.000Z"
+    "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+    "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T07:21:26.000Z"
    },
    {
     "title": "Trump confirms deal to sell historic property near White House to his library foundation",
@@ -33,34 +33,10 @@
     "time": "2026-12-23T01:08:35.000Z"
    },
    {
-    "title": "Inside Trump's $25m deal to buy American Red Cross building",
-    "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
-    "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T23:17:10.000Z"
-   },
-   {
-    "title": "Teenager found with fatal stab wounds after crash",
-    "summary": "Police were called to reports of a crash and found a 17-year-old with stab wounds.",
-    "link": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T17:14:37.000Z"
-   },
-   {
-    "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-    "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-    "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T22:17:03.000Z"
-   },
-   {
     "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
     "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
     "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-23T00:36:26.000Z"
-   },
-   {
-    "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
-    "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
-    "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T00:10:34.000Z"
    },
    {
     "title": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
@@ -69,33 +45,49 @@
     "time": "2026-12-22T21:55:49.000Z"
    },
    {
-    "title": "Severe weather threatens busy US holiday travel",
-    "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-    "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T00:07:08.000Z"
+    "title": "Mistletoe claims world record for its super-sized genome",
+    "summary": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
+    "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T06:00:05.000Z"
    },
    {
-    "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
-    "summary": "She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.",
-    "link": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T20:27:10.000Z"
+    "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+    "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T06:15:28.000Z"
    },
    {
-    "title": "SpaceX makes historic double catch of Starship rocket",
-    "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-    "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T20:13:34.000Z"
+    "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+    "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health over his years spent behind bars.",
+    "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T02:01:15.000Z"
+   },
+   {
+    "title": "What we know about Ukraine's new ballistic missile",
+    "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+    "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-22T20:04:03.000Z"
+   },
+   {
+    "title": "Girl, 12, finds 700,000-year-old mammoth tooth",
+    "summary": "University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.",
+    "link": "https://www.bbc.co.uk/news/articles/c9m228z88rgdo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T05:57:57.000Z"
+   },
+   {
+    "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
+    "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
+    "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T00:10:34.000Z"
+   },
+   {
+    "title": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
+    "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+    "link": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T02:27:39.000Z"
    }
   ],
   "twenty": [
-   {
-    "title": "Measles outbreak in Basel: Can I still celebrate Christmas?",
-    "titleDe": "Masernausbruch in Basel: Kann ich trotzdem Weihnachten feiern?",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMms5MjFaemRHNzdacHlQaFEydmpNaFFnWFJoa2NYM0FkbktoaHJUMEJKX1hnMlJqdTBBQkpWQlFzSXEyc0tzMF9mdFJWN0M4ZUk4MzlZcV8yaGxNRlg4bUFNVTdlRF9RR1UxYjFtaEVHdXhjcUFDVXFteDZVMlh1TGg1QmoyU2REU3BCaEVLdWIwQ3hnTngxSDNDbHhiTE9KekswXzVGQ1Q0UkNMc2Y5YXE5alEwT0RXMzJFMlNLbzRXUQ?oc=5",
-    "time": "2026-12-22T15:48:15.000Z"
-   },
    {
     "title": "Nine babies in quarantine: Why measles is particularly risky for them",
     "titleDe": "Neun Babys in Quarantäne: Warum Masern für sie besonders riskant sind",
@@ -111,6 +103,14 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY2c5alFzUFRwTzNWZEZURFpCM2hwZ05aUVppWUtwLU56c3dWVWg2R2RHb3FiSmhKSXFFM09zQkRId3JTU2gwZmVkTGsyaUUzV214M2gtXzhPME9mbGI0VkN2UU52T3FpRzBWOTJmdjFxRC1ieDJHdnZ6NzBuNWp0ZVhRYnlUcE9tbFcxNGNxLURQLUtKV1hfTGd1TQ?oc=5",
     "time": "2026-12-22T09:26:08.000Z"
+   },
+   {
+    "title": "Measles outbreak in Basel: Can I still celebrate Christmas?",
+    "titleDe": "Masernausbruch in Basel: Kann ich trotzdem Weihnachten feiern?",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMms5MjFaemRHNzdacHlQaFEydmpNaFFnWFJoa2NYM0FkbktoaHJUMEJKX1hnMlJqdTBBQkpWQlFzSXEyc0tzMF9mdFJWN0M4ZUk4MzlZcV8yaGxNRlg4bUFNVTdlRF9RR1UxYjFtaEVHdXhjcUFDVXFteDZVMlh1TGg1QmoyU2REU3BCaEVLdWIwQ3hnTngxSDNDbHhiTE9KekswXzVGQ1Q0UkNMc2Y5YXE5alEwT0RXMzJFMlNLbzRXUQ?oc=5",
+    "time": "2026-12-22T15:48:15.000Z"
    },
    {
     "title": "Beaten, spat on, kicked: violence occurs in every 60th deployment of the Basel medical service",
@@ -153,20 +153,20 @@
     "time": "2026-12-20T09:17:26.000Z"
    },
    {
-    "title": "Last chance for Jokanovic? FCB meets FC Zurich in the classic",
-    "titleDe": "Letzte Chance für Jokanovic? Der FCB trifft im Klassiker auf den FC Zürich",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcFNyRzlkMC1JYjc5Nm0xTGZHdlN4eE5EQ3BuNGllZm80WXRObzg4bElLY2NQYmZOcV9USHNHSXNsemFhY0lMY2dCaTRwY3ktS25QVm9yTmtWWTdjYUI2OG5LLUJsanU4SXgtS0NhY2M2NGlKT3BLTFVPVEphaHBEZDFiM0tnekQwc1JoTktGclYzUGUwWnZibmQ0TnFSSTlJ?oc=5",
-    "time": "2026-12-20T07:06:00.000Z"
-   },
-   {
     "title": "From pretzel king to Migros boss: This is Thomas Eisele",
     "titleDe": "Vom Brezelkönig zum Migros-Chef: Das ist Thomas Eisele",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTi15Mk9WQU5oRDNXQnYtVnNPeU1Lak5qWHVzeGZBSER2aVo0cmltd3NBMEJGQWNqNEZsQUpHMDktN3hOcWozQWF4SkMxdDF0YVpjOHg2MEpFTHVGT2hBSmpkczVySlJScXVMdzNYMFMyZlNUUDRycUhmNlVIck1KdzQ3djlzT2VXX3N4RVlHYkZLTnZ2enNSaVpnSm1OQlE0TzJ4bUZXcHctRW93ajJoSg?oc=5",
     "time": "2026-12-21T11:23:04.000Z"
+   },
+   {
+    "title": "Seven minutes through Birsfelden, 100 franc fine – court overturns it",
+    "titleDe": "Sieben Minuten durch Birsfelden, 100 Franken Busse – Gericht hebt sie auf",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaE9pbG5POWlFZHF1WjRlUm5NZ1o4LXcyYnlZQm1FTXNBclVybEJJSE5rUjloZWVySjhCYUlrcEdmd2o4SXdDal9hNzJiem9WTE9uc0JjclUyMWNORXBrdURobjkwdVdlTjdBdDB3N2NaSnhrcnBuR2dkRUU2YUNFN0pFM2ZVZDJWUGd1SFVpUlNyekNkTEE?oc=5",
+    "time": "2026-12-20T13:06:30.000Z"
    }
   ]
  },
@@ -263,8 +263,8 @@
  "fresh": {
   "bbc": true,
   "twenty": true,
-  "rhein": true,
-  "thunersee": true,
+  "rhein": false,
+  "thunersee": false,
   "rugby": false,
   "cricket": true
  }
