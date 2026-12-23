@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-22T20:48:49.641Z",
+ "updated": "2026-12-23T01:17:35.414Z",
  "water": {
   "rhein": {
-   "flow": 760.61,
+   "flow": 730,
    "temp": null,
-   "time": "2026-12-22T20:40:00.000Z"
+   "time": "2026-12-23T01:00:00.000Z"
   },
   "thunersee": {
    "temp": 8.2,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-22T20:30:00.000Z"
+   "time": "2026-12-23T01:00:00.000Z"
   }
  },
  "news": {
@@ -27,22 +27,52 @@
     "time": "2026-12-22T20:04:03.000Z"
    },
    {
-    "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-    "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-    "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T15:18:27.000Z"
+    "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+    "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T01:08:35.000Z"
    },
    {
-    "title": "SpaceX makes historic double catch of Starship rocket",
-    "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-    "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T20:13:34.000Z"
+    "title": "Inside Trump's $25m deal to buy American Red Cross building",
+    "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
+    "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-22T23:17:10.000Z"
    },
    {
-    "title": "Six members of Maradona's medical team guilty of contributing to his death",
-    "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-    "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T17:58:06.000Z"
+    "title": "Teenager found with fatal stab wounds after crash",
+    "summary": "Police were called to reports of a crash and found a 17-year-old with stab wounds.",
+    "link": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-22T17:14:37.000Z"
+   },
+   {
+    "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+    "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+    "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-22T22:17:03.000Z"
+   },
+   {
+    "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+    "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+    "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T00:36:26.000Z"
+   },
+   {
+    "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
+    "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
+    "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T00:10:34.000Z"
+   },
+   {
+    "title": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
+    "summary": "Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.",
+    "link": "https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-22T21:55:49.000Z"
+   },
+   {
+    "title": "Severe weather threatens busy US holiday travel",
+    "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+    "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T00:07:08.000Z"
    },
    {
     "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
@@ -51,43 +81,21 @@
     "time": "2026-12-22T20:27:10.000Z"
    },
    {
-    "title": "Festive 1p supermarket veg sale causes farmer fury",
-    "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-    "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T15:02:11.000Z"
-   },
-   {
-    "title": "Pair jailed for stealing cars worth £2.6m to ship to UAE",
-    "summary": "Youcef Zourdani and Bilal Owaid cherry-picked cars - mostly new Land Rovers, Toyotas and Lexus - in supermarket car parks and on London roads.",
-    "link": "https://www.bbc.co.uk/news/articles/c61wr0jjdzp7o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T17:41:51.000Z"
-   },
-   {
-    "title": "Man convicted of threatening Andrew Mountbatten-Windsor",
-    "summary": "Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.",
-    "link": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T16:02:27.000Z"
-   },
-   {
-    "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-    "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T19:51:49.000Z"
-   },
-   {
-    "title": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
-    "summary": "Many viewers were angered that the scene was only shown on screens branded as Disney's premium format.",
-    "link": "https://www.bbc.co.uk/news/articles/cwy7780gjj2do?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T12:51:13.000Z"
-   },
-   {
-    "title": "Things we learned (and some we didn't) in The Legend of Zelda movie trailer",
-    "summary": "The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April.",
-    "link": "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T17:18:30.000Z"
+    "title": "SpaceX makes historic double catch of Starship rocket",
+    "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+    "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-22T20:13:34.000Z"
    }
   ],
   "twenty": [
+   {
+    "title": "Measles outbreak in Basel: Can I still celebrate Christmas?",
+    "titleDe": "Masernausbruch in Basel: Kann ich trotzdem Weihnachten feiern?",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMms5MjFaemRHNzdacHlQaFEydmpNaFFnWFJoa2NYM0FkbktoaHJUMEJKX1hnMlJqdTBBQkpWQlFzSXEyc0tzMF9mdFJWN0M4ZUk4MzlZcV8yaGxNRlg4bUFNVTdlRF9RR1UxYjFtaEVHdXhjcUFDVXFteDZVMlh1TGg1QmoyU2REU3BCaEVLdWIwQ3hnTngxSDNDbHhiTE9KekswXzVGQ1Q0UkNMc2Y5YXE5alEwT0RXMzJFMlNLbzRXUQ?oc=5",
+    "time": "2026-12-22T15:48:15.000Z"
+   },
    {
     "title": "Nine babies in quarantine: Why measles is particularly risky for them",
     "titleDe": "Neun Babys in Quarantäne: Warum Masern für sie besonders riskant sind",
@@ -105,20 +113,20 @@
     "time": "2026-12-22T09:26:08.000Z"
    },
    {
-    "title": "Measles outbreak in Basel: Can I still celebrate Christmas?",
-    "titleDe": "Masernausbruch in Basel: Kann ich trotzdem Weihnachten feiern?",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMms5MjFaemRHNzdacHlQaFEydmpNaFFnWFJoa2NYM0FkbktoaHJUMEJKX1hnMlJqdTBBQkpWQlFzSXEyc0tzMF9mdFJWN0M4ZUk4MzlZcV8yaGxNRlg4bUFNVTdlRF9RR1UxYjFtaEVHdXhjcUFDVXFteDZVMlh1TGg1QmoyU2REU3BCaEVLdWIwQ3hnTngxSDNDbHhiTE9KekswXzVGQ1Q0UkNMc2Y5YXE5alEwT0RXMzJFMlNLbzRXUQ?oc=5",
-    "time": "2026-12-22T15:48:15.000Z"
-   },
-   {
     "title": "Beaten, spat on, kicked: violence occurs in every 60th deployment of the Basel medical service",
     "titleDe": "Geschlagen, bespuckt, getreten: Bei jedem 60. Einsatz der Basler Sanität kommt es zu Gewalt",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZTRSVDdsczUwaTdNMW5EaWljaU8wcFlQbFVoNFlCblpiVnpVWG1VcGpOek90SV81VVlOZmdiSTBnemsydHNYYXRDd1FBMDY3bzNETTJXWkp4T191VHBxTWdfSFRZb0xGU2pVcks5WDMwek4yLVNyamdwcUNpd2p4b2FNRmRqV1hFU21iMEh5QUoyZTRjM3otMGM1UTNrdmxi?oc=5",
     "time": "2026-12-22T09:14:00.000Z"
+   },
+   {
+    "title": "Over 100 hours of overtime: How the post office wants to relieve the burden on its postmen in Lausen",
+    "titleDe": "Über 100 Überstunden: Wie die Post ihre Pöstler in Lausen entlasten will",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZG8wUkZ5UjIwbTJvcXVlWFJ5eThXQVQzVFNQUVJtcGtPTmkzZkE5LXBxZTd1ZWhMdTluV2NaZjBBQTJXZFgyaVBlSmxkbktEN1kzRUZxcGN0cXEyVXFvMlUxLVRST0VaSXIxVy0xNXRKTGdSU3VnOWlvazliWWxqZUpqMDR2QW1DaFNWZVhYMk1Ydk1sVWFMSGpXZEsxZ0luSEE?oc=5",
+    "time": "2026-12-21T17:03:16.000Z"
    },
    {
     "title": "From Baden to Basel: Getaway car is left behind, the driver escapes",
@@ -151,14 +159,6 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcFNyRzlkMC1JYjc5Nm0xTGZHdlN4eE5EQ3BuNGllZm80WXRObzg4bElLY2NQYmZOcV9USHNHSXNsemFhY0lMY2dCaTRwY3ktS25QVm9yTmtWWTdjYUI2OG5LLUJsanU4SXgtS0NhY2M2NGlKT3BLTFVPVEphaHBEZDFiM0tnekQwc1JoTktGclYzUGUwWnZibmQ0TnFSSTlJ?oc=5",
     "time": "2026-12-20T07:06:00.000Z"
-   },
-   {
-    "title": "Why did the referee whistle the game at all?",
-    "titleDe": "Warum pfiff der Schiedsrichter das Spiel überhaupt an?",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU0hvUVV3SW1YVDlhb3VmT3p0Q0lacDFtZ3NsTHU1elp2a0pHTlZaWnJUbmdvTlNRZmtkYmwtTk5YWkdHbDBOemFWSVh3SF90eDRXSGE1Zm95QnNIc3pfY3B1Z3M2SUlPdHZvOS0xNURMV1lzQXZaeW40Qk9lZXg2UzhMdFJaZkZ0NVhONUg1TVRVOFQ5VG5uNkRPdHNpVE5ZTzh4Zk5fdFVSamtMdk9FdVpFUUZVTklLanpDSE05ZXQ?oc=5",
-    "time": "2026-12-19T20:51:57.000Z"
    },
    {
     "title": "From pretzel king to Migros boss: This is Thomas Eisele",
