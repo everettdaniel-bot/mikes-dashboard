@@ -1,24 +1,36 @@
 {
- "updated": "2026-12-23T15:44:26.649Z",
+ "updated": "2026-12-23T21:16:20.984Z",
  "water": {
   "rhein": {
-   "flow": 658.61,
+   "flow": 653.08,
    "temp": null,
-   "time": "2026-12-23T15:30:00.000Z"
+   "time": "2026-12-23T21:00:00.000Z"
   },
   "thunersee": {
-   "temp": 8.4,
+   "temp": 8.2,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-23T15:30:00.000Z"
+   "time": "2026-12-23T21:00:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
+    "title": "Ukraine and Russia two-day Christmas ceasefire period begins",
+    "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+    "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T21:02:40.000Z"
+   },
+   {
+    "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+    "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+    "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T14:08:12.000Z"
+   },
+   {
     "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-    "summary": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.",
+    "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
     "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T12:30:29.000Z"
+    "time": "2026-12-23T16:02:19.000Z"
    },
    {
     "title": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
@@ -27,16 +39,22 @@
     "time": "2026-12-23T15:16:52.000Z"
    },
    {
-    "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
-    "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
-    "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T14:08:12.000Z"
+    "title": "Lord offers £50k for ex-minister's stolen medals",
+    "summary": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
+    "link": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T20:04:41.000Z"
    },
    {
-    "title": "Joanne Young praised for 'remarkable' volunteering during court case",
-    "summary": "Wiltshire Search and Rescue says it \"could not be prouder\" of her strength, courage and determination.",
-    "link": "https://www.bbc.co.uk/news/articles/cqy00g67lxndo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T12:48:59.000Z"
+    "title": "Man jailed after abuse victim signalled stranger",
+    "summary": "Georgiev controlled the woman's life, even telling her how much shampoo to use, a court was told.",
+    "link": "https://www.bbc.co.uk/news/articles/c9gkk7lg03e4o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T16:06:58.000Z"
+   },
+   {
+    "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+    "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+    "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T16:54:36.000Z"
    },
    {
     "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
@@ -48,37 +66,19 @@
     "title": "Farage to receive state-funded armed security after increase in threats",
     "summary": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.",
     "link": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T13:33:31.000Z"
+    "time": "2026-12-23T16:53:24.000Z"
    },
    {
-    "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-    "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-    "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T12:36:17.000Z"
-   },
-   {
-    "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-    "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-    "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T13:25:05.000Z"
+    "title": "BBC appeals to UN against Iran after being called 'military target'",
+    "summary": "The broadcaster says journalists working for its Persian service and their families face escalating threats.",
+    "link": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T20:17:22.000Z"
    },
    {
     "title": "Mother of Henry Nowak's killer refused major deportation appeal",
     "summary": "Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.",
     "link": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-23T13:38:37.000Z"
-   },
-   {
-    "title": "Ex-officer from same Met unit as Sarah Everard's killer jailed for rape",
-    "summary": "Mark Tyrrell is jailed for rape, three counts of sexual assault and one count of perverting the course of justice.",
-    "link": "https://www.bbc.co.uk/news/articles/c8933yvgg9wgo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T13:18:40.000Z"
-   },
-   {
-    "title": "Girl, 12, finds 700,000-year-old mammoth tooth",
-    "summary": "University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.",
-    "link": "https://www.bbc.co.uk/news/articles/c9m228z88rgdo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T05:57:57.000Z"
    },
    {
     "title": "The Man With No Name who became a giant of American cinema",
@@ -113,6 +113,14 @@
     "time": "2026-12-22T11:27:00.000Z"
    },
    {
+    "title": "Six, left-back, striker: That's what FC Basel is looking for in the winter - and that makes it difficult",
+    "titleDe": "Sechser, Linksverteidiger, Stürmer: Das sucht der FC Basel im Winter – und das macht es schwierig",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTUdfYVVjeGFmeEdZOEl5MGI2SjhHOUxfckY1QmlFeTZ3QmhUb1lQN0treEhtY1gyOGxyTnI0bXZJTG9VMWxnNWtra1Etai1TLVU0VWVtbnU0TFduWFB1MTkzV1dQMWpJSU9EMjNrZkh3ZnMzOGUxLTd1alJCS0pjZ1RIcF9NVVpxcm1XNXlNMzFucVB0RXhUSFVZenUySDExRWNSVmxqMU1UZ19QMjNFWlgtWmdWaFE?oc=5",
+    "time": "2026-12-21T13:47:16.000Z"
+   },
+   {
     "title": "Beaten, spat on, kicked: violence occurs in every 60th deployment of the Basel medical service",
     "titleDe": "Geschlagen, bespuckt, getreten: Bei jedem 60. Einsatz der Basler Sanität kommt es zu Gewalt",
     "translated": true,
@@ -129,22 +137,6 @@
     "time": "2026-12-23T08:05:36.000Z"
    },
    {
-    "title": "Six, left-back, striker: That's what FC Basel is looking for in the winter - and that makes it difficult",
-    "titleDe": "Sechser, Linksverteidiger, Stürmer: Das sucht der FC Basel im Winter – und das macht es schwierig",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTUdfYVVjeGFmeEdZOEl5MGI2SjhHOUxfckY1QmlFeTZ3QmhUb1lQN0treEhtY1gyOGxyTnI0bXZJTG9VMWxnNWtra1Etai1TLVU0VWVtbnU0TFduWFB1MTkzV1dQMWpJSU9EMjNrZkh3ZnMzOGUxLTd1alJCS0pjZ1RIcF9NVVpxcm1XNXlNMzFucVB0RXhUSFVZenUySDExRWNSVmxqMU1UZ19QMjNFWlgtWmdWaFE?oc=5",
-    "time": "2026-12-21T13:47:16.000Z"
-   },
-   {
-    "title": "Over 100 hours of overtime: How the post office wants to relieve the burden on its postmen in Lausen",
-    "titleDe": "Über 100 Überstunden: Wie die Post ihre Pöstler in Lausen entlasten will",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZG8wUkZ5UjIwbTJvcXVlWFJ5eThXQVQzVFNQUVJtcGtPTmkzZkE5LXBxZTd1ZWhMdTluV2NaZjBBQTJXZFgyaVBlSmxkbktEN1kzRUZxcGN0cXEyVXFvMlUxLVRST0VaSXIxVy0xNXRKTGdSU3VnOWlvazliWWxqZUpqMDR2QW1DaFNWZVhYMk1Ydk1sVWFMSGpXZEsxZ0luSEE?oc=5",
-    "time": "2026-12-21T17:03:16.000Z"
-   },
-   {
     "title": "From Baden to Basel: Getaway car is left behind, the driver escapes",
     "titleDe": "Von Baden bis Basel: Fluchtwagen bleibt zurück, der Fahrer entkommt",
     "translated": true,
@@ -159,6 +151,14 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZndHRHJDd3pwNjJEX3l1Z1l5U1F6LWZBLWV1Zk1YSVU1aE5Yc1l5elpCd1ctMUNBbGVrWWlxMmxMZEtBTGZETUU5Q3dOQjQtand0b3lnWUZVSEt2QUpwYzYwZ0Nnd053QWliMUI0aEVINE9lM3JNVldVbWJFbllNWXBQNFFDU0NwU0FCbEdhVS1sSGdFRFNURXgxak00bGNvTmV1NXl1TQ?oc=5",
     "time": "2026-12-21T09:00:16.000Z"
+   },
+   {
+    "title": "Measles in Basel: Why babies in quarantine are particularly at risk",
+    "titleDe": "Masern in Basel: Warum die Babys in Quarantäne besonders gefährdet sind",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQajFpNmpJNkdfYzZuRVlaLUJiblRYSkJ0c3hLRW1VX25mOTVJSnZ1ODRxcEl6QnZ2eUJhZTBTV1RvX3VzTG9Mekw5ZjNaelExM3VMRkx3R1RVTWhoU211SFgtNXdxZUd2dUJ1ZnZiNDJaWUNqWUdvc3ExblJhQVM1SzJiRTJnc2lFemo5cmlXZEFiZjg1LVdtRTVCUXUwS0J2LXJZSjhXQzRlS2VpVENhNEFGNGtVZ2diNzQyVw?oc=5",
+    "time": "2026-12-22T11:27:00.000Z"
    },
    {
     "title": "From pretzel king to Migros boss: This is Thomas Eisele",
