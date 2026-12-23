@@ -1,36 +1,42 @@
 {
- "updated": "2026-12-23T07:49:19.005Z",
+ "updated": "2026-12-23T15:44:26.649Z",
  "water": {
   "rhein": {
-   "flow": 730,
+   "flow": 658.61,
    "temp": null,
-   "time": "2026-12-23T01:00:00.000Z"
+   "time": "2026-12-23T15:30:00.000Z"
   },
   "thunersee": {
-   "temp": 8.2,
+   "temp": 8.4,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-23T01:00:00.000Z"
+   "time": "2026-12-23T15:30:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
-    "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
-    "summary": "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.",
-    "link": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T05:21:15.000Z"
+    "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+    "summary": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.",
+    "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T12:30:29.000Z"
    },
    {
-    "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-    "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
-    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T07:21:26.000Z"
+    "title": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
+    "summary": "Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.",
+    "link": "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T15:16:52.000Z"
    },
    {
-    "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-    "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T01:08:35.000Z"
+    "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+    "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+    "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T14:08:12.000Z"
+   },
+   {
+    "title": "Joanne Young praised for 'remarkable' volunteering during court case",
+    "summary": "Wiltshire Search and Rescue says it \"could not be prouder\" of her strength, courage and determination.",
+    "link": "https://www.bbc.co.uk/news/articles/cqy00g67lxndo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T12:48:59.000Z"
    },
    {
     "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
@@ -39,34 +45,34 @@
     "time": "2026-12-23T00:36:26.000Z"
    },
    {
-    "title": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
-    "summary": "Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.",
-    "link": "https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T21:55:49.000Z"
+    "title": "Farage to receive state-funded armed security after increase in threats",
+    "summary": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.",
+    "link": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T13:33:31.000Z"
    },
    {
-    "title": "Mistletoe claims world record for its super-sized genome",
-    "summary": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
-    "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T06:00:05.000Z"
+    "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+    "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+    "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T12:36:17.000Z"
    },
    {
-    "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-    "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-    "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T06:15:28.000Z"
+    "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+    "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+    "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T13:25:05.000Z"
    },
    {
-    "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
-    "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health over his years spent behind bars.",
-    "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T02:01:15.000Z"
+    "title": "Mother of Henry Nowak's killer refused major deportation appeal",
+    "summary": "Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.",
+    "link": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T13:38:37.000Z"
    },
    {
-    "title": "What we know about Ukraine's new ballistic missile",
-    "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-    "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T20:04:03.000Z"
+    "title": "Ex-officer from same Met unit as Sarah Everard's killer jailed for rape",
+    "summary": "Mark Tyrrell is jailed for rape, three counts of sexual assault and one count of perverting the course of justice.",
+    "link": "https://www.bbc.co.uk/news/articles/c8933yvgg9wgo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T13:18:40.000Z"
    },
    {
     "title": "Girl, 12, finds 700,000-year-old mammoth tooth",
@@ -75,13 +81,7 @@
     "time": "2026-12-23T05:57:57.000Z"
    },
    {
-    "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
-    "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
-    "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T00:10:34.000Z"
-   },
-   {
-    "title": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
+    "title": "The Man With No Name who became a giant of American cinema",
     "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
     "link": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-23T02:27:39.000Z"
@@ -89,20 +89,12 @@
   ],
   "twenty": [
    {
-    "title": "Nine babies in quarantine: Why measles is particularly risky for them",
-    "titleDe": "Neun Babys in Quarantäne: Warum Masern für sie besonders riskant sind",
+    "title": "Christmas abroad? These cantons are blocking their online services over the holidays for fear of hackers",
+    "titleDe": "Weihnachten im Ausland? Diese Kantone sperren über die Festtage ihre Online-Dienste aus Angst vor Hackern",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFpfZW9kSmVuQmNpRWl6emFMVnplY2NfX0RJOXlidFBhVXhCSmVoSjJ4NG51R2c4eDhFTUhzM0h2Z1RWMlVRMTQyd09TS285RFdfU3NObnZkTHFHSHN6aVU3R21DSGxqTmRNaGNKbEl0WjYxQzhJZUZsUlVONUVwUjRQWkJQalBlOEZzVC1hVnZlZl9pRUFSdTVBdTc?oc=5",
-    "time": "2026-12-22T11:27:00.000Z"
-   },
-   {
-    "title": "Basel region: After measles cases: 73 people in quarantine",
-    "titleDe": "Region Basel: Nach Masernfällen: 73 Personen in Quarantäne",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY2c5alFzUFRwTzNWZEZURFpCM2hwZ05aUVppWUtwLU56c3dWVWg2R2RHb3FiSmhKSXFFM09zQkRId3JTU2gwZmVkTGsyaUUzV214M2gtXzhPME9mbGI0VkN2UU52T3FpRzBWOTJmdjFxRC1ieDJHdnZ6NzBuNWp0ZVhRYnlUcE9tbFcxNGNxLURQLUtKV1hfTGd1TQ?oc=5",
-    "time": "2026-12-22T09:26:08.000Z"
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV1VCTGVWYlhqRVNJUWpsQVdrRHNIbVl5dWFfelhPNEJkUmtOMnpuMmN4Zklwd2k1NVg1Sk9IR1NlM1FHRmNnekpaTXBsdlk3LXlkdGdOOC0wODdKMW1SWlBfV0VwZ2cwRXgxeHMzSUhPUXg4VGRRZjAtNnI0T1RpaU5XSG5ESFpxdDRsY254YWFNNGFwRlFLejdQVFFDMTlVX3hvT3M1blVnOUZZd0k2RlV0RQ?oc=5",
+    "time": "2026-12-23T13:59:30.000Z"
    },
    {
     "title": "Measles outbreak in Basel: Can I still celebrate Christmas?",
@@ -113,12 +105,36 @@
     "time": "2026-12-22T15:48:15.000Z"
    },
    {
+    "title": "Nine babies in quarantine: Why measles is particularly risky for them",
+    "titleDe": "Neun Babys in Quarantäne: Warum Masern für sie besonders riskant sind",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFpfZW9kSmVuQmNpRWl6emFMVnplY2NfX0RJOXlidFBhVXhCSmVoSjJ4NG51R2c4eDhFTUhzM0h2Z1RWMlVRMTQyd09TS285RFdfU3NObnZkTHFHSHN6aVU3R21DSGxqTmRNaGNKbEl0WjYxQzhJZUZsUlVONUVwUjRQWkJQalBlOEZzVC1hVnZlZl9pRUFSdTVBdTc?oc=5",
+    "time": "2026-12-22T11:27:00.000Z"
+   },
+   {
     "title": "Beaten, spat on, kicked: violence occurs in every 60th deployment of the Basel medical service",
     "titleDe": "Geschlagen, bespuckt, getreten: Bei jedem 60. Einsatz der Basler Sanität kommt es zu Gewalt",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZTRSVDdsczUwaTdNMW5EaWljaU8wcFlQbFVoNFlCblpiVnpVWG1VcGpOek90SV81VVlOZmdiSTBnemsydHNYYXRDd1FBMDY3bzNETTJXWkp4T191VHBxTWdfSFRZb0xGU2pVcks5WDMwek4yLVNyamdwcUNpd2p4b2FNRmRqV1hFU21iMEh5QUoyZTRjM3otMGM1UTNrdmxi?oc=5",
     "time": "2026-12-22T09:14:00.000Z"
+   },
+   {
+    "title": "Basel region: After measles cases: 73 people in quarantine until the end of the year",
+    "titleDe": "Region Basel: Nach Masernfällen: 73 Personen bis Ende Jahr in Quarantäne",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY2c5alFzUFRwTzNWZEZURFpCM2hwZ05aUVppWUtwLU56c3dWVWg2R2RHb3FiSmhKSXFFM09zQkRId3JTU2gwZmVkTGsyaUUzV214M2gtXzhPME9mbGI0VkN2UU52T3FpRzBWOTJmdjFxRC1ieDJHdnZ6NzBuNWp0ZVhRYnlUcE9tbFcxNGNxLURQLUtKV1hfTGd1TQ?oc=5",
+    "time": "2026-12-23T08:05:36.000Z"
+   },
+   {
+    "title": "Six, left-back, striker: That's what FC Basel is looking for in the winter - and that makes it difficult",
+    "titleDe": "Sechser, Linksverteidiger, Stürmer: Das sucht der FC Basel im Winter – und das macht es schwierig",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTUdfYVVjeGFmeEdZOEl5MGI2SjhHOUxfckY1QmlFeTZ3QmhUb1lQN0treEhtY1gyOGxyTnI0bXZJTG9VMWxnNWtra1Etai1TLVU0VWVtbnU0TFduWFB1MTkzV1dQMWpJSU9EMjNrZkh3ZnMzOGUxLTd1alJCS0pjZ1RIcF9NVVpxcm1XNXlNMzFucVB0RXhUSFVZenUySDExRWNSVmxqMU1UZ19QMjNFWlgtWmdWaFE?oc=5",
+    "time": "2026-12-21T13:47:16.000Z"
    },
    {
     "title": "Over 100 hours of overtime: How the post office wants to relieve the burden on its postmen in Lausen",
@@ -145,28 +161,12 @@
     "time": "2026-12-21T09:00:16.000Z"
    },
    {
-    "title": "“My plane leaves tomorrow – I don’t know what’s going to happen.”",
-    "titleDe": "«Morgen geht mein Flieger – weiss nicht, was passiert»",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPODQwUGNLRVhkVkh5b2huYjFxZDBkdFpzQUVOdEtLY25adzZrTUJMQm5NbmpIakxka0R6aDg2SHBLbjMzV3A5OVlhU3VoekNHTWFSUVNnWlpFdjRMOHB2YjBTYTBUb0xQUlhlVDB3Ry11ZVIzeXVadjVqRUk2NmtaNEF0WHRZQWxxS0piVjRJT1NNSTJDbVozTW50TDVReXhBRGR6angydFlyRnZFWGNV?oc=5",
-    "time": "2026-12-20T09:17:26.000Z"
-   },
-   {
     "title": "From pretzel king to Migros boss: This is Thomas Eisele",
     "titleDe": "Vom Brezelkönig zum Migros-Chef: Das ist Thomas Eisele",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTi15Mk9WQU5oRDNXQnYtVnNPeU1Lak5qWHVzeGZBSER2aVo0cmltd3NBMEJGQWNqNEZsQUpHMDktN3hOcWozQWF4SkMxdDF0YVpjOHg2MEpFTHVGT2hBSmpkczVySlJScXVMdzNYMFMyZlNUUDRycUhmNlVIck1KdzQ3djlzT2VXX3N4RVlHYkZLTnZ2enNSaVpnSm1OQlE0TzJ4bUZXcHctRW93ajJoSg?oc=5",
     "time": "2026-12-21T11:23:04.000Z"
-   },
-   {
-    "title": "Seven minutes through Birsfelden, 100 franc fine – court overturns it",
-    "titleDe": "Sieben Minuten durch Birsfelden, 100 Franken Busse – Gericht hebt sie auf",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaE9pbG5POWlFZHF1WjRlUm5NZ1o4LXcyYnlZQm1FTXNBclVybEJJSE5rUjloZWVySjhCYUlrcEdmd2o4SXdDal9hNzJiem9WTE9uc0JjclUyMWNORXBrdURobjkwdVdlTjdBdDB3N2NaSnhrcnBuR2dkRUU2YUNFN0pFM2ZVZDJWUGd1SFVpUlNyekNkTEE?oc=5",
-    "time": "2026-12-20T13:06:30.000Z"
    }
   ]
  },
@@ -174,14 +174,34 @@
   "matches": [],
   "headlines": [
    {
+    "title": "It's been agreed about half the penalties were possibly incorrect - Baxter",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6233kdymg9eo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T13:43:09.000Z"
+   },
+   {
+    "title": "'It could have been Wales' - Beirne on unlikely rise",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yy50vz3gyo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T11:49:23.000Z"
+   },
+   {
+    "title": "How the Welsh teams line up for Boxing Day derbies",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c8kgg0dn149ro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T14:00:05.000Z"
+   },
+   {
+    "title": "Can you name Prem rugby's all-time top try-scorers?",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm0qjqd24qzeo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T12:10:10.000Z"
+   },
+   {
+    "title": "England winger Feyi-Waboso returns to full training",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/credd03nl7w7o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T12:37:25.000Z"
+   },
+   {
     "title": "Japan 2035 Rugby World Cup 'would spark Top League boom'",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-22T17:44:23.000Z"
-   },
-   {
-    "title": "Newcastle centre Hutchison retires aged 28",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmvgglp261x9o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T12:38:44.000Z"
    },
    {
     "title": "The coach leaving his hometown club for the unknown in Romania",
@@ -189,35 +209,25 @@
     "time": "2026-12-22T12:55:27.000Z"
    },
    {
-    "title": "Ravouvou signs new Bristol contract",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cxj0047jd105o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T19:00:22.000Z"
-   },
-   {
-    "title": "Sale set sail, Itoje's retro role and a dual-sport draw - Prem talking points",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c9p881lynx65o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T14:22:07.000Z"
-   },
-   {
-    "title": "Baxter pleased Exeter 'turned up' in Saints draw",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmkggw9kzd7do?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T11:29:01.000Z"
-   },
-   {
-    "title": "Four festive derbies key for Welsh URC prospects",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cknvvy535y0qo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T04:23:40.000Z"
-   },
-   {
-    "title": "Rugby Union Weekly",
-    "link": "https://www.bbc.co.uk/sounds/play/p0pvgpbs?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T17:45:00.000Z"
+    "title": "Clark to stay at Gloucester until 2030",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmd66q1ed9dyo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T14:37:08.000Z"
    }
   ]
  },
  "cricket": {
   "live": [],
   "headlines": [
+   {
+    "title": "Robinson ranked best bowler in world - two years after nearly retiring",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T08:45:50.000Z"
+   },
+   {
+    "title": "Carse avoids further sanction after regulator reprimand",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T12:01:37.000Z"
+   },
    {
     "title": "With Smith set to return, what are England's options?",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo?at_medium=RSS&at_campaign=rss",
@@ -227,6 +237,11 @@
     "title": "Catchin' Sachin - predicting when Root might break run-scoring record",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-22T07:53:04.000Z"
+   },
+   {
+    "title": "Lancashire sign England Lions paceman Finch",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/c5744lgegrjyo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T15:15:26.000Z"
    },
    {
     "title": "Test Match Special Podcast",
@@ -239,32 +254,17 @@
     "time": "2026-12-21T15:34:29.000Z"
    },
    {
-    "title": "'People expected us to get smashed' - Atkinson on 'huge' win",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T12:00:06.000Z"
-   },
-   {
     "title": "Professional & disciplined England is just what was needed - Agnew",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-21T06:23:45.000Z"
-   },
-   {
-    "title": "England still 'miles off' despite SA win - Root",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-20T17:47:56.000Z"
-   },
-   {
-    "title": "Brook defended after ugly dismissal in first Test",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-19T18:09:04.000Z"
    }
   ]
  },
  "fresh": {
   "bbc": true,
   "twenty": true,
-  "rhein": false,
-  "thunersee": false,
+  "rhein": true,
+  "thunersee": true,
   "rugby": false,
   "cricket": true
  }
