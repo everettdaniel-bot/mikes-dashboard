@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:45:01.219Z",
+ "updated": "2026-12-24T16:24:54.709Z",
  "water": {
   "rhein": {
    "flow": 601.56,
@@ -15,16 +15,28 @@
  "news": {
   "bbc": [
    {
-    "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-    "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-    "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T08:44:03.000Z"
+    "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+    "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+    "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T13:27:00.000Z"
+   },
+   {
+    "title": "Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+    "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+    "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T12:22:55.000Z"
    },
    {
     "title": "Drone restrictions introduced at over 150 UK defence sites",
     "summary": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
     "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T00:00:08.000Z"
+    "time": "2026-12-24T09:11:03.000Z"
+   },
+   {
+    "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+    "summary": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
+    "link": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T12:08:05.000Z"
    },
    {
     "title": "Who died in 2026? Notable deaths of the year",
@@ -33,58 +45,46 @@
     "time": "2026-12-24T00:09:06.000Z"
    },
    {
-    "title": "One in four Church of England senior bishop posts vacant at Christmas",
-    "summary": "The Church is facing accusations that the appointment system is gridlocked by political differences.",
-    "link": "https://www.bbc.co.uk/news/articles/c6200j57zdqxo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T06:00:04.000Z"
+    "title": "Scammers target mum of six-year-old with childhood dementia by fundraising in her name",
+    "summary": "Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.",
+    "link": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T09:11:00.000Z"
    },
    {
-    "title": "Inside King's choice to deliver 'personal' Christmas message from Highgrove",
-    "summary": "The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.",
-    "link": "https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T22:00:01.000Z"
+    "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+    "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+    "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T15:31:12.000Z"
    },
    {
-    "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+    "title": "Australian mainland set for first white Christmas in 20 years",
+    "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+    "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T11:29:05.000Z"
+   },
+   {
+    "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
     "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T23:54:02.000Z"
+    "time": "2026-12-24T12:52:12.000Z"
    },
    {
-    "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+    "title": "Medal thieves are scum of the earth, MP Carns says",
+    "summary": "Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves \"rat each other out\".",
+    "link": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T12:32:28.000Z"
+   },
+   {
+    "title": "Sale of Meta smart glasses banned in Netherlands",
+    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T12:32:00.000Z"
+   },
+   {
+    "title": "In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world",
     "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
     "link": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-24T02:24:17.000Z"
-   },
-   {
-    "title": "The complicated politics of Clint Eastwood",
-    "summary": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
-    "link": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T22:56:45.000Z"
-   },
-   {
-    "title": "Singapore bus driver 'looking for aliens' shot by police after dramatic expressway chase",
-    "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-    "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T04:06:39.000Z"
-   },
-   {
-    "title": "Peru landslide death toll jumps as rescue efforts continue",
-    "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
-    "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T03:38:18.000Z"
-   },
-   {
-    "title": "US and China agree to extend trade truce by six months",
-    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T04:50:47.000Z"
-   },
-   {
-    "title": "Farage taxes not being investigated by HMRC, Reform UK says",
-    "summary": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him.",
-    "link": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T01:50:32.000Z"
    }
   ],
   "twenty": [
@@ -97,12 +97,12 @@
     "time": "2026-12-23T13:59:30.000Z"
    },
    {
-    "title": "Six, left-back, striker: That's what FC Basel is looking for in the winter - and that makes it difficult",
-    "titleDe": "Sechser, Linksverteidiger, Stürmer: Das sucht der FC Basel im Winter – und das macht es schwierig",
+    "title": "FC Basel dismisses coach Slavisa Jokanovic – Christian Eichner is to follow",
+    "titleDe": "FC Basel entlässt Trainer Slavisa Jokanovic – Christian Eichner soll folgen",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTUdfYVVjeGFmeEdZOEl5MGI2SjhHOUxfckY1QmlFeTZ3QmhUb1lQN0treEhtY1gyOGxyTnI0bXZJTG9VMWxnNWtra1Etai1TLVU0VWVtbnU0TFduWFB1MTkzV1dQMWpJSU9EMjNrZkh3ZnMzOGUxLTd1alJCS0pjZ1RIcF9NVVpxcm1XNXlNMzFucVB0RXhUSFVZenUySDExRWNSVmxqMU1UZ19QMjNFWlgtWmdWaFE?oc=5",
-    "time": "2026-12-23T14:52:42.000Z"
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTGR2cWluXzBxcHZxak1ScWxNZHRYbWxpZzc1UFU4YU5UTVc0dVVwN1pyTFJQMmphWTNrTHJYQ0hVcHoxa3NyYXZrNG5mOUlVSGpBSHAwb2luMkRzVV9yR01zQ2JjS2lTZFFDNTZxWW9vYTdTTklhSkFIQ1czaUx0S1JYM21RSnU2Sm1hckd2ckh0RC1hMnRod3BjZ1A2aWdpWnVqVWhyRVJ2Smh0NFo3bQ?oc=5",
+    "time": "2026-12-23T17:32:07.000Z"
    },
    {
     "title": "Measles outbreak in Basel: Can I still celebrate Christmas?",
@@ -137,36 +137,36 @@
     "time": "2026-12-23T08:05:36.000Z"
    },
    {
-    "title": "Customs check in Basel: pistol in the driver's door, tomahawk next to the seat - and the driver doesn't have a driver's license",
-    "titleDe": "Zoll-Kontrolle in Basel: Pistole in der Fahrertür, Tomahawk neben dem Sitz – und der Fahrer hat keinen Führerschein",
+    "title": "Over 100 hours of overtime: How the post office wants to relieve the burden on its postmen in Lausen",
+    "titleDe": "Über 100 Überstunden: Wie die Post ihre Pöstler in Lausen entlasten will",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZndHRHJDd3pwNjJEX3l1Z1l5U1F6LWZBLWV1Zk1YSVU1aE5Yc1l5elpCd1ctMUNBbGVrWWlxMmxMZEtBTGZETUU5Q3dOQjQtand0b3lnWUZVSEt2QUpwYzYwZ0Nnd053QWliMUI0aEVINE9lM3JNVldVbWJFbllNWXBQNFFDU0NwU0FCbEdhVS1sSGdFRFNURXgxak00bGNvTmV1NXl1TQ?oc=5",
-    "time": "2026-12-21T09:00:16.000Z"
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZG8wUkZ5UjIwbTJvcXVlWFJ5eThXQVQzVFNQUVJtcGtPTmkzZkE5LXBxZTd1ZWhMdTluV2NaZjBBQTJXZFgyaVBlSmxkbktEN1kzRUZxcGN0cXEyVXFvMlUxLVRST0VaSXIxVy0xNXRKTGdSU3VnOWlvazliWWxqZUpqMDR2QW1DaFNWZVhYMk1Ydk1sVWFMSGpXZEsxZ0luSEE?oc=5",
+    "time": "2026-12-21T17:03:16.000Z"
    },
    {
-    "title": "From Baden to Basel: Getaway car is left behind, the driver escapes",
-    "titleDe": "Von Baden bis Basel: Fluchtwagen bleibt zurück, der Fahrer entkommt",
+    "title": "Eurovision Song Contest 2027: Spain stays away again because of Israel",
+    "titleDe": "Eurovision Song Contest 2027: Spanien bleibt wegen Israel erneut fern",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZDRKSVFFd3JYUENyNVp0eFoyclowZlg2M2FtSTBvMmNaaGVaNDJLeGdHYnFuRWtTaDZsUDhmLTV0dmFIRWxTUTB0TWNvZXhaRHk4dFRMRlJDdkpOazctSmlrclFyRkJ5RTlaRDg3WlFJdXNsakk1SDIxY1NCVDZVRktaZTlCNHlzT2NnVHFsSVRNTGFVa1lRc2NoQ2JwZ0pzakpZQlZqZmE?oc=5",
-    "time": "2026-12-21T10:39:04.000Z"
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdDZYVnVKRnIySkZ4ZWJFVnJKZ0xwRTViN01sZzVham5xNmlESGhUZnFFVXQyRUxmRkpBRGhBcHpybXEwcXE2RzhCU3pWOVBtOFMtOTNvN05FV3JUY3J4NTRKaV9ybVprRmxPcEp6LUU5eUUzd092bzNpQUVzeTYxajV4YXBqVUdrX3VhMXhuazhaRnhTclhUdlREY0RrclotaE5UYUxYelc?oc=5",
+    "time": "2026-12-23T12:43:40.000Z"
    },
    {
-    "title": "From pretzel king to Migros boss: This is Thomas Eisele",
-    "titleDe": "Vom Brezelkönig zum Migros-Chef: Das ist Thomas Eisele",
+    "title": "Zeki without a nursery: What financial security means to him",
+    "titleDe": "Zeki ohne Kinderzimmer: Was finanzielle Sicherheit für ihn bedeutet",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTi15Mk9WQU5oRDNXQnYtVnNPeU1Lak5qWHVzeGZBSER2aVo0cmltd3NBMEJGQWNqNEZsQUpHMDktN3hOcWozQWF4SkMxdDF0YVpjOHg2MEpFTHVGT2hBSmpkczVySlJScXVMdzNYMFMyZlNUUDRycUhmNlVIck1KdzQ3djlzT2VXX3N4RVlHYkZLTnZ2enNSaVpnSm1OQlE0TzJ4bUZXcHctRW93ajJoSg?oc=5",
-    "time": "2026-12-21T11:23:04.000Z"
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSHFIcUJyeVNfbnA2MWxxNlJFOU1haEVKcTNxS1dCWU5qRTJPS3BIVkoyUnJlRHdONTFrWkVnQ0FiekQzNjE4M1l6Q3BaRWxjdWRxdFZ4VXVSQ0t0X1BpMXV4WjBvNWd3ZkdiSlJCU0VyQmVxSVdpWFVLMk5RZHBXZW5iNEI1VjFYYjVoM1RKdS1WMFZkQUI0QUxfVHhVMzZfbWNfcmY0Yw?oc=5",
+    "time": "2026-12-23T15:57:20.000Z"
    },
    {
-    "title": "Six goals in 14 games: This defender is more dangerous than some strikers – and the brother of an ex-Nati star",
-    "titleDe": "Sechs Tore in 14 Spielen: Dieser Verteidiger ist gefährlicher als manche Stürmer – und der Bruder eines Ex-Nati-Stars",
+    "title": "6 goals in 14 games: This Okafor is the most dangerous defender in Switzerland",
+    "titleDe": "6 Tore in 14 Spielen: Dieser Okafor ist der torgefährlichste Verteidiger der Schweiz",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb2NPTHBSdHBqTWZ3NWR6eGdhQlE1Qmw5M09vMXBfU2EwbDluV3R2N1BfUGllTXV4NlZDZjYzcHhLbk92ZmJmTURhSnRDMFlQQWNDUzJGMlpuRmFfQlJXSXRaQ0xOS014cjJLQ29sOHdfWEh6bVphMVhXeHZLcGhoM0U4bGpseEVFUjZOZFUtbFJwamRwNTVzOVRqTG93YkZmSmc1NzNqY3kzVjFHd2R4VGFPMA?oc=5",
-    "time": "2026-12-21T13:47:16.000Z"
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMUlPQ2ZLRW8xVFQwWmpKdEx5SWNlLUYwNDNIX0xNMWprSHpBYXV4eG5QZHlWT3hQSTdhWHhENS1kZmp2OGhkRFZ0NmZpSXFpb0hrWmgyeElwcUVfT05XazRndzhPTnRQMzA1bnV0MHhHWnBVQjBrNU5TaHItcm5ySW9Ua0tiS3VxQWVleHB1UWV2TDh1OTROcTVZd0RJR3l2WnlmSUtHcFBuRTl1TXlMdWxmdms?oc=5",
+    "time": "2026-12-22T16:14:24.000Z"
    }
   ]
  },
@@ -174,50 +174,55 @@
   "matches": [],
   "headlines": [
    {
+    "title": "Is All Black great Barrett the biggest signing in Prem history?",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvx2x3x2pkyro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T15:50:15.000Z"
+   },
+   {
+    "title": "Saracens sign England and Lions prop Sinckler",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cqvggxk33k30o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T13:17:18.000Z"
+   },
+   {
+    "title": "'In the dark ages' - or is rugby finally letting stars shine?",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T11:18:37.000Z"
+   },
+   {
+    "title": "Curry makes 200th Sale appearance - Prem team news",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c63eglg3j5x1o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T13:32:35.000Z"
+   },
+   {
+    "title": "Wales flanker Botham signs new Cardiff contract",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c64gglgvpnm3o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T12:30:11.000Z"
+   },
+   {
+    "title": "Bristol scrum-half Marmion signs new deal",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6eqqxy4wg84o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T11:31:13.000Z"
+   },
+   {
     "title": "'Shark or seal?' - Sanderson on Sale's form turnaround",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c50mmzv7z930o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-23T23:43:57.000Z"
    },
    {
-    "title": "It's been agreed about half the penalties were possibly incorrect - Baxter",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6233kdymg9eo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T13:43:09.000Z"
-   },
-   {
-    "title": "'It could have been Wales' - Beirne on unlikely rise",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yy50vz3gyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T11:49:23.000Z"
-   },
-   {
-    "title": "How the Welsh teams line up for Boxing Day derbies",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c8kgg0dn149ro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T14:00:05.000Z"
-   },
-   {
     "title": "Can you name Prem rugby's all-time top try-scorers?",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm0qjqd24qzeo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-23T12:10:10.000Z"
-   },
-   {
-    "title": "England winger Feyi-Waboso returns to full training",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/credd03nl7w7o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T12:37:25.000Z"
-   },
-   {
-    "title": "Japan 2035 Rugby World Cup 'would spark Top League boom'",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T17:44:23.000Z"
-   },
-   {
-    "title": "The coach leaving his hometown club for the unknown in Romania",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwdrrl74mkj6o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T12:55:27.000Z"
    }
   ]
  },
  "cricket": {
   "live": [],
   "headlines": [
+   {
+    "title": "Tribe doubtful for Test after missing training",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T13:26:21.000Z"
+   },
    {
     "title": "Robinson ranked best bowler in world - two years after nearly retiring",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o?at_medium=RSS&at_campaign=rss",
@@ -252,19 +257,14 @@
     "title": "Stokes named Kolkata Knight Riders captain",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-21T15:34:29.000Z"
-   },
-   {
-    "title": "Professional & disciplined England is just what was needed - Agnew",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T06:23:45.000Z"
    }
   ]
  },
  "fresh": {
   "bbc": true,
   "twenty": true,
-  "rhein": true,
-  "thunersee": true,
+  "rhein": false,
+  "thunersee": false,
   "rugby": false,
   "cricket": true
  }
