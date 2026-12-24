@@ -1,36 +1,30 @@
 {
- "updated": "2026-12-24T16:24:54.709Z",
+ "updated": "2026-12-24T21:29:03.345Z",
  "water": {
   "rhein": {
-   "flow": 601.56,
+   "flow": 625.31,
    "temp": null,
-   "time": "2026-12-24T08:30:00.000Z"
+   "time": "2026-12-24T21:20:00.000Z"
   },
   "thunersee": {
-   "temp": 7.9,
+   "temp": 8.2,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-24T08:30:00.000Z"
+   "time": "2026-12-24T21:10:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
-    "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-    "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+    "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+    "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
     "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T13:27:00.000Z"
+    "time": "2026-12-24T17:14:35.000Z"
    },
    {
-    "title": "Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-    "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
-    "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T12:22:55.000Z"
-   },
-   {
-    "title": "Drone restrictions introduced at over 150 UK defence sites",
-    "summary": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
-    "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T09:11:03.000Z"
+    "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+    "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+    "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T20:56:02.000Z"
    },
    {
     "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
@@ -45,22 +39,22 @@
     "time": "2026-12-24T00:09:06.000Z"
    },
    {
-    "title": "Scammers target mum of six-year-old with childhood dementia by fundraising in her name",
-    "summary": "Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.",
-    "link": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T09:11:00.000Z"
-   },
-   {
     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
     "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
     "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-24T15:31:12.000Z"
    },
    {
-    "title": "Australian mainland set for first white Christmas in 20 years",
-    "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-    "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T11:29:05.000Z"
+    "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+    "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
+    "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T17:33:06.000Z"
+   },
+   {
+    "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
+    "summary": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+    "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T18:08:52.000Z"
    },
    {
     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
@@ -69,22 +63,28 @@
     "time": "2026-12-24T12:52:12.000Z"
    },
    {
-    "title": "Medal thieves are scum of the earth, MP Carns says",
-    "summary": "Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves \"rat each other out\".",
-    "link": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T12:32:28.000Z"
+    "title": "Sharon Osbourne donation feeds hundreds at Christmas meal",
+    "summary": "More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.",
+    "link": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T17:40:07.000Z"
    },
    {
-    "title": "Sale of Meta smart glasses banned in Netherlands",
-    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T12:32:00.000Z"
+    "title": "Nasa shares image of 'Christmas Tree' star cluster",
+    "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+    "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T14:22:48.000Z"
    },
    {
-    "title": "In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world",
-    "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
-    "link": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T02:24:17.000Z"
+    "title": "Exceptionally mild Christmas puts century-old record at risk",
+    "summary": "Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.",
+    "link": "https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T13:22:02.000Z"
+   },
+   {
+    "title": "The snow art Christmas scenes that have taken over part of Glasgow",
+    "summary": "Lisa Good has created snow art for the windows of more than two dozen shops and homes.",
+    "link": "https://www.bbc.co.uk/news/articles/c3177gj5471ro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T06:04:42.000Z"
    }
   ],
   "twenty": [
@@ -95,6 +95,14 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV1VCTGVWYlhqRVNJUWpsQVdrRHNIbVl5dWFfelhPNEJkUmtOMnpuMmN4Zklwd2k1NVg1Sk9IR1NlM1FHRmNnekpaTXBsdlk3LXlkdGdOOC0wODdKMW1SWlBfV0VwZ2cwRXgxeHMzSUhPUXg4VGRRZjAtNnI0T1RpaU5XSG5ESFpxdDRsY254YWFNNGFwRlFLejdQVFFDMTlVX3hvT3M1blVnOUZZd0k2RlV0RQ?oc=5",
     "time": "2026-12-23T13:59:30.000Z"
+   },
+   {
+    "title": "Six, left-back, striker: That's what FC Basel is looking for in the winter - and that makes it difficult",
+    "titleDe": "Sechser, Linksverteidiger, Stürmer: Das sucht der FC Basel im Winter – und das macht es schwierig",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTUdfYVVjeGFmeEdZOEl5MGI2SjhHOUxfckY1QmlFeTZ3QmhUb1lQN0treEhtY1gyOGxyTnI0bXZJTG9VMWxnNWtra1Etai1TLVU0VWVtbnU0TFduWFB1MTkzV1dQMWpJSU9EMjNrZkh3ZnMzOGUxLTd1alJCS0pjZ1RIcF9NVVpxcm1XNXlNMzFucVB0RXhUSFVZenUySDExRWNSVmxqMU1UZ19QMjNFWlgtWmdWaFE?oc=5",
+    "time": "2026-12-23T14:52:42.000Z"
    },
    {
     "title": "FC Basel dismisses coach Slavisa Jokanovic – Christian Eichner is to follow",
@@ -137,14 +145,6 @@
     "time": "2026-12-23T08:05:36.000Z"
    },
    {
-    "title": "Over 100 hours of overtime: How the post office wants to relieve the burden on its postmen in Lausen",
-    "titleDe": "Über 100 Überstunden: Wie die Post ihre Pöstler in Lausen entlasten will",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZG8wUkZ5UjIwbTJvcXVlWFJ5eThXQVQzVFNQUVJtcGtPTmkzZkE5LXBxZTd1ZWhMdTluV2NaZjBBQTJXZFgyaVBlSmxkbktEN1kzRUZxcGN0cXEyVXFvMlUxLVRST0VaSXIxVy0xNXRKTGdSU3VnOWlvazliWWxqZUpqMDR2QW1DaFNWZVhYMk1Ydk1sVWFMSGpXZEsxZ0luSEE?oc=5",
-    "time": "2026-12-21T17:03:16.000Z"
-   },
-   {
     "title": "Eurovision Song Contest 2027: Spain stays away again because of Israel",
     "titleDe": "Eurovision Song Contest 2027: Spanien bleibt wegen Israel erneut fern",
     "translated": true,
@@ -161,11 +161,11 @@
     "time": "2026-12-23T15:57:20.000Z"
    },
    {
-    "title": "6 goals in 14 games: This Okafor is the most dangerous defender in Switzerland",
-    "titleDe": "6 Tore in 14 Spielen: Dieser Okafor ist der torgefährlichste Verteidiger der Schweiz",
+    "title": "Six goals in 14 games: This defender is more dangerous than some strikers – and the brother of an ex-Nati star",
+    "titleDe": "Sechs Tore in 14 Spielen: Dieser Verteidiger ist gefährlicher als manche Stürmer – und der Bruder eines Ex-Nati-Stars",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMUlPQ2ZLRW8xVFQwWmpKdEx5SWNlLUYwNDNIX0xNMWprSHpBYXV4eG5QZHlWT3hQSTdhWHhENS1kZmp2OGhkRFZ0NmZpSXFpb0hrWmgyeElwcUVfT05XazRndzhPTnRQMzA1bnV0MHhHWnBVQjBrNU5TaHItcm5ySW9Ua0tiS3VxQWVleHB1UWV2TDh1OTROcTVZd0RJR3l2WnlmSUtHcFBuRTl1TXlMdWxmdms?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb2NPTHBSdHBqTWZ3NWR6eGdhQlE1Qmw5M09vMXBfU2EwbDluV3R2N1BfUGllTXV4NlZDZjYzcHhLbk92ZmJmTURhSnRDMFlQQWNDUzJGMlpuRmFfQlJXSXRaQ0xOS014cjJLQ29sOHdfWEh6bVphMVhXeHZLcGhoM0U4bGpseEVFUjZOZFUtbFJwamRwNTVzOVRqTG93YkZmSmc1NzNqY3kzVjFHd2R4VGFPMA?oc=5",
     "time": "2026-12-22T16:14:24.000Z"
    }
   ]
@@ -189,6 +189,16 @@
     "time": "2026-12-24T11:18:37.000Z"
    },
    {
+    "title": "Dragons aim to finally end 12-year Cardiff hoodoo",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm2kkdg145w3o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T17:22:30.000Z"
+   },
+   {
+    "title": "Ospreys and Scarlets aim to prove who is best in west",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6lyylrz8112o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T17:22:42.000Z"
+   },
+   {
     "title": "Curry makes 200th Sale appearance - Prem team news",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c63eglg3j5x1o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-24T13:32:35.000Z"
@@ -202,16 +212,6 @@
     "title": "Bristol scrum-half Marmion signs new deal",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6eqqxy4wg84o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-24T11:31:13.000Z"
-   },
-   {
-    "title": "'Shark or seal?' - Sanderson on Sale's form turnaround",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c50mmzv7z930o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T23:43:57.000Z"
-   },
-   {
-    "title": "Can you name Prem rugby's all-time top try-scorers?",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm0qjqd24qzeo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T12:10:10.000Z"
    }
   ]
  },
@@ -263,8 +263,8 @@
  "fresh": {
   "bbc": true,
   "twenty": true,
-  "rhein": false,
-  "thunersee": false,
+  "rhein": true,
+  "thunersee": true,
   "rugby": false,
   "cricket": true
  }
