@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-24T01:50:33.270Z",
+ "updated": "2026-12-24T08:45:01.219Z",
  "water": {
   "rhein": {
-   "flow": 659.99,
+   "flow": 601.56,
    "temp": null,
-   "time": "2026-12-24T01:40:00.000Z"
+   "time": "2026-12-24T08:30:00.000Z"
   },
   "thunersee": {
-   "temp": 8.2,
+   "temp": 7.9,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-24T01:40:00.000Z"
+   "time": "2026-12-24T08:30:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
-    "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
+    "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
     "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
     "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T01:04:46.000Z"
+    "time": "2026-12-24T08:44:03.000Z"
    },
    {
     "title": "Drone restrictions introduced at over 150 UK defence sites",
@@ -27,28 +27,16 @@
     "time": "2026-12-24T00:00:08.000Z"
    },
    {
-    "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-    "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-    "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T16:02:19.000Z"
-   },
-   {
     "title": "Who died in 2026? Notable deaths of the year",
     "summary": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
     "link": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-24T00:09:06.000Z"
    },
    {
-    "title": "US and China agree to extend trade truce by six months",
-    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T00:39:29.000Z"
-   },
-   {
-    "title": "Lord offers £50k for ex-minister's stolen medals",
-    "summary": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
-    "link": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T20:04:41.000Z"
+    "title": "One in four Church of England senior bishop posts vacant at Christmas",
+    "summary": "The Church is facing accusations that the appointment system is gridlocked by political differences.",
+    "link": "https://www.bbc.co.uk/news/articles/c6200j57zdqxo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T06:00:04.000Z"
    },
    {
     "title": "Inside King's choice to deliver 'personal' Christmas message from Highgrove",
@@ -57,34 +45,46 @@
     "time": "2026-12-23T22:00:01.000Z"
    },
    {
-    "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-    "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
-    "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T23:00:48.000Z"
-   },
-   {
-    "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-    "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-    "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T01:46:12.000Z"
-   },
-   {
     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
     "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-23T23:54:02.000Z"
    },
    {
-    "title": "Farage to receive state-funded armed security after increase in threats",
-    "summary": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.",
-    "link": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T16:53:24.000Z"
+    "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+    "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
+    "link": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T02:24:17.000Z"
    },
    {
-    "title": "BBC appeals to UN against Iran after being called 'military target'",
-    "summary": "The broadcaster says journalists working for its Persian service and their families face escalating threats.",
-    "link": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T20:17:22.000Z"
+    "title": "The complicated politics of Clint Eastwood",
+    "summary": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
+    "link": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-23T22:56:45.000Z"
+   },
+   {
+    "title": "Singapore bus driver 'looking for aliens' shot by police after dramatic expressway chase",
+    "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T04:06:39.000Z"
+   },
+   {
+    "title": "Peru landslide death toll jumps as rescue efforts continue",
+    "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+    "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T03:38:18.000Z"
+   },
+   {
+    "title": "US and China agree to extend trade truce by six months",
+    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T04:50:47.000Z"
+   },
+   {
+    "title": "Farage taxes not being investigated by HMRC, Reform UK says",
+    "summary": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him.",
+    "link": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T01:50:32.000Z"
    }
   ],
   "twenty": [
@@ -97,28 +97,20 @@
     "time": "2026-12-23T13:59:30.000Z"
    },
    {
+    "title": "Six, left-back, striker: That's what FC Basel is looking for in the winter - and that makes it difficult",
+    "titleDe": "Sechser, Linksverteidiger, Stürmer: Das sucht der FC Basel im Winter – und das macht es schwierig",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTUdfYVVjeGFmeEdZOEl5MGI2SjhHOUxfckY1QmlFeTZ3QmhUb1lQN0treEhtY1gyOGxyTnI0bXZJTG9VMWxnNWtra1Etai1TLVU0VWVtbnU0TFduWFB1MTkzV1dQMWpJSU9EMjNrZkh3ZnMzOGUxLTd1alJCS0pjZ1RIcF9NVVpxcm1XNXlNMzFucVB0RXhUSFVZenUySDExRWNSVmxqMU1UZ19QMjNFWlgtWmdWaFE?oc=5",
+    "time": "2026-12-23T14:52:42.000Z"
+   },
+   {
     "title": "Measles outbreak in Basel: Can I still celebrate Christmas?",
     "titleDe": "Masernausbruch in Basel: Kann ich trotzdem Weihnachten feiern?",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMms5MjFaemRHNzdacHlQaFEydmpNaFFnWFJoa2NYM0FkbktoaHJUMEJKX1hnMlJqdTBBQkpWQlFzSXEyc0tzMF9mdFJWN0M4ZUk4MzlZcV8yaGxNRlg4bUFNVTdlRF9RR1UxYjFtaEVHdXhjcUFDVXFteDZVMlh1TGg1QmoyU2REU3BCaEVLdWIwQ3hnTngxSDNDbHhiTE9KekswXzVGQ1Q0UkNMc2Y5YXE5alEwT0RXMzJFMlNLbzRXUQ?oc=5",
     "time": "2026-12-22T15:48:15.000Z"
-   },
-   {
-    "title": "Six, left-back, striker: That's what FC Basel is looking for in the winter - and that makes it difficult",
-    "titleDe": "Sechser, Linksverteidiger, Stürmer: Das sucht der FC Basel im Winter – und das macht es schwierig",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTUdfYVVjeGFmeEdZOEl5MGI2SjhHOUxfckY1QmlFeTZ3QmhUb1lQN0treEhtY1gyOGxyTnI0bXZJTG9VMWxnNWtra1Etai1TLVU0VWVtbnU0TFduWFB1MTkzV1dQMWpJSU9EMjNrZkh3ZnMzOGUxLTd1alJCS0pjZ1RIcF9NVVpxcm1XNXlNMzFucVB0RXhUSFVZenUySDExRWNSVmxqMU1UZ19QMjNFWlgtWmdWaFE?oc=5",
-    "time": "2026-12-21T13:47:16.000Z"
-   },
-   {
-    "title": "FC Basel dismisses coach Slavisa Jokanovic – Christian Eichner is to follow",
-    "titleDe": "FC Basel entlässt Trainer Slavisa Jokanovic – Christian Eichner soll folgen",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTGR2cWluXzBxcHZxak1ScWxNZHRYbWxpZzc1UFU4YU5UTVc0dVVwN1pyTFJQMmphWTNrTHJYQ0hVcHoxa3NyYXZrNG5mOUlVSGpBSHAwb2luMkRzVV9yR01zQ2JjS2lTZFFDNTZxWW9vYTdTTklhSkFIQ1czaUx0S1JYM21RSnU2Sm1hckd2ckh0RC1hMnRod3BjZ1A2aWdpWnVqVWhyRVJ2Smh0NFo3bQ?oc=5",
-    "time": "2026-12-21T13:47:16.000Z"
    },
    {
     "title": "Nine babies in quarantine: Why measles is particularly risky for them",
@@ -145,14 +137,6 @@
     "time": "2026-12-23T08:05:36.000Z"
    },
    {
-    "title": "From Baden to Basel: Getaway car is left behind, the driver escapes",
-    "titleDe": "Von Baden bis Basel: Fluchtwagen bleibt zurück, der Fahrer entkommt",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZDRKSVFFd3JYUENyNVp0eFoyclowZlg2M2FtSTBvMmNaaGVaNDJLeGdHYnFuRWtTaDZsUDhmLTV0dmFIRWxTUTB0TWNvZXhaRHk4dFRMRlJDdkpOazctSmlrclFyRkJ5RTlaRDg3WlFJdXNsakk1SDIxY1NCVDZVRktaZTlCNHlzT2NnVHFsSVRNTGFVa1lRc2NoQ2JwZ0pzakpZQlZqZmE?oc=5",
-    "time": "2026-12-21T10:39:04.000Z"
-   },
-   {
     "title": "Customs check in Basel: pistol in the driver's door, tomahawk next to the seat - and the driver doesn't have a driver's license",
     "titleDe": "Zoll-Kontrolle in Basel: Pistole in der Fahrertür, Tomahawk neben dem Sitz – und der Fahrer hat keinen Führerschein",
     "translated": true,
@@ -161,12 +145,28 @@
     "time": "2026-12-21T09:00:16.000Z"
    },
    {
+    "title": "From Baden to Basel: Getaway car is left behind, the driver escapes",
+    "titleDe": "Von Baden bis Basel: Fluchtwagen bleibt zurück, der Fahrer entkommt",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZDRKSVFFd3JYUENyNVp0eFoyclowZlg2M2FtSTBvMmNaaGVaNDJLeGdHYnFuRWtTaDZsUDhmLTV0dmFIRWxTUTB0TWNvZXhaRHk4dFRMRlJDdkpOazctSmlrclFyRkJ5RTlaRDg3WlFJdXNsakk1SDIxY1NCVDZVRktaZTlCNHlzT2NnVHFsSVRNTGFVa1lRc2NoQ2JwZ0pzakpZQlZqZmE?oc=5",
+    "time": "2026-12-21T10:39:04.000Z"
+   },
+   {
     "title": "From pretzel king to Migros boss: This is Thomas Eisele",
     "titleDe": "Vom Brezelkönig zum Migros-Chef: Das ist Thomas Eisele",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTi15Mk9WQU5oRDNXQnYtVnNPeU1Lak5qWHVzeGZBSER2aVo0cmltd3NBMEJGQWNqNEZsQUpHMDktN3hOcWozQWF4SkMxdDF0YVpjOHg2MEpFTHVGT2hBSmpkczVySlJScXVMdzNYMFMyZlNUUDRycUhmNlVIck1KdzQ3djlzT2VXX3N4RVlHYkZLTnZ2enNSaVpnSm1OQlE0TzJ4bUZXcHctRW93ajJoSg?oc=5",
     "time": "2026-12-21T11:23:04.000Z"
+   },
+   {
+    "title": "Six goals in 14 games: This defender is more dangerous than some strikers – and the brother of an ex-Nati star",
+    "titleDe": "Sechs Tore in 14 Spielen: Dieser Verteidiger ist gefährlicher als manche Stürmer – und der Bruder eines Ex-Nati-Stars",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb2NPTHBSdHBqTWZ3NWR6eGdhQlE1Qmw5M09vMXBfU2EwbDluV3R2N1BfUGllTXV4NlZDZjYzcHhLbk92ZmJmTURhSnRDMFlQQWNDUzJGMlpuRmFfQlJXSXRaQ0xOS014cjJLQ29sOHdfWEh6bVphMVhXeHZLcGhoM0U4bGpseEVFUjZOZFUtbFJwamRwNTVzOVRqTG93YkZmSmc1NzNqY3kzVjFHd2R4VGFPMA?oc=5",
+    "time": "2026-12-21T13:47:16.000Z"
    }
   ]
  },
