@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-25T16:29:35.528Z",
+ "updated": "2026-12-25T21:33:53.450Z",
  "water": {
   "rhein": {
-   "flow": 657.92,
+   "flow": 661.38,
    "temp": null,
-   "time": "2026-12-25T16:20:00.000Z"
+   "time": "2026-12-25T21:20:00.000Z"
   },
   "thunersee": {
-   "temp": 8.3,
+   "temp": 8.2,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-25T16:20:00.000Z"
+   "time": "2026-12-25T21:20:00.000Z"
   }
  },
  "news": {
@@ -27,16 +27,16 @@
     "time": "2026-12-25T15:10:04.000Z"
    },
    {
-    "title": "Camilla misses traditional service at Sandringham due to flu",
-    "summary": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
-    "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T14:18:05.000Z"
+    "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+    "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T21:14:34.000Z"
    },
    {
-    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-    "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-    "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T13:03:48.000Z"
+    "title": "Strictly Come Dancing crowns its Christmas champions",
+    "summary": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
+    "link": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T18:38:38.000Z"
    },
    {
     "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
@@ -54,7 +54,7 @@
     "title": "Harry Potter fans and critics give their verdicts on new TV show",
     "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
     "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T13:00:11.000Z"
+    "time": "2026-12-25T17:42:42.000Z"
    },
    {
     "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
@@ -63,28 +63,28 @@
     "time": "2026-12-25T01:25:04.000Z"
    },
    {
-    "title": "Couple who let a stranger in at Christmas hope their story has inspired others",
-    "summary": "Rob and Dianne Parsons invited a man into their home and he lived with them for 45 years.",
-    "link": "https://www.bbc.co.uk/news/articles/cmkgvg97471xo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T08:31:12.000Z"
-   },
-   {
-    "title": "How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas",
-    "summary": "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.",
-    "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T00:27:01.000Z"
-   },
-   {
-    "title": "What it's like to work the Christmas shift - by those on the NHS front line",
-    "summary": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
-    "link": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T00:06:55.000Z"
+    "title": "Watch: Rare pygmy hippo born at Virginia zoo days before Christmas",
+    "summary": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.",
+    "link": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T19:25:43.000Z"
    },
    {
     "title": "The 26 best sports photos of 2026 - and the stories behind them",
     "summary": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
     "link": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-25T08:35:33.000Z"
+   },
+   {
+    "title": "Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins",
+    "summary": "Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter Ciaran Jenkins",
+    "link": "https://www.bbc.co.uk/news/videos/cq077n740p29o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T06:03:59.000Z"
+   },
+   {
+    "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+    "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+    "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T00:02:53.000Z"
    }
   ],
   "twenty": [
@@ -105,7 +105,7 @@
     "time": "2026-12-23T13:59:30.000Z"
    },
    {
-    "title": "FC Basel dismisses coach Slavisa Jokanovic – Christian Eichner is to follow",
+    "title": "FC Basel fires coach Slavisa Jokanovic – Christian Eichner is to follow",
     "titleDe": "FC Basel entlässt Trainer Slavisa Jokanovic – Christian Eichner soll folgen",
     "translated": true,
     "summary": "",
@@ -119,30 +119,6 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY2c5alFzUFRwTzNWZEZURFpCM2hwZ05aUVppWUtwLU56c3dWVWg2R2RHb3FiSmhKSXFFM09zQkRId3JTU2gwZmVkTGsyaUUzV214M2gtXzhPME9mbGI0VkN2UU52T3FpRzBWOTJmdjFxRC1ieDJHdnZ6NzBuNWp0ZVhRYnlUcE9tbFcxNGNxLURQLUtKV1hfTGd1TQ?oc=5",
     "time": "2026-12-23T08:05:36.000Z"
-   },
-   {
-    "title": "Eurovision Song Contest 2027: Spain stays away again because of Israel",
-    "titleDe": "Eurovision Song Contest 2027: Spanien bleibt wegen Israel erneut fern",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdDZYVnVKRnIySkZ4ZWJFVnJKZ0xwRTViN01sZzVham5xNmlESGhUZnFFVXQyRUxmRkpBRGhBcHpybXEwcXE2RzhCU3pWOVBtOFMtOTNvN05FV3JUY3J4NTRKaV9ybVprRmxPcEp6LUU5eUUzd092bzNpQUVzeTYxajV4YXBqVUdrX3VhMXhuazhaRnhTclhUdlREY0RrclotaE5UYUxYelc?oc=5",
-    "time": "2026-12-23T12:43:40.000Z"
-   },
-   {
-    "title": "Haaland asked for the agent's number: That's how Akanji came to Man City",
-    "titleDe": "Haaland fragte nach der Nummer des Beraters: So kam Akanji zu ManCity",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVHA0anRucV9zOW1RM3Fjc29tLTItbEw3MXJmOFNrWHo4a2hwa3RDNWd3d1V3U3BmUVJaUVpadkozWUF3eDd6WUFXWlVVMjNyOWdvWWR1RV9UN2phV3Z5NEZXQ2cxRE82X0NqWVBobkt3OERsWjFxM3h0b016SDhtRzRsbm5SVDdCSW5FLU56VU5UZ19ZOVhsQVhjWEtiSm9uZXRUaG5wVnVXUQ?oc=5",
-    "time": "2026-12-25T12:53:35.000Z"
-   },
-   {
-    "title": "Power outage in Seattle: Many fear Christmas without lights",
-    "titleDe": "Stromausfall in Seattle: Viele fürchten Weihnachten ohne Licht",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONFFScFFkeXMxbkpUSGFhakNMVlpRbUFRUnd2SldPRkotWUtIUDJGWHBUMTZHS3dybks1bThzb0NnVllOTGhiUk5kOHNlMjdyUVRvTkhBdU8xTzF6TWk3V0V4YmM0TloxWWd4UmVfeHNWZHc5X3Z1eDJsMGF4M0k5b0I2bHMyb2x0MmJXc2xMWmlRRG9xaHdTUmZfTGZ3cTRsQ2xHX19NNGZHWHpUUVJmUFJVMGVrOTQ3cFZObzlMckRTZw?oc=5",
-    "time": "2026-12-23T17:26:17.000Z"
    },
    {
     "title": "“The Swiss treat me like a local”",
