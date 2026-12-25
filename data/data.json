@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:45:09.479Z",
+ "updated": "2026-12-25T08:55:16.832Z",
  "water": {
   "rhein": {
    "flow": 625.31,
@@ -15,16 +15,22 @@
  "news": {
   "bbc": [
    {
-    "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-    "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-    "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T17:14:35.000Z"
+    "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+    "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+    "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T05:56:40.000Z"
    },
    {
-    "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+    "title": "'We're on constant combat alert': Unease near front line as ceasefire begins",
     "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
     "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-24T20:56:02.000Z"
+   },
+   {
+    "title": "Royal Family to attend traditional service at Sandringham",
+    "summary": "The royals will greet crowds as they gather to attend the annual service at the Norfolk estate.",
+    "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T08:52:20.000Z"
    },
    {
     "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
@@ -39,12 +45,6 @@
     "time": "2026-12-25T00:02:53.000Z"
    },
    {
-    "title": "Spacewalk disrupted by 'finicky' connector on International Space Station",
-    "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-    "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T20:54:43.000Z"
-   },
-   {
     "title": "Storms bring flight chaos and flood warnings to US",
     "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
     "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
@@ -57,34 +57,34 @@
     "time": "2026-12-25T00:06:55.000Z"
    },
    {
-    "title": "Warning for festive swims as large waves and high tides forecast",
-    "summary": "The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. Many people take to the waters in mass organised swims.",
-    "link": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T18:10:35.000Z"
+    "title": "A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica",
+    "summary": "Milly Dunne, 28, is spending Christmas on the Rothera Research Station in Antarctica.",
+    "link": "https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T02:05:23.000Z"
    },
    {
-    "title": "Emotional tributes to Glen Hansard at Dublin Christmas Eve busk",
-    "summary": "The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.",
-    "link": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T21:31:04.000Z"
+    "title": "The Nairobi roundabout home to 50 churches",
+    "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+    "link": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T00:09:13.000Z"
    },
    {
-    "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-    "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
-    "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T17:33:06.000Z"
+    "title": "How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas",
+    "summary": "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.",
+    "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T00:27:01.000Z"
    },
    {
-    "title": "Congo river floods kill dozens in Kinshasa",
-    "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-    "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T23:14:26.000Z"
+    "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+    "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+    "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T00:22:28.000Z"
    },
    {
-    "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-    "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-    "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T22:55:49.000Z"
+    "title": "Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins",
+    "summary": "Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter Ciaran Jenkins",
+    "link": "https://www.bbc.co.uk/news/videos/cq077n740p29o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T06:03:59.000Z"
    }
   ],
   "twenty": [
@@ -145,6 +145,14 @@
     "time": "2026-12-23T08:05:36.000Z"
    },
    {
+    "title": "Taulant Xhaka as coach: “I’m relatively calm” – and his big goal with brother Granit",
+    "titleDe": "Taulant Xhaka als Trainer: «Ich bin relativ ruhig» – und sein grosses Ziel mit Bruder Granit",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMjRqejJhaFM0a0x1R2VKdkY5SVBvZlg2V001VjZ0b2ZNUU84amZQUFBOSE92R2NFYi11VjFiVUhjNUFZVVNtVmI2aVI4aEtYaVR2cGlTaUlpTkpNeHlJYlRzNDVpOUdLMjdDN2diNTFtdVh2eTZNNmZsRE53S0ZMQzlWQk9LOEZiSG1qNllZUGFTa1RPU0VrUnhPNnV2WXc0TU0tWGdzMGZ3YTZIMnc4VnBsWUI?oc=5",
+    "time": "2026-12-25T06:17:27.000Z"
+   },
+   {
     "title": "Eurovision Song Contest 2027: Spain stays away again because of Israel",
     "titleDe": "Eurovision Song Contest 2027: Spanien bleibt wegen Israel erneut fern",
     "translated": true,
@@ -153,20 +161,12 @@
     "time": "2026-12-23T12:43:40.000Z"
    },
    {
-    "title": "Zeki without a nursery: What financial security means to him",
-    "titleDe": "Zeki ohne Kinderzimmer: Was finanzielle Sicherheit für ihn bedeutet",
+    "title": "“The Swiss treat me like a local”",
+    "titleDe": "«Die Schweizer behandeln mich wie einen Einheimischen»",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSHFIcUJyeVNfbnA2MWxxNlJFOU1haEVKcTNxS1dCWU5qRTJPS3BIVkoyUnJlRHdONTFrWkVnQ0FiekQzNjE4M1l6Q3BaRWxjdWRxdFZ4VXVSQ0t0X1BpMXV4WjBvNWd3ZkdiSlJCU0VyQmVxSVdpWFVLMk5RZHBXZW5iNEI1VjFYYjVoM1RKdS1WMFZkQUI0QUxfVHhVMzZfbWNfcmY0Yw?oc=5",
-    "time": "2026-12-23T15:57:20.000Z"
-   },
-   {
-    "title": "Six goals in 14 games: This defender is more dangerous than some strikers – and the brother of an ex-Nati star",
-    "titleDe": "Sechs Tore in 14 Spielen: Dieser Verteidiger ist gefährlicher als manche Stürmer – und der Bruder eines Ex-Nati-Stars",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb2NPTHBSdHBqTWZ3NWR6eGdhQlE1Qmw5M09vMXBfU2EwbDluV3R2N1BfUGllTXV4NlZDZjYzcHhLbk92ZmJmTURhSnRDMFlQQWNDUzJGMlpuRmFfQlJXSXRaQ0xOS014cjJLQ29sOHdfWEh6bVphMVhXeHZLcGhoM0U4bGpseEVFUjZOZFUtbFJwamRwNTVzOVRqTG93YkZmSmc1NzNqY3kzVjFHd2R4VGFPMA?oc=5",
-    "time": "2026-12-22T16:14:24.000Z"
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSzdxM0d5dXJvSjUtd0tubnZURWhDVHBPWlZDNHdwS0ZoV0xiN2dwOG4yeVBnNzZHVDJsVzc2SUJ5VS1HU0I1ZDJrbFR3ZVQxMWJQeXg3T3pQcWYxWldlalU0aVY5ZXpFTkdVT1JndjhJUkJ6WTUtd2VqOE5sZ1IzZVIyMDVzTWRYUjh6emhYWVJfNTJIZ3dFaWwwS3RSNEhGY0twUmZ2TDE?oc=5",
+    "time": "2026-12-25T03:28:33.000Z"
    }
   ]
  },
