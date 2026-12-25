@@ -1,72 +1,72 @@
 {
- "updated": "2026-12-25T08:55:16.832Z",
+ "updated": "2026-12-25T16:29:35.528Z",
  "water": {
   "rhein": {
-   "flow": 625.31,
+   "flow": 657.92,
    "temp": null,
-   "time": "2026-12-24T21:20:00.000Z"
+   "time": "2026-12-25T16:20:00.000Z"
   },
   "thunersee": {
-   "temp": 8.2,
+   "temp": 8.3,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-24T21:10:00.000Z"
+   "time": "2026-12-25T16:20:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
-    "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-    "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-    "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T05:56:40.000Z"
+    "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+    "summary": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
+    "link": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T15:33:54.000Z"
    },
    {
-    "title": "'We're on constant combat alert': Unease near front line as ceasefire begins",
-    "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-    "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T20:56:02.000Z"
+    "title": "Watch: The King's Christmas message in full",
+    "summary": "King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.",
+    "link": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T15:10:04.000Z"
    },
    {
-    "title": "Royal Family to attend traditional service at Sandringham",
-    "summary": "The royals will greet crowds as they gather to attend the annual service at the Norfolk estate.",
+    "title": "Camilla misses traditional service at Sandringham due to flu",
+    "summary": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
     "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T08:52:20.000Z"
+    "time": "2026-12-25T14:18:05.000Z"
    },
    {
-    "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
-    "summary": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
-    "link": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T22:28:24.000Z"
+    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+    "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+    "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T13:03:48.000Z"
    },
    {
-    "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
-    "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
-    "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T00:02:53.000Z"
+    "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
+    "summary": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
+    "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T15:19:36.000Z"
    },
    {
-    "title": "Storms bring flight chaos and flood warnings to US",
-    "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-    "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T01:21:15.000Z"
+    "title": "China warns of global economic chaos over US chip law",
+    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T14:01:20.000Z"
    },
    {
-    "title": "What it's like to work the Christmas shift - by those on the NHS front line",
-    "summary": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
-    "link": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T00:06:55.000Z"
+    "title": "Harry Potter fans and critics give their verdicts on new TV show",
+    "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+    "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T13:00:11.000Z"
    },
    {
-    "title": "A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica",
-    "summary": "Milly Dunne, 28, is spending Christmas on the Rothera Research Station in Antarctica.",
-    "link": "https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T02:05:23.000Z"
+    "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
+    "summary": "How much attention did you pay to what happened in the world between January and March 2026?",
+    "link": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T01:25:04.000Z"
    },
    {
-    "title": "The Nairobi roundabout home to 50 churches",
-    "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
-    "link": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T00:09:13.000Z"
+    "title": "Couple who let a stranger in at Christmas hope their story has inspired others",
+    "summary": "Rob and Dianne Parsons invited a man into their home and he lived with them for 45 years.",
+    "link": "https://www.bbc.co.uk/news/articles/cmkgvg97471xo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T08:31:12.000Z"
    },
    {
     "title": "How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas",
@@ -75,19 +75,27 @@
     "time": "2026-12-25T00:27:01.000Z"
    },
    {
-    "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-    "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-    "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T00:22:28.000Z"
+    "title": "What it's like to work the Christmas shift - by those on the NHS front line",
+    "summary": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
+    "link": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T00:06:55.000Z"
    },
    {
-    "title": "Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins",
-    "summary": "Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter Ciaran Jenkins",
-    "link": "https://www.bbc.co.uk/news/videos/cq077n740p29o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T06:03:59.000Z"
+    "title": "The 26 best sports photos of 2026 - and the stories behind them",
+    "summary": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
+    "link": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T08:35:33.000Z"
    }
   ],
   "twenty": [
+   {
+    "title": "Police surround a car in Basel with weapons drawn - the driver (19) only had a paintball gun",
+    "titleDe": "Polizei umstellt Auto in Basel mit gezogenen Waffen – der Fahrer (19) hatte nur eine Paintball-Waffe",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOE1QY2Ffc1NGaGZSY2Y5N2ZFR1BkMVpxcmo4UWhYUXhKZlJkeXktNWkxT09aOHJoUmFOOERsbE9Qc3dndWs3dFJCZHFTNy1jTkllR0VoTTR5Skp3QVZrNWVwS3lOaVdtczdwZ1A1Q0diSGpKZ1NqSi1maE5VYXZSdDlQV0NyekVrRlRlcTVFTmtQSDYwQ3RlZkJkU3hpYWlER2I3NFc0OHZzMDlvMXc?oc=5",
+    "time": "2026-12-25T10:01:58.000Z"
+   },
    {
     "title": "Christmas abroad? These cantons are blocking their online services over the holidays for fear of hackers",
     "titleDe": "Weihnachten im Ausland? Diese Kantone sperren über die Festtage ihre Online-Dienste aus Angst vor Hackern",
@@ -95,14 +103,6 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV1VCTGVWYlhqRVNJUWpsQVdrRHNIbVl5dWFfelhPNEJkUmtOMnpuMmN4Zklwd2k1NVg1Sk9IR1NlM1FHRmNnekpaTXBsdlk3LXlkdGdOOC0wODdKMW1SWlBfV0VwZ2cwRXgxeHMzSUhPUXg4VGRRZjAtNnI0T1RpaU5XSG5ESFpxdDRsY254YWFNNGFwRlFLejdQVFFDMTlVX3hvT3M1blVnOUZZd0k2RlV0RQ?oc=5",
     "time": "2026-12-23T13:59:30.000Z"
-   },
-   {
-    "title": "Six, left-back, striker: That's what FC Basel is looking for in the winter - and that makes it difficult",
-    "titleDe": "Sechser, Linksverteidiger, Stürmer: Das sucht der FC Basel im Winter – und das macht es schwierig",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTUdfYVVjeGFmeEdZOEl5MGI2SjhHOUxfckY1QmlFeTZ3QmhUb1lQN0treEhtY1gyOGxyTnI0bXZJTG9VMWxnNWtra1Etai1TLVU0VWVtbnU0TFduWFB1MTkzV1dQMWpJSU9EMjNrZkh3ZnMzOGUxLTd1alJCS0pjZ1RIcF9NVVpxcm1XNXlNMzFucVB0RXhUSFVZenUySDExRWNSVmxqMU1UZ19QMjNFWlgtWmdWaFE?oc=5",
-    "time": "2026-12-23T14:52:42.000Z"
    },
    {
     "title": "FC Basel dismisses coach Slavisa Jokanovic – Christian Eichner is to follow",
@@ -113,44 +113,12 @@
     "time": "2026-12-23T17:32:07.000Z"
    },
    {
-    "title": "Measles outbreak in Basel: Can I still celebrate Christmas?",
-    "titleDe": "Masernausbruch in Basel: Kann ich trotzdem Weihnachten feiern?",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMms5MjFaemRHNzdacHlQaFEydmpNaFFnWFJoa2NYM0FkbktoaHJUMEJKX1hnMlJqdTBBQkpWQlFzSXEyc0tzMF9mdFJWN0M4ZUk4MzlZcV8yaGxNRlg4bUFNVTdlRF9RR1UxYjFtaEVHdXhjcUFDVXFteDZVMlh1TGg1QmoyU2REU3BCaEVLdWIwQ3hnTngxSDNDbHhiTE9KekswXzVGQ1Q0UkNMc2Y5YXE5alEwT0RXMzJFMlNLbzRXUQ?oc=5",
-    "time": "2026-12-22T15:48:15.000Z"
-   },
-   {
-    "title": "Nine babies in quarantine: Why measles is particularly risky for them",
-    "titleDe": "Neun Babys in Quarantäne: Warum Masern für sie besonders riskant sind",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFpfZW9kSmVuQmNpRWl6emFMVnplY2NfX0RJOXlidFBhVXhCSmVoSjJ4NG51R2c4eDhFTUhzM0h2Z1RWMlVRMTQyd09TS285RFdfU3NObnZkTHFHSHN6aVU3R21DSGxqTmRNaGNKbEl0WjYxQzhJZUZsUlVONUVwUjRQWkJQalBlOEZzVC1hVnZlZl9pRUFSdTVBdTc?oc=5",
-    "time": "2026-12-22T11:27:00.000Z"
-   },
-   {
-    "title": "Beaten, spat on, kicked: violence occurs in every 60th deployment of the Basel medical service",
-    "titleDe": "Geschlagen, bespuckt, getreten: Bei jedem 60. Einsatz der Basler Sanität kommt es zu Gewalt",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZTRSVDdsczUwaTdNMW5EaWljaU8wcFlQbFVoNFlCblpiVnpVWG1VcGpOek90SV81VVlOZmdiSTBnemsydHNYYXRDd1FBMDY3bzNETTJXWkp4T191VHBxTWdfSFRZb0xGU2pVcks5WDMwek4yLVNyamdwcUNpd2p4b2FNRmRqV1hFU21iMEh5QUoyZTRjM3otMGM1UTNrdmxi?oc=5",
-    "time": "2026-12-22T09:14:00.000Z"
-   },
-   {
     "title": "Basel region: After measles cases: 73 people in quarantine until the end of the year",
     "titleDe": "Region Basel: Nach Masernfällen: 73 Personen bis Ende Jahr in Quarantäne",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY2c5alFzUFRwTzNWZEZURFpCM2hwZ05aUVppWUtwLU56c3dWVWg2R2RHb3FiSmhKSXFFM09zQkRId3JTU2gwZmVkTGsyaUUzV214M2gtXzhPME9mbGI0VkN2UU52T3FpRzBWOTJmdjFxRC1ieDJHdnZ6NzBuNWp0ZVhRYnlUcE9tbFcxNGNxLURQLUtKV1hfTGd1TQ?oc=5",
     "time": "2026-12-23T08:05:36.000Z"
-   },
-   {
-    "title": "Taulant Xhaka as coach: “I’m relatively calm” – and his big goal with brother Granit",
-    "titleDe": "Taulant Xhaka als Trainer: «Ich bin relativ ruhig» – und sein grosses Ziel mit Bruder Granit",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMjRqejJhaFM0a0x1R2VKdkY5SVBvZlg2V001VjZ0b2ZNUU84amZQUFBOSE92R2NFYi11VjFiVUhjNUFZVVNtVmI2aVI4aEtYaVR2cGlTaUlpTkpNeHlJYlRzNDVpOUdLMjdDN2diNTFtdVh2eTZNNmZsRE53S0ZMQzlWQk9LOEZiSG1qNllZUGFTa1RPU0VrUnhPNnV2WXc0TU0tWGdzMGZ3YTZIMnc4VnBsWUI?oc=5",
-    "time": "2026-12-25T06:17:27.000Z"
    },
    {
     "title": "Eurovision Song Contest 2027: Spain stays away again because of Israel",
@@ -161,12 +129,36 @@
     "time": "2026-12-23T12:43:40.000Z"
    },
    {
+    "title": "Haaland asked for the agent's number: That's how Akanji came to Man City",
+    "titleDe": "Haaland fragte nach der Nummer des Beraters: So kam Akanji zu ManCity",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVHA0anRucV9zOW1RM3Fjc29tLTItbEw3MXJmOFNrWHo4a2hwa3RDNWd3d1V3U3BmUVJaUVpadkozWUF3eDd6WUFXWlVVMjNyOWdvWWR1RV9UN2phV3Z5NEZXQ2cxRE82X0NqWVBobkt3OERsWjFxM3h0b016SDhtRzRsbm5SVDdCSW5FLU56VU5UZ19ZOVhsQVhjWEtiSm9uZXRUaG5wVnVXUQ?oc=5",
+    "time": "2026-12-25T12:53:35.000Z"
+   },
+   {
+    "title": "Power outage in Seattle: Many fear Christmas without lights",
+    "titleDe": "Stromausfall in Seattle: Viele fürchten Weihnachten ohne Licht",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONFFScFFkeXMxbkpUSGFhakNMVlpRbUFRUnd2SldPRkotWUtIUDJGWHBUMTZHS3dybks1bThzb0NnVllOTGhiUk5kOHNlMjdyUVRvTkhBdU8xTzF6TWk3V0V4YmM0TloxWWd4UmVfeHNWZHc5X3Z1eDJsMGF4M0k5b0I2bHMyb2x0MmJXc2xMWmlRRG9xaHdTUmZfTGZ3cTRsQ2xHX19NNGZHWHpUUVJmUFJVMGVrOTQ3cFZObzlMckRTZw?oc=5",
+    "time": "2026-12-23T17:26:17.000Z"
+   },
+   {
     "title": "“The Swiss treat me like a local”",
     "titleDe": "«Die Schweizer behandeln mich wie einen Einheimischen»",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSzdxM0d5dXJvSjUtd0tubnZURWhDVHBPWlZDNHdwS0ZoV0xiN2dwOG4yeVBnNzZHVDJsVzc2SUJ5VS1HU0I1ZDJrbFR3ZVQxMWJQeXg3T3pQcWYxWldlalU0aVY5ZXpFTkdVT1JndjhJUkJ6WTUtd2VqOE5sZ1IzZVIyMDVzTWRYUjh6emhYWVJfNTJIZ3dFaWwwS3RSNEhGY0twUmZ2TDE?oc=5",
     "time": "2026-12-25T03:28:33.000Z"
+   },
+   {
+    "title": "Horoscope",
+    "titleDe": "Horoscope",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE80T0RBb2ZVeVRMUnZlSDdFQkl2ZDNyYllmcmxicERSaC1fdGVFSURVOTNGMDRRN1ZTdU12R3JRaGU?oc=5",
+    "time": "2026-12-24T18:05:11.000Z"
    }
   ]
  },
@@ -219,9 +211,14 @@
   "live": [],
   "headlines": [
    {
-    "title": "Tribe doubtful for Test after missing training",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T13:26:21.000Z"
+    "title": "Tribe out of tour after Christmas Eve eye surgery",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T09:43:10.000Z"
+   },
+   {
+    "title": "When England's players held a Christmas panto",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T12:04:29.000Z"
    },
    {
     "title": "Robinson ranked best bowler in world - two years after nearly retiring",
@@ -232,11 +229,6 @@
     "title": "Carse avoids further sanction after regulator reprimand",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-23T12:01:37.000Z"
-   },
-   {
-    "title": "With Smith set to return, what are England's options?",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T10:52:44.000Z"
    },
    {
     "title": "Catchin' Sachin - predicting when Root might break run-scoring record",
@@ -263,8 +255,8 @@
  "fresh": {
   "bbc": true,
   "twenty": true,
-  "rhein": false,
-  "thunersee": false,
+  "rhein": true,
+  "thunersee": true,
   "rugby": false,
   "cricket": true
  }
