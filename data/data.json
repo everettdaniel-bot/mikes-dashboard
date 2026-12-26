@@ -1,54 +1,48 @@
 {
- "updated": "2026-12-26T08:33:07.492Z",
+ "updated": "2026-12-26T15:14:51.412Z",
  "water": {
   "rhein": {
-   "flow": 651,
+   "flow": 680.68,
    "temp": null,
-   "time": "2026-12-26T08:20:00.000Z"
+   "time": "2026-12-26T15:00:00.000Z"
   },
   "thunersee": {
-   "temp": 8.1,
+   "temp": 8.2,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-26T08:20:00.000Z"
+   "time": "2026-12-26T15:00:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
-    "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-    "summary": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
+    "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
+    "summary": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
+    "link": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T13:35:20.000Z"
+   },
+   {
+    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+    "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T13:50:26.000Z"
+   },
+   {
+    "title": "Heavy rain and strong winds to disrupt Boxing Day plans",
+    "summary": "After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains",
+    "link": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T14:29:33.000Z"
+   },
+   {
+    "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+    "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T07:32:20.000Z"
+    "time": "2026-12-26T13:05:14.000Z"
    },
    {
-    "title": "Unlicensed betting sponsors to be banned from Premier League",
-    "summary": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T06:07:10.000Z"
-   },
-   {
-    "title": "Bruce Willis' wife calls for US dementia registry",
-    "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-    "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T21:01:04.000Z"
-   },
-   {
-    "title": "Man arrested on suspicion of Christmas Day murder",
-    "summary": "The woman was pronounced dead at the scene and a 59-year-old man is being questioned.",
-    "link": "https://www.bbc.co.uk/news/articles/c35yydj582kvo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T08:08:05.000Z"
-   },
-   {
-    "title": "Japan's defence minister admits communication failures in soldier's death",
-    "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-    "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T05:10:00.000Z"
-   },
-   {
-    "title": "Watch: Thousands gather on beaches for Christmas Day swims",
-    "summary": "More than 750 people are estimated to have taken the plunge in Felixstowe and Lowestoft in Suffolk.",
-    "link": "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T08:09:46.000Z"
+    "title": "Boxing Day sales off to steady start, early data suggests",
+    "summary": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
+    "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T13:45:48.000Z"
    },
    {
     "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
@@ -63,28 +57,34 @@
     "time": "2026-12-25T17:42:42.000Z"
    },
    {
-    "title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
+    "title": "Squeezable and stretchable - the year of the squishy",
     "summary": "Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them.",
     "link": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-26T00:00:32.000Z"
    },
    {
-    "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
-    "summary": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
-    "link": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T00:00:17.000Z"
+    "title": "How to make money from unwanted Christmas presents",
+    "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+    "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T09:50:53.000Z"
    },
    {
-    "title": "The ice swimmer who lost her tolerance to cold... and then found it again",
+    "title": "The ice swimmer who lost her tolerance to cold and then found it again",
     "summary": "Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.",
     "link": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-26T00:00:55.000Z"
    },
    {
-    "title": "From backstabbing to books - Rachel Duffy a year on from Traitors win",
+    "title": "From backstabbing to books: Rachel Duffy a year on from Traitors win",
     "summary": "The mother-of-three wants to encourage other women and says that if you have ambition and drive, \"you can achieve anything you want\".",
     "link": "https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-26T07:43:55.000Z"
+   },
+   {
+    "title": "Watch: Thousands gather on beaches for festive swims",
+    "summary": "More than 1,000 people are estimated to have taken the plunge along the Suffolk coast over two days.",
+    "link": "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T14:02:08.000Z"
    }
   ],
   "twenty": [
@@ -97,36 +97,12 @@
     "time": "2026-12-25T10:01:58.000Z"
    },
    {
-    "title": "Christmas abroad? These cantons are blocking their online services over the holidays for fear of hackers",
-    "titleDe": "Weihnachten im Ausland? Diese Kantone sperren über die Festtage ihre Online-Dienste aus Angst vor Hackern",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV1VCTGVWYlhqRVNJUWpsQVdrRHNIbVl5dWFfelhPNEJkUmtOMnpuMmN4Zklwd2k1NVg1Sk9IR1NlM1FHRmNnekpaTXBsdlk3LXlkdGdOOC0wODdKMW1SWlBfV0VwZ2cwRXgxeHMzSUhPUXg4VGRRZjAtNnI0T1RpaU5XSG5ESFpxdDRsY254YWFNNGFwRlFLejdQVFFDMTlVX3hvT3M1blVnOUZZd0k2RlV0RQ?oc=5",
-    "time": "2026-12-23T13:59:30.000Z"
-   },
-   {
-    "title": "FC Basel fires coach Slavisa Jokanovic – Christian Eichner is to follow",
+    "title": "FC Basel dismisses coach Slavisa Jokanovic – Christian Eichner is to follow",
     "titleDe": "FC Basel entlässt Trainer Slavisa Jokanovic – Christian Eichner soll folgen",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTGR2cWluXzBxcHZxak1ScWxNZHRYbWxpZzc1UFU4YU5UTVc0dVVwN1pyTFJQMmphWTNrTHJYQ0hVcHoxa3NyYXZrNG5mOUlVSGpBSHAwb2luMkRzVV9yR01zQ2JjS2lTZFFDNTZxWW9vYTdTTklhSkFIQ1czaUx0S1JYM21RSnU2Sm1hckd2ckh0RC1hMnRod3BjZ1A2aWdpWnVqVWhyRVJ2Smh0NFo3bQ?oc=5",
     "time": "2026-12-23T17:32:07.000Z"
-   },
-   {
-    "title": "Haaland asked for the agent's number: That's how Akanji came to Man City",
-    "titleDe": "Haaland fragte nach der Nummer des Beraters: So kam Akanji zu ManCity",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVHA0anRucV9zOW1RM3Fjc29tLTItbEw3MXJmOFNrWHo4a2hwa3RDNWd3d1V3U3BmUVJaUVpadkozWUF3eDd6WUFXWlVVMjNyOWdvWWR1RV9UN2phV3Z5NEZXQ2cxRE82X0NqWVBobkt3OERsWjFxM3h0b016SDhtRzRsbm5SVDdCSW5FLU56VU5UZ19ZOVhsQVhjWEtiSm9uZXRUaG5wVnVXUQ?oc=5",
-    "time": "2026-12-25T12:53:35.000Z"
-   },
-   {
-    "title": "Power outage in Seattle: Many fear Christmas without lights",
-    "titleDe": "Stromausfall in Seattle: Viele fürchten Weihnachten ohne Licht",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONFFScFFkeXMxbkpUSGFhakNMVlpRbUFRUnd2SldPRkotWUtIUDJGWHBUMTZHS3dybks1bThzb0NnVllOTGhiUk5kOHNlMjdyUVRvTkhBdU8xTzF6TWk3V0V4YmM0TloxWWd4UmVfeHNWZHc5X3Z1eDJsMGF4M0k5b0I2bHMyb2x0MmJXc2xMWmlRRG9xaHdTUmZfTGZ3cTRsQ2xHX19NNGZHWHpUUVJmUFJVMGVrOTQ3cFZObzlMckRTZw?oc=5",
-    "time": "2026-12-23T17:26:17.000Z"
    },
    {
     "title": "“The Swiss treat me like a local”",
@@ -135,6 +111,14 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSzdxM0d5dXJvSjUtd0tubnZURWhDVHBPWlZDNHdwS0ZoV0xiN2dwOG4yeVBnNzZHVDJsVzc2SUJ5VS1HU0I1ZDJrbFR3ZVQxMWJQeXg3T3pQcWYxWldlalU0aVY5ZXpFTkdVT1JndjhJUkJ6WTUtd2VqOE5sZ1IzZVIyMDVzTWRYUjh6emhYWVJfNTJIZ3dFaWwwS3RSNEhGY0twUmZ2TDE?oc=5",
     "time": "2026-12-25T03:28:33.000Z"
+   },
+   {
+    "title": "700 types of cheese, no winner: Why finding the best Swiss cheese is impossible",
+    "titleDe": "700 Käsesorten, kein Sieger: Warum die Suche nach dem besten Schweizer Käse unmöglich ist",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV0pfZTVobUJGM1BQelFXWlRyZHVUb3Zqc05maG1GUFpacWtfSmplNXVNbG9TbTR2SFVHUTI5c25yY21tNUVvNFlYS3NLQnJsR2FodUJBVTBNSkNKSFNfNlNabVdFbUNRYTcycEVQckVFOUlFUjctQVdzWlNXSHRoWTlpb3BER2tkOTBCd1J4aDlmQjAtZWg1MzRCdE1WVjhjZllLVmlQbw?oc=5",
+    "time": "2026-12-26T10:52:58.000Z"
    },
    {
     "title": "Sport News: Current sports news, live ticker & highlights",
@@ -157,6 +141,11 @@
  "rugby": {
   "matches": [],
   "headlines": [
+   {
+    "title": "Feyi-Waboso returns from injury for Exeter",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c63eglg3j5x1o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T14:10:52.000Z"
+   },
    {
     "title": "Is All Black great Barrett the biggest signing in Prem history?",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvx2x3x2pkyro?at_medium=RSS&at_campaign=rss",
@@ -183,39 +172,39 @@
     "time": "2026-12-24T17:22:42.000Z"
    },
    {
-    "title": "Curry makes 200th Sale appearance - Prem team news",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c63eglg3j5x1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T13:32:35.000Z"
+    "title": "Bristol scrum-half Marmion signs new deal",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6eqqxy4wg84o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-24T11:31:13.000Z"
    },
    {
     "title": "Wales flanker Botham signs new Cardiff contract",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c64gglgvpnm3o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-24T12:30:11.000Z"
-   },
-   {
-    "title": "Bristol scrum-half Marmion signs new deal",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6eqqxy4wg84o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T11:31:13.000Z"
    }
   ]
  },
  "cricket": {
   "live": [
    {
-    "title": "South Africa 22/2 * v England",
+    "title": "South Africa 247/10 * v England",
     "link": "https://www.cricinfo.com/ci/engine/match/1525672.html?CMP=OTC-RSS"
    }
   ],
   "headlines": [
    {
-    "title": "Tribe out of tour after Christmas Eve eye surgery",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T09:43:10.000Z"
+    "title": "England captain Root returns after injury scare",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T13:53:31.000Z"
    },
    {
     "title": "When England's players held a Christmas panto",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-25T12:04:29.000Z"
+   },
+   {
+    "title": "Tribe out of tour after Christmas Eve eye surgery",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T09:43:10.000Z"
    },
    {
     "title": "Robinson ranked best bowler in world - two years after nearly retiring",
@@ -228,24 +217,19 @@
     "time": "2026-12-23T12:01:37.000Z"
    },
    {
-    "title": "Catchin' Sachin - predicting when Root might break run-scoring record",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T07:53:04.000Z"
-   },
-   {
     "title": "Lancashire sign England Lions paceman Finch",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/c5744lgegrjyo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-23T15:15:26.000Z"
    },
    {
-    "title": "Test Match Special Podcast",
-    "link": "https://www.bbc.co.uk/sounds/play/p0pvj5h1?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-22T06:00:00.000Z"
+    "title": "Professional & disciplined England is just what was needed - Agnew",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-21T06:23:45.000Z"
    },
    {
-    "title": "Stokes named Kolkata Knight Riders captain",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-21T15:34:29.000Z"
+    "title": "When is England's tour of Bangladesh this winter?",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cq0k03edrmm6o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-08T13:48:53.000Z"
    }
   ]
  },
