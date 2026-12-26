@@ -1,66 +1,66 @@
 {
- "updated": "2026-12-26T01:44:40.427Z",
+ "updated": "2026-12-26T08:33:07.492Z",
  "water": {
   "rhein": {
-   "flow": 661.38,
+   "flow": 651,
    "temp": null,
-   "time": "2026-12-25T21:20:00.000Z"
+   "time": "2026-12-26T08:20:00.000Z"
   },
   "thunersee": {
-   "temp": 8.2,
+   "temp": 8.1,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-25T21:20:00.000Z"
+   "time": "2026-12-26T08:20:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
-    "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-    "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+    "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+    "summary": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T01:15:47.000Z"
+    "time": "2026-12-26T07:32:20.000Z"
    },
    {
-    "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
-    "summary": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
-    "link": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T15:33:54.000Z"
+    "title": "Unlicensed betting sponsors to be banned from Premier League",
+    "summary": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T06:07:10.000Z"
    },
    {
-    "title": "Watch: The King's Christmas message in full",
-    "summary": "King Charles III has delivered his annual Christmas Day message to the UK and Commonwealth.",
-    "link": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T15:10:04.000Z"
+    "title": "Bruce Willis' wife calls for US dementia registry",
+    "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+    "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T21:01:04.000Z"
    },
    {
-    "title": "Strictly Come Dancing crowns its Christmas champions",
-    "summary": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
-    "link": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T18:38:38.000Z"
+    "title": "Man arrested on suspicion of Christmas Day murder",
+    "summary": "The woman was pronounced dead at the scene and a 59-year-old man is being questioned.",
+    "link": "https://www.bbc.co.uk/news/articles/c35yydj582kvo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T08:08:05.000Z"
    },
    {
-    "title": "Harry Potter fans and critics give their verdicts on new TV show",
-    "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-    "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T17:42:42.000Z"
+    "title": "Japan's defence minister admits communication failures in soldier's death",
+    "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+    "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T05:10:00.000Z"
    },
    {
-    "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-    "summary": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
-    "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T15:19:36.000Z"
-   },
-   {
-    "title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
-    "summary": "The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.",
-    "link": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T00:07:34.000Z"
+    "title": "Watch: Thousands gather on beaches for Christmas Day swims",
+    "summary": "More than 750 people are estimated to have taken the plunge in Felixstowe and Lowestoft in Suffolk.",
+    "link": "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T08:09:46.000Z"
    },
    {
     "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
     "summary": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
     "link": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-26T00:00:29.000Z"
+   },
+   {
+    "title": "Harry Potter fans and critics give their verdicts on new TV show",
+    "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+    "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-25T17:42:42.000Z"
    },
    {
     "title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
@@ -81,57 +81,65 @@
     "time": "2026-12-26T00:00:55.000Z"
    },
    {
-    "title": "China warns of global economic chaos over US chip law",
-    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T14:01:20.000Z"
+    "title": "From backstabbing to books - Rachel Duffy a year on from Traitors win",
+    "summary": "The mother-of-three wants to encourage other women and says that if you have ambition and drive, \"you can achieve anything you want\".",
+    "link": "https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T07:43:55.000Z"
    }
   ],
   "twenty": [
    {
-    "title": "Polizei umstellt Auto in Basel mit gezogenen Waffen – der Fahrer (19) hatte nur eine Paintball-Waffe",
+    "title": "Police surround a car in Basel with weapons drawn - the driver (19) only had a paintball gun",
     "titleDe": "Polizei umstellt Auto in Basel mit gezogenen Waffen – der Fahrer (19) hatte nur eine Paintball-Waffe",
-    "translated": false,
+    "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOE1QY2Ffc1NGaGZSY2Y5N2ZFR1BkMVpxcmo4UWhYUXhKZlJkeXktNWkxT09aOHJoUmFOOERsbE9Qc3dndWs3dFJCZHFTNy1jTkllR0VoTTR5Skp3QVZrNWVwS3lOaVdtczdwZ1A1Q0diSGpKZ1NqSi1maE5VYXZSdDlQV0NyekVrRlRlcTVFTmtQSDYwQ3RlZkJkU3hpYWlER2I3NFc0OHZzMDlvMXc?oc=5",
     "time": "2026-12-25T10:01:58.000Z"
    },
    {
-    "title": "Weihnachten im Ausland? Diese Kantone sperren über die Festtage ihre Online-Dienste aus Angst vor Hackern",
+    "title": "Christmas abroad? These cantons are blocking their online services over the holidays for fear of hackers",
     "titleDe": "Weihnachten im Ausland? Diese Kantone sperren über die Festtage ihre Online-Dienste aus Angst vor Hackern",
-    "translated": false,
+    "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV1VCTGVWYlhqRVNJUWpsQVdrRHNIbVl5dWFfelhPNEJkUmtOMnpuMmN4Zklwd2k1NVg1Sk9IR1NlM1FHRmNnekpaTXBsdlk3LXlkdGdOOC0wODdKMW1SWlBfV0VwZ2cwRXgxeHMzSUhPUXg4VGRRZjAtNnI0T1RpaU5XSG5ESFpxdDRsY254YWFNNGFwRlFLejdQVFFDMTlVX3hvT3M1blVnOUZZd0k2RlV0RQ?oc=5",
     "time": "2026-12-23T13:59:30.000Z"
    },
    {
-    "title": "FC Basel entlässt Trainer Slavisa Jokanovic – Christian Eichner soll folgen",
+    "title": "FC Basel fires coach Slavisa Jokanovic – Christian Eichner is to follow",
     "titleDe": "FC Basel entlässt Trainer Slavisa Jokanovic – Christian Eichner soll folgen",
-    "translated": false,
+    "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTGR2cWluXzBxcHZxak1ScWxNZHRYbWxpZzc1UFU4YU5UTVc0dVVwN1pyTFJQMmphWTNrTHJYQ0hVcHoxa3NyYXZrNG5mOUlVSGpBSHAwb2luMkRzVV9yR01zQ2JjS2lTZFFDNTZxWW9vYTdTTklhSkFIQ1czaUx0S1JYM21RSnU2Sm1hckd2ckh0RC1hMnRod3BjZ1A2aWdpWnVqVWhyRVJ2Smh0NFo3bQ?oc=5",
     "time": "2026-12-23T17:32:07.000Z"
    },
    {
-    "title": "Region Basel: Nach Masernfällen: 73 Personen bis Ende Jahr in Quarantäne",
-    "titleDe": "Region Basel: Nach Masernfällen: 73 Personen bis Ende Jahr in Quarantäne",
-    "translated": false,
+    "title": "Haaland asked for the agent's number: That's how Akanji came to Man City",
+    "titleDe": "Haaland fragte nach der Nummer des Beraters: So kam Akanji zu ManCity",
+    "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY2c5alFzUFRwTzNWZEZURFpCM2hwZ05aUVppWUtwLU56c3dWVWg2R2RHb3FiSmhKSXFFM09zQkRId3JTU2gwZmVkTGsyaUUzV214M2gtXzhPME9mbGI0VkN2UU52T3FpRzBWOTJmdjFxRC1ieDJHdnZ6NzBuNWp0ZVhRYnlUcE9tbFcxNGNxLURQLUtKV1hfTGd1TQ?oc=5",
-    "time": "2026-12-23T08:05:36.000Z"
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVHA0anRucV9zOW1RM3Fjc29tLTItbEw3MXJmOFNrWHo4a2hwa3RDNWd3d1V3U3BmUVJaUVpadkozWUF3eDd6WUFXWlVVMjNyOWdvWWR1RV9UN2phV3Z5NEZXQ2cxRE82X0NqWVBobkt3OERsWjFxM3h0b016SDhtRzRsbm5SVDdCSW5FLU56VU5UZ19ZOVhsQVhjWEtiSm9uZXRUaG5wVnVXUQ?oc=5",
+    "time": "2026-12-25T12:53:35.000Z"
    },
    {
-    "title": "«Die Schweizer behandeln mich wie einen Einheimischen»",
+    "title": "Power outage in Seattle: Many fear Christmas without lights",
+    "titleDe": "Stromausfall in Seattle: Viele fürchten Weihnachten ohne Licht",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONFFScFFkeXMxbkpUSGFhakNMVlpRbUFRUnd2SldPRkotWUtIUDJGWHBUMTZHS3dybks1bThzb0NnVllOTGhiUk5kOHNlMjdyUVRvTkhBdU8xTzF6TWk3V0V4YmM0TloxWWd4UmVfeHNWZHc5X3Z1eDJsMGF4M0k5b0I2bHMyb2x0MmJXc2xMWmlRRG9xaHdTUmZfTGZ3cTRsQ2xHX19NNGZHWHpUUVJmUFJVMGVrOTQ3cFZObzlMckRTZw?oc=5",
+    "time": "2026-12-23T17:26:17.000Z"
+   },
+   {
+    "title": "“The Swiss treat me like a local”",
     "titleDe": "«Die Schweizer behandeln mich wie einen Einheimischen»",
-    "translated": false,
+    "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSzdxM0d5dXJvSjUtd0tubnZURWhDVHBPWlZDNHdwS0ZoV0xiN2dwOG4yeVBnNzZHVDJsVzc2SUJ5VS1HU0I1ZDJrbFR3ZVQxMWJQeXg3T3pQcWYxWldlalU0aVY5ZXpFTkdVT1JndjhJUkJ6WTUtd2VqOE5sZ1IzZVIyMDVzTWRYUjh6emhYWVJfNTJIZ3dFaWwwS3RSNEhGY0twUmZ2TDE?oc=5",
     "time": "2026-12-25T03:28:33.000Z"
    },
    {
-    "title": "Sport News: Aktuelle Sport-Nachrichten, Liveticker & Highlights",
+    "title": "Sport News: Current sports news, live ticker & highlights",
     "titleDe": "Sport News: Aktuelle Sport-Nachrichten, Liveticker & Highlights",
-    "translated": false,
+    "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpUEV0NFRWZjNpWjJMOXZNeU9mbUtQQW16YjhJa2NiQXlXOUlzVV9PbG9HeXlXdWV3YW1LRlhCV2hNWElUYXpIUGZ5WWZRdw?oc=5",
     "time": "2026-12-23T19:55:00.000Z"
@@ -139,7 +147,7 @@
    {
     "title": "Horoscope",
     "titleDe": "Horoscope",
-    "translated": false,
+    "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE80T0RBb2ZVeVRMUnZlSDdFQkl2ZDNyYllmcmxicERSaC1fdGVFSURVOTNGMDRRN1ZTdU12R3JRaGU?oc=5",
     "time": "2026-12-24T18:05:11.000Z"
@@ -194,7 +202,7 @@
  "cricket": {
   "live": [
    {
-    "title": "South Africa v England",
+    "title": "South Africa 22/2 * v England",
     "link": "https://www.cricinfo.com/ci/engine/match/1525672.html?CMP=OTC-RSS"
    }
   ],
@@ -244,8 +252,8 @@
  "fresh": {
   "bbc": true,
   "twenty": true,
-  "rhein": false,
-  "thunersee": false,
+  "rhein": true,
+  "thunersee": true,
   "rugby": false,
   "cricket": true
  }
