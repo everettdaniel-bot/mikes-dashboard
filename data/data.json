@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-26T19:40:31.242Z",
+ "updated": "2026-12-26T23:36:51.027Z",
  "water": {
   "rhein": {
-   "flow": 655.16,
+   "flow": 638.52,
    "temp": null,
-   "time": "2026-12-26T19:30:00.000Z"
+   "time": "2026-12-26T23:20:00.000Z"
   },
   "thunersee": {
-   "temp": 8.2,
+   "temp": 8.1,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-26T19:30:00.000Z"
+   "time": "2026-12-26T23:10:00.000Z"
   }
  },
  "news": {
@@ -27,7 +27,13 @@
     "time": "2026-12-26T16:48:08.000Z"
    },
    {
-    "title": "Harry Potter streamed by 2.7m on day one as UK Christmas viewing falls on TV channels",
+    "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T21:38:10.000Z"
+   },
+   {
+    "title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
     "summary": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
     "link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-26T16:34:51.000Z"
@@ -39,16 +45,16 @@
     "time": "2026-12-26T13:05:14.000Z"
    },
    {
+    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+    "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T21:21:45.000Z"
+   },
+   {
     "title": "Rare 'wave clouds' captured along Antrim coast on Christmas Day",
     "summary": "The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.",
     "link": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-26T13:18:48.000Z"
-   },
-   {
-    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-    "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-    "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T19:03:59.000Z"
    },
    {
     "title": "Watch: Are Boxing Day sales as popular as they used to be?",
@@ -63,10 +69,10 @@
     "time": "2026-12-26T00:00:29.000Z"
    },
    {
-    "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
-    "summary": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
-    "link": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T00:00:17.000Z"
+    "title": "Watch: Landslide captured on CCTV in Indonesia",
+    "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
+    "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T20:33:37.000Z"
    },
    {
     "title": "From backstabbing to books: Rachel Duffy a year on from Traitors win",
@@ -79,12 +85,6 @@
     "summary": "The Scottish Fire and Rescue Service responded to an alert at the BAE Systems yard in Scotstoun, Glasgow, just after 09:30.",
     "link": "https://www.bbc.co.uk/news/articles/cm79914yllelo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-26T16:57:16.000Z"
-   },
-   {
-    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-    "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
-    "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T18:18:43.000Z"
    }
   ],
   "twenty": [
@@ -105,6 +105,22 @@
     "time": "2026-12-25T06:17:27.000Z"
    },
    {
+    "title": "Haaland asked for the agent's number: That's how Akanji came to Man City",
+    "titleDe": "Haaland fragte nach der Nummer des Beraters: So kam Akanji zu ManCity",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVHA0anRucV9zOW1RM3Fjc29tLTItbEw3MXJmOFNrWHo4a2hwa3RDNWd3d1V3U3BmUVJaUVpadkozWUF3eDd6WUFXWlVVMjNyOWdvWWR1RV9UN2phV3Z5NEZXQ2cxRE82X0NqWVBobkt3OERsWjFxM3h0b016SDhtRzRsbm5SVDdCSW5FLU56VU5UZ19ZOVhsQVhjWEtiSm9uZXRUaG5wVnVXUQ?oc=5",
+    "time": "2026-12-25T12:53:35.000Z"
+   },
+   {
+    "title": "Laali Sascha was born just in time for Christmas",
+    "titleDe": "Laali Sascha kam pünktlich zum Weihnachtsfest zur Welt",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRk42Qjk3OVNCanZWa1JUXzBGZU12VzVGc3VobkRHMlBJMGVoS2ctTWh1dnZFNTQzSDEzZmhHeUR3WXJHWkFGWHZQM1hMV2dmOFYzTElCM3M5UWlHQmpNTGYzNkVZa0pQWkRvR3ZMdVE5VklpX2M0OTlkTEJWc3IzWFphd1Y2cHY4MEVJY1JxYnZXUQ?oc=5",
+    "time": "2026-12-25T09:43:28.000Z"
+   },
+   {
     "title": "“The Swiss treat me like a local”",
     "titleDe": "«Die Schweizer behandeln mich wie einen Einheimischen»",
     "translated": true,
@@ -119,14 +135,6 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV0pfZTVobUJGM1BQelFXWlRyZHVUb3Zqc05maG1GUFpacWtfSmplNXVNbG9TbTR2SFVHUTI5c25yY21tNUVvNFlYS3NLQnJsR2FodUJBVTBNSkNKSFNfNlNabVdFbUNRYTcycEVQckVFOUlFUjctQVdzWlNXSHRoWTlpb3BER2tkOTBCd1J4aDlmQjAtZWg1MzRCdE1WVjhjZllLVmlQbw?oc=5",
     "time": "2026-12-26T10:52:58.000Z"
-   },
-   {
-    "title": "Sport News: Current sports news, live ticker & highlights",
-    "titleDe": "Sport News: Aktuelle Sport-Nachrichten, Liveticker & Highlights",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpUEV0NFRWZjNpWjJMOXZNeU9mbUtQQW16YjhJa2NiQXlXOUlzVV9PbG9HeXlXdWV3YW1LRlhCV2hNWElUYXpIUGZ5WWZRdw?oc=5",
-    "time": "2026-12-23T19:55:00.000Z"
    },
    {
     "title": "Horoscope",
@@ -145,6 +153,16 @@
     "title": "Six-try Bristol beat Newcastle to go top of Prem",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwzr5d5gy838o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-26T17:20:21.000Z"
+   },
+   {
+    "title": "Gloucester go third after edging to win at Sale",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw20x3xljnx8o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T19:57:59.000Z"
+   },
+   {
+    "title": "Parry hat-trick inspires Ospreys win against Scarlets",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw777jm6xjjjo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T19:35:10.000Z"
    },
    {
     "title": "Cardiff's Williams to miss start of Six Nations",
@@ -170,16 +188,6 @@
     "title": "'In the dark ages' - or is rugby finally letting stars shine?",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-24T11:18:37.000Z"
-   },
-   {
-    "title": "Saracens sign England and Lions prop Sinckler",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cqvggxk33k30o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T13:17:18.000Z"
-   },
-   {
-    "title": "Ospreys and Scarlets aim to prove who is best in west",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6lyylrz8112o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T17:22:42.000Z"
    }
   ]
  },
