@@ -1,60 +1,48 @@
 {
- "updated": "2026-12-27T10:06:07.893Z",
+ "updated": "2026-12-27T16:57:14.692Z",
  "water": {
   "rhein": {
-   "flow": 640.6,
+   "flow": 726.59,
    "temp": null,
-   "time": "2026-12-27T09:50:00.000Z"
+   "time": "2026-12-27T16:40:00.000Z"
   },
   "thunersee": {
-   "temp": 7.9,
+   "temp": 8,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-27T09:50:00.000Z"
+   "time": "2026-12-27T16:40:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
-    "title": "England faces more water restrictions this summer unless heavy rain falls",
-    "summary": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
-    "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T05:08:33.000Z"
-   },
-   {
-    "title": "Hezbollah's top military commander killed in Israeli air strike",
+    "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T06:48:17.000Z"
+    "time": "2026-12-27T16:28:24.000Z"
    },
    {
-    "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T09:13:58.000Z"
+    "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+    "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+    "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T14:00:47.000Z"
    },
    {
-    "title": "Police use stun grenades and water cannon to disperse demonstrators in Tel Aviv",
-    "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
-    "link": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T07:58:57.000Z"
+    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+    "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+    "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T16:00:48.000Z"
    },
    {
-    "title": "Man charged with murdering woman on Christmas Day",
-    "summary": "The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.",
-    "link": "https://www.bbc.co.uk/news/articles/ckj00r3050rro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T09:20:18.000Z"
+    "title": "Two police motorcyclists seriously injured in M40 crash",
+    "summary": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T16:41:18.000Z"
    },
    {
-    "title": "Rare The Hobbit book found in charity shop sells for £5,200",
-    "summary": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
-    "link": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T09:59:54.000Z"
-   },
-   {
-    "title": "Beau Greaves: How the 22-year-old darts player has seen her stock rise",
-    "summary": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
-    "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T06:23:46.000Z"
+    "title": "Ruth Jones vows Gavin and Stacey will not return to screens",
+    "summary": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
+    "link": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T15:45:04.000Z"
    },
    {
     "title": "Deluxe albums are keeping us hooked - for better or worse",
@@ -69,22 +57,34 @@
     "time": "2026-12-26T23:05:52.000Z"
    },
    {
-    "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
-    "summary": "How much attention did you pay to what happened in the world over the past seven days?",
+    "title": "Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year",
+    "summary": "How much attention did you pay to what happened in the world between July and September?",
     "link": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-26T23:51:05.000Z"
    },
    {
-    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-    "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-    "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T08:33:11.000Z"
+    "title": "Beau Greaves: How the 22-year-old darts player has seen her stock rise",
+    "summary": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T06:23:46.000Z"
    },
    {
-    "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-    "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
-    "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T07:26:19.000Z"
+    "title": "England faces more water restrictions this summer unless heavy rain falls",
+    "summary": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
+    "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T05:08:33.000Z"
+   },
+   {
+    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+    "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+    "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T13:34:38.000Z"
+   },
+   {
+    "title": "Man charged with murder of teen stabbed in Eltham",
+    "summary": "Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.",
+    "link": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T15:14:10.000Z"
    }
   ],
   "twenty": [
@@ -97,12 +97,12 @@
     "time": "2026-12-26T09:53:26.000Z"
    },
    {
-    "title": "Taulant Xhaka as coach: “I’m relatively calm” – and his big goal with brother Granit",
-    "titleDe": "Taulant Xhaka als Trainer: «Ich bin relativ ruhig» – und sein grosses Ziel mit Bruder Granit",
+    "title": "Bus stop busi from Füllinsdorf BL is now also a star in Taiwan, China and the USA",
+    "titleDe": "Bushaltestellen-Büsi aus Füllinsdorf BL ist jetzt auch in Taiwan, China und den USA ein Star",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMjRqejJhaFM0a0x1R2VKdkY5SVBvZlg2V001VjZ0b2ZNUU84amZQUFBOSE92R2NFYi11VjFiVUhjNUFZVVNtVmI2aVI4aEtYaVR2cGlTaUlpTkpNeHlJYlRzNDVpOUdLMjdDN2diNTFtdVh2eTZNNmZsRE53S0ZMQzlWQk9LOEZiSG1qNllZUGFTa1RPU0VrUnhPNnV2WXc0TU0tWGdzMGZ3YTZIMnc4VnBsWUI?oc=5",
-    "time": "2026-12-25T06:17:27.000Z"
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRElNNEFBRmhpcnVINzZvZmdsR2JIc3RxSmk5VzF1YTJwa1B6TEdRMFFKLTRpYXNCa2x5Q0ZSa2tNUnpqUlkzM3o2MFk4cVBoWFNtQXE0aVIxN3RjZTdvY2swUHhjcktuLUlIeFBDaldNUnFGOWxYdmJtTXZTNlRfX3ZoS19OTlBGLWZmTWxqUFgzS2ViZ3ZFUTBYSGZnbDk3XzdRR1RXVkR5RWdxY2tqVw?oc=5",
+    "time": "2026-12-27T12:37:09.000Z"
    },
    {
     "title": "Haaland asked for the agent's number: That's how Akanji came to Man City",
@@ -137,6 +137,22 @@
     "time": "2026-12-25T03:28:33.000Z"
    },
    {
+    "title": "“Should have died in her place”: Why Crans-Montana survivors feel guilty",
+    "titleDe": "«Hätte an ihrer Stelle sterben sollen»: Warum Überlebende von Crans-Montana sich schuldig fühlen",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb205SV9zRDVORE05LUJkb0pCbFNKYzlJdWd2Zk1kZEFWRUlsRk9zMDlLVXJQT1RsN2FKYWJndVNMSHNsSlFtZVhCY0RZUno0UWlCamNsRk9kcjZpeHRQV0xRNVNZR0c1X2YxbENMdVViaXAwbjdxSXF1OUpoR1dyNzJySUZjRHlhT3dNQWxld0phbjNjanRqRHlhSU1oVzlTWjhreWhPeF81dlE?oc=5",
+    "time": "2026-12-26T14:23:42.000Z"
+   },
+   {
+    "title": "Fondue Chinoise, Panettone, Pokémon: these are what Migros customers liked to buy at Christmas",
+    "titleDe": "Fondue Chinoise, Panettone, Pokémon: Das haben die Migros-Kunden an Weihnachten am liebsten gekauft",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQby1wWkE1VU8wWDRHQTJ0MDlXMm9oOUl4dWdXZEFzMGtOV2V3SEFxeEtRMWJxamVhckN0TDZ0YmUtdlZOdk93SGM1Wk9uSkxtUzBsZVgzYnhIOHVQcUFpN1JBd1JuNFVFRzhrZmxNNk5mc0hmcS1pbnVMYkZ2eUFaM2o0MlY1MFJyZ2JqTVlLUzlYNlczV1YzVWdRR29USWZmTU9PT2xmdHE5SjU2?oc=5",
+    "time": "2026-12-27T13:00:12.000Z"
+   },
+   {
     "title": "700 types of cheese, no winner: Why finding the best Swiss cheese is impossible",
     "titleDe": "700 Käsesorten, kein Sieger: Warum die Suche nach dem besten Schweizer Käse unmöglich ist",
     "translated": true,
@@ -157,6 +173,16 @@
  "rugby": {
   "matches": [],
   "headlines": [
+   {
+    "title": "Dragons end hoodoo and Davies under pressure",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr44rv05yv1o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T12:08:05.000Z"
+   },
+   {
+    "title": "Will 2027 finally see Ireland end hoodoo on biggest stage?",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ck053335mdy9o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T10:42:51.000Z"
+   },
    {
     "title": "Six-try Bristol beat Newcastle to go top of Prem",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwzr5d5gy838o?at_medium=RSS&at_campaign=rss",
@@ -183,30 +209,30 @@
     "time": "2026-12-26T17:15:04.000Z"
    },
    {
-    "title": "Feyi-Waboso returns from injury for Exeter",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c63eglg3j5x1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T14:10:52.000Z"
-   },
-   {
     "title": "Is All Black great Barrett the biggest signing in Prem history?",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvx2x3x2pkyro?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-24T15:50:15.000Z"
-   },
-   {
-    "title": "'In the dark ages' - or is rugby finally letting stars shine?",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T11:18:37.000Z"
    }
   ]
  },
  "cricket": {
   "live": [
    {
-    "title": "South Africa 247/10 v England 106/4 *",
+    "title": "South Africa 247/10 & 83/2 * v England 267/10",
     "link": "https://www.cricinfo.com/ci/engine/match/1525672.html?CMP=OTC-RSS"
    }
   ],
   "headlines": [
+   {
+    "title": "Captain's dream Atkinson a true all-rounder - Agnew",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T16:40:12.000Z"
+   },
+   {
+    "title": "Atkinson keeps England alive in gripping Test",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T15:54:26.000Z"
+   },
    {
     "title": "Boundary pegs removed after injury to Root",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss",
@@ -216,11 +242,6 @@
     "title": "Bavuma battles before England dismiss SA for 247",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-26T16:04:16.000Z"
-   },
-   {
-    "title": "Test Match Special Podcast",
-    "link": "https://www.bbc.co.uk/sounds/play/p0pw73fy?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T17:32:00.000Z"
    },
    {
     "title": "When England's players held a Christmas panto",
@@ -241,11 +262,6 @@
     "title": "Carse avoids further sanction after regulator reprimand",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-23T12:01:37.000Z"
-   },
-   {
-    "title": "Lancashire sign England Lions paceman Finch",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/c5744lgegrjyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T15:15:26.000Z"
    }
   ]
  },
