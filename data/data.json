@@ -1,60 +1,72 @@
 {
- "updated": "2026-12-27T02:51:26.784Z",
+ "updated": "2026-12-27T10:06:07.893Z",
  "water": {
   "rhein": {
-   "flow": 671.04,
+   "flow": 640.6,
    "temp": null,
-   "time": "2026-12-27T02:40:00.000Z"
+   "time": "2026-12-27T09:50:00.000Z"
   },
   "thunersee": {
-   "temp": 8,
+   "temp": 7.9,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-27T02:40:00.000Z"
+   "time": "2026-12-27T09:50:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
-    "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
-    "summary": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
-    "link": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T13:35:20.000Z"
+    "title": "England faces more water restrictions this summer unless heavy rain falls",
+    "summary": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
+    "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T05:08:33.000Z"
    },
    {
-    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-    "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-    "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T16:48:08.000Z"
-   },
-   {
-    "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+    "title": "Hezbollah's top military commander killed in Israeli air strike",
     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T00:38:41.000Z"
+    "time": "2026-12-27T06:48:17.000Z"
    },
    {
-    "title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
-    "summary": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
-    "link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T16:34:51.000Z"
+    "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T09:13:58.000Z"
    },
    {
-    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-    "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T13:05:14.000Z"
+    "title": "Police use stun grenades and water cannon to disperse demonstrators in Tel Aviv",
+    "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
+    "link": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T07:58:57.000Z"
    },
    {
-    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-    "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-    "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T02:07:06.000Z"
+    "title": "Man charged with murdering woman on Christmas Day",
+    "summary": "The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.",
+    "link": "https://www.bbc.co.uk/news/articles/ckj00r3050rro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T09:20:18.000Z"
    },
    {
-    "title": "Rare 'wave clouds' captured along Antrim coast on Christmas Day",
-    "summary": "The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.",
-    "link": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T13:18:48.000Z"
+    "title": "Rare The Hobbit book found in charity shop sells for £5,200",
+    "summary": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
+    "link": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T09:59:54.000Z"
+   },
+   {
+    "title": "Beau Greaves: How the 22-year-old darts player has seen her stock rise",
+    "summary": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T06:23:46.000Z"
+   },
+   {
+    "title": "Deluxe albums are keeping us hooked - for better or worse",
+    "summary": "Artists are adding to albums to keep us listening, but some critics question the quality of the music.",
+    "link": "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T07:36:04.000Z"
+   },
+   {
+    "title": "Korean food is having a global moment but is struggling at home",
+    "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+    "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T23:05:52.000Z"
    },
    {
     "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
@@ -63,28 +75,16 @@
     "time": "2026-12-26T23:51:05.000Z"
    },
    {
-    "title": "Korean food is having a global moment - but is struggling at home",
-    "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
-    "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T23:05:52.000Z"
+    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+    "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T08:33:11.000Z"
    },
    {
-    "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-    "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
-    "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T00:03:03.000Z"
-   },
-   {
-    "title": "Watch: Landslide captured on CCTV in Indonesia",
-    "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
-    "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T20:33:37.000Z"
-   },
-   {
-    "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
-    "summary": "The Scottish Fire and Rescue Service responded to an alert at the BAE Systems yard in Scotstoun, Glasgow, just after 09:30.",
-    "link": "https://www.bbc.co.uk/news/articles/cm79914yllelo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T16:57:16.000Z"
+    "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+    "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+    "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T07:26:19.000Z"
    }
   ],
   "twenty": [
@@ -97,12 +97,28 @@
     "time": "2026-12-26T09:53:26.000Z"
    },
    {
+    "title": "Taulant Xhaka as coach: “I’m relatively calm” – and his big goal with brother Granit",
+    "titleDe": "Taulant Xhaka als Trainer: «Ich bin relativ ruhig» – und sein grosses Ziel mit Bruder Granit",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMjRqejJhaFM0a0x1R2VKdkY5SVBvZlg2V001VjZ0b2ZNUU84amZQUFBOSE92R2NFYi11VjFiVUhjNUFZVVNtVmI2aVI4aEtYaVR2cGlTaUlpTkpNeHlJYlRzNDVpOUdLMjdDN2diNTFtdVh2eTZNNmZsRE53S0ZMQzlWQk9LOEZiSG1qNllZUGFTa1RPU0VrUnhPNnV2WXc0TU0tWGdzMGZ3YTZIMnc4VnBsWUI?oc=5",
+    "time": "2026-12-25T06:17:27.000Z"
+   },
+   {
     "title": "Haaland asked for the agent's number: That's how Akanji came to Man City",
     "titleDe": "Haaland fragte nach der Nummer des Beraters: So kam Akanji zu ManCity",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVHA0anRucV9zOW1RM3Fjc29tLTItbEw3MXJmOFNrWHo4a2hwa3RDNWd3d1V3U3BmUVJaUVpadkozWUF3eDd6WUFXWlVVMjNyOWdvWWR1RV9UN2phV3Z5NEZXQ2cxRE82X0NqWVBobkt3OERsWjFxM3h0b016SDhtRzRsbm5SVDdCSW5FLU56VU5UZ19ZOVhsQVhjWEtiSm9uZXRUaG5wVnVXUQ?oc=5",
     "time": "2026-12-25T12:53:35.000Z"
+   },
+   {
+    "title": "All news from December 7th, 2026",
+    "titleDe": "Alle Nachrichten vom 07.12.2026",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96Q3gyMGRPeGdZUE5BRlZQdnV6WnNMdUtRZllGTFdDaTh0LUNwMTFVZXBqQ3VLUXl3ejBfMWVlNWxNOV9NWXFiWUM0bF9zcUdi?oc=5",
+    "time": "2026-12-27T07:05:12.000Z"
    },
    {
     "title": "Laali Sascha was born just in time for Christmas",
@@ -186,7 +202,7 @@
  "cricket": {
   "live": [
    {
-    "title": "South Africa 247/10 v England 8 *",
+    "title": "South Africa 247/10 v England 106/4 *",
     "link": "https://www.cricinfo.com/ci/engine/match/1525672.html?CMP=OTC-RSS"
    }
   ],
