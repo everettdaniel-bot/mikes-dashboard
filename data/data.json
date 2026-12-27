@@ -1,60 +1,78 @@
 {
- "updated": "2026-12-27T16:57:14.692Z",
+ "updated": "2026-12-27T21:24:48.557Z",
  "water": {
   "rhein": {
-   "flow": 726.59,
+   "flow": 618.34,
    "temp": null,
-   "time": "2026-12-27T16:40:00.000Z"
+   "time": "2026-12-27T21:10:00.000Z"
   },
   "thunersee": {
    "temp": 8,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-27T16:40:00.000Z"
+   "time": "2026-12-27T21:10:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
-    "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+    "title": "Funeral held for Hezbollah commander killed in Israeli strike",
     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T16:28:24.000Z"
+    "time": "2026-12-27T17:51:10.000Z"
    },
    {
     "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
     "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
     "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T14:00:47.000Z"
+    "time": "2026-12-27T19:16:26.000Z"
    },
    {
-    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-    "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-    "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T16:00:48.000Z"
+    "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+    "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+    "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T19:07:14.000Z"
    },
    {
     "title": "Two police motorcyclists seriously injured in M40 crash",
     "summary": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
     "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T16:41:18.000Z"
+    "time": "2026-12-27T19:55:12.000Z"
    },
    {
-    "title": "Ruth Jones vows Gavin and Stacey will not return to screens",
+    "title": "Serbia's student-led movement declares victory in presidential election",
+    "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+    "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T21:08:48.000Z"
+   },
+   {
+    "title": "Ruth Jones rules out return of Gavin and Stacey to screens",
     "summary": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
     "link": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-27T15:45:04.000Z"
    },
    {
-    "title": "Deluxe albums are keeping us hooked - for better or worse",
-    "summary": "Artists are adding to albums to keep us listening, but some critics question the quality of the music.",
-    "link": "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T07:36:04.000Z"
+    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+    "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+    "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T18:18:37.000Z"
    },
    {
-    "title": "Korean food is having a global moment but is struggling at home",
-    "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
-    "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T23:05:52.000Z"
+    "title": "Tributes to men killed in Christmas Day house fire",
+    "summary": "Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.",
+    "link": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T19:27:49.000Z"
+   },
+   {
+    "title": "US northeast braces for another powerful winter storm",
+    "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+    "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T17:48:06.000Z"
+   },
+   {
+    "title": "Man charged with murder of teen stabbed in Eltham",
+    "summary": "Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.",
+    "link": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T15:14:10.000Z"
    },
    {
     "title": "Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year",
@@ -63,28 +81,10 @@
     "time": "2026-12-26T23:51:05.000Z"
    },
    {
-    "title": "Beau Greaves: How the 22-year-old darts player has seen her stock rise",
-    "summary": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
-    "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T06:23:46.000Z"
-   },
-   {
-    "title": "England faces more water restrictions this summer unless heavy rain falls",
-    "summary": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
-    "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T05:08:33.000Z"
-   },
-   {
-    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-    "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-    "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T13:34:38.000Z"
-   },
-   {
-    "title": "Man charged with murder of teen stabbed in Eltham",
-    "summary": "Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.",
-    "link": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T15:14:10.000Z"
+    "title": "Korean food is having a global moment but is struggling at home",
+    "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+    "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T23:05:52.000Z"
    }
   ],
   "twenty": [
@@ -137,6 +137,14 @@
     "time": "2026-12-25T03:28:33.000Z"
    },
    {
+    "title": "“Crazy, what’s going on here”: Fans storm Nati star Ruben Vargas’ fashion van at Hardbrücke train station",
+    "titleDe": "«Crazy, was hier abgeht»: Fans stürmen am Bahnhof Hardbrücke den Fashion-Van von Nati-Star Ruben Vargas",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVTN5bFFxSTQzZjNhckRIU3pweDhsMjhjQ0I4bFpQRFNUOE9BUDhGVUhCX3hudUdtd2QyX0tiVEJvTWhBVUNwM0JqREcyNGd1dHBwZkEyLUNNcG4yX21ZRnVVMWtoYlJRNkFqeEctTFdLS040aTkwTFE0M1ptaWMtQUlabVNla0RocjBFMkRCdHV4VnFzTmV5VDhiaVl6TUo1QW0xeWxlbkxnRDlyV0RDdjd1d01pOG8?oc=5",
+    "time": "2026-12-27T14:46:09.000Z"
+   },
+   {
     "title": "“Should have died in her place”: Why Crans-Montana survivors feel guilty",
     "titleDe": "«Hätte an ihrer Stelle sterben sollen»: Warum Überlebende von Crans-Montana sich schuldig fühlen",
     "translated": true,
@@ -145,7 +153,7 @@
     "time": "2026-12-26T14:23:42.000Z"
    },
    {
-    "title": "Fondue Chinoise, Panettone, Pokémon: these are what Migros customers liked to buy at Christmas",
+    "title": "Fondue Chinoise, Panettone, Pokémon: This is what Migros customers liked to buy at Christmas",
     "titleDe": "Fondue Chinoise, Panettone, Pokémon: Das haben die Migros-Kunden an Weihnachten am liebsten gekauft",
     "translated": true,
     "summary": "",
@@ -159,20 +167,32 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV0pfZTVobUJGM1BQelFXWlRyZHVUb3Zqc05maG1GUFpacWtfSmplNXVNbG9TbTR2SFVHUTI5c25yY21tNUVvNFlYS3NLQnJsR2FodUJBVTBNSkNKSFNfNlNabVdFbUNRYTcycEVQckVFOUlFUjctQVdzWlNXSHRoWTlpb3BER2tkOTBCd1J4aDlmQjAtZWg1MzRCdE1WVjhjZllLVmlQbw?oc=5",
     "time": "2026-12-26T10:52:58.000Z"
-   },
-   {
-    "title": "Horoscope",
-    "titleDe": "Horoscope",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE80T0RBb2ZVeVRMUnZlSDdFQkl2ZDNyYllmcmxicERSaC1fdGVFSURVOTNGMDRRN1ZTdU12R3JRaGU?oc=5",
-    "time": "2026-12-24T18:05:11.000Z"
    }
   ]
  },
  "rugby": {
   "matches": [],
   "headlines": [
+   {
+    "title": "Tigers ransack Bath to storm back to top of Prem",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T20:27:08.000Z"
+   },
+   {
+    "title": "Exeter seal dramatic win over Saracens in Prem",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3q01gq9o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T17:58:20.000Z"
+   },
+   {
+    "title": "Ulster beat Connacht in festive derby to extend run",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cxzddln95vn7o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T19:35:56.000Z"
+   },
+   {
+    "title": "Glasgow edge tight 1872 Cup tussle to go top of URC",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yyvg2z90yo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T17:16:53.000Z"
+   },
    {
     "title": "Dragons end hoodoo and Davies under pressure",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr44rv05yv1o?at_medium=RSS&at_campaign=rss",
@@ -189,29 +209,9 @@
     "time": "2026-12-26T17:20:21.000Z"
    },
    {
-    "title": "Gloucester go third after edging to win at Sale",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw20x3xljnx8o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T19:57:59.000Z"
-   },
-   {
     "title": "Parry hat-trick inspires Ospreys win against Scarlets",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw777jm6xjjjo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-26T19:35:10.000Z"
-   },
-   {
-    "title": "Cardiff's Williams to miss start of Six Nations",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm0ee1q4ezn1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T18:28:49.000Z"
-   },
-   {
-    "title": "Dragons end 22-game losing streak against Cardiff",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c5744x712kw4o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T17:15:04.000Z"
-   },
-   {
-    "title": "Is All Black great Barrett the biggest signing in Prem history?",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvx2x3x2pkyro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-24T15:50:15.000Z"
    }
   ]
  },
@@ -227,6 +227,11 @@
     "title": "Captain's dream Atkinson a true all-rounder - Agnew",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-27T16:40:12.000Z"
+   },
+   {
+    "title": "South Africa apology after Markram's bat hits fan",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T17:50:43.000Z"
    },
    {
     "title": "Atkinson keeps England alive in gripping Test",
@@ -257,11 +262,6 @@
     "title": "Robinson ranked best bowler in world - two years after nearly retiring",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-23T08:45:50.000Z"
-   },
-   {
-    "title": "Carse avoids further sanction after regulator reprimand",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T12:01:37.000Z"
    }
   ]
  },
