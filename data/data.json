@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-26T23:36:51.027Z",
+ "updated": "2026-12-27T02:51:26.784Z",
  "water": {
   "rhein": {
-   "flow": 638.52,
+   "flow": 671.04,
    "temp": null,
-   "time": "2026-12-26T23:20:00.000Z"
+   "time": "2026-12-27T02:40:00.000Z"
   },
   "thunersee": {
-   "temp": 8.1,
+   "temp": 8,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-26T23:10:00.000Z"
+   "time": "2026-12-27T02:40:00.000Z"
   }
  },
  "news": {
@@ -30,7 +30,7 @@
     "title": "Hezbollah's top military commander targeted in air strike, Israel says",
     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T21:38:10.000Z"
+    "time": "2026-12-27T00:38:41.000Z"
    },
    {
     "title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
@@ -48,7 +48,7 @@
     "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
     "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
     "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T21:21:45.000Z"
+    "time": "2026-12-27T02:07:06.000Z"
    },
    {
     "title": "Rare 'wave clouds' captured along Antrim coast on Christmas Day",
@@ -57,28 +57,28 @@
     "time": "2026-12-26T13:18:48.000Z"
    },
    {
-    "title": "Watch: Are Boxing Day sales as popular as they used to be?",
-    "summary": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
-    "link": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T16:45:35.000Z"
+    "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
+    "summary": "How much attention did you pay to what happened in the world over the past seven days?",
+    "link": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T23:51:05.000Z"
    },
    {
-    "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
-    "summary": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
-    "link": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T00:00:29.000Z"
+    "title": "Korean food is having a global moment - but is struggling at home",
+    "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+    "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T23:05:52.000Z"
+   },
+   {
+    "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+    "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+    "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T00:03:03.000Z"
    },
    {
     "title": "Watch: Landslide captured on CCTV in Indonesia",
     "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
     "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-26T20:33:37.000Z"
-   },
-   {
-    "title": "From backstabbing to books: Rachel Duffy a year on from Traitors win",
-    "summary": "The mother-of-three wants to encourage other women and says that if you have ambition and drive, \"you can achieve anything you want\".",
-    "link": "https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T07:43:55.000Z"
    },
    {
     "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
@@ -89,20 +89,12 @@
   ],
   "twenty": [
    {
-    "title": "Police surround a car in Basel with weapons drawn - the driver (19) only had a paintball gun",
-    "titleDe": "Polizei umstellt Auto in Basel mit gezogenen Waffen – der Fahrer (19) hatte nur eine Paintball-Waffe",
+    "title": "“I feel powerless”: Motorbike driver (26) defends himself against accusations of speeding",
+    "titleDe": "«Fühle mich machtlos»: Töfffahrer (26) wehrt sich gegen Raservorwurf",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOE1QY2Ffc1NGaGZSY2Y5N2ZFR1BkMVpxcmo4UWhYUXhKZlJkeXktNWkxT09aOHJoUmFOOERsbE9Qc3dndWs3dFJCZHFTNy1jTkllR0VoTTR5Skp3QVZrNWVwS3lOaVdtczdwZ1A1Q0diSGpKZ1NqSi1maE5VYXZSdDlQV0NyekVrRlRlcTVFTmtQSDYwQ3RlZkJkU3hpYWlER2I3NFc0OHZzMDlvMXc?oc=5",
-    "time": "2026-12-25T10:01:58.000Z"
-   },
-   {
-    "title": "Taulant Xhaka as coach: “I’m relatively calm” – and his big goal with brother Granit",
-    "titleDe": "Taulant Xhaka als Trainer: «Ich bin relativ ruhig» – und sein grosses Ziel mit Bruder Granit",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMjRqejJhaFM0a0x1R2VKdkY5SVBvZlg2V001VjZ0b2ZNUU84amZQUFBOSE92R2NFYi11VjFiVUhjNUFZVVNtVmI2aVI4aEtYaVR2cGlTaUlpTkpNeHlJYlRzNDVpOUdLMjdDN2diNTFtdVh2eTZNNmZsRE53S0ZMQzlWQk9LOEZiSG1qNllZUGFTa1RPU0VrUnhPNnV2WXc0TU0tWGdzMGZ3YTZIMnc4VnBsWUI?oc=5",
-    "time": "2026-12-25T06:17:27.000Z"
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaXdrQUl5Mm5TNEI3RXBsUV9pSTlQZUstbkpHZVI3NFVaeGxDempSQmw1dTRSRENlY1ptUUlhdDM2MDR4ekxIdmlSM29QRUxqd0dDN25ERk1zMlpVY19Wd0paSjRPVDNEaWtEZmcwVTU0R29Od3U5NUkzbkNlWXJ2Z1EyZ3BuR1RFck01V3BtNWdNQ1NISUZoZ1VxakZ3dmZnQ0xzeHFMWnBEeHB5YWxmcnFNQ1U?oc=5",
+    "time": "2026-12-26T09:53:26.000Z"
    },
    {
     "title": "Haaland asked for the agent's number: That's how Akanji came to Man City",
@@ -200,14 +192,14 @@
   ],
   "headlines": [
    {
-    "title": "Bavuma battles before England dismiss SA for 247",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T16:04:16.000Z"
-   },
-   {
     "title": "Boundary pegs removed after injury to Root",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-26T17:39:04.000Z"
+   },
+   {
+    "title": "Bavuma battles before England dismiss SA for 247",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-26T16:04:16.000Z"
    },
    {
     "title": "Test Match Special Podcast",
