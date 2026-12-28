@@ -1,24 +1,54 @@
 {
- "updated": "2026-12-28T09:42:12.655Z",
+ "updated": "2026-12-28T20:45:53.340Z",
  "water": {
   "rhein": {
-   "flow": 641.3,
+   "flow": 655.85,
    "temp": null,
-   "time": "2026-12-28T09:30:00.000Z"
+   "time": "2026-12-28T20:30:00.000Z"
   },
   "thunersee": {
-   "temp": 7.9,
+   "temp": 8,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-28T09:30:00.000Z"
+   "time": "2026-12-28T20:30:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
-    "title": "Why has the US struck Cuba and what do we know so far?",
+    "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+    "summary": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
+    "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T20:12:48.000Z"
+   },
+   {
+    "title": "'It's bombs, not thunder': Cubans at home and abroad react",
+    "summary": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
+    "link": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T20:14:24.000Z"
+   },
+   {
+    "title": "What we know so far about US attack on Cuba",
     "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
     "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T09:26:40.000Z"
+    "time": "2026-12-28T20:28:25.000Z"
+   },
+   {
+    "title": "Macron and UN say US strikes on Cuba violated international law",
+    "summary": "Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.",
+    "link": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T19:39:18.000Z"
+   },
+   {
+    "title": "Putin admits Russian cruise missile entered Finnish airspace",
+    "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+    "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T20:03:17.000Z"
+   },
+   {
+    "title": "Sir Tony Robinson to join EastEnders for special appearance",
+    "summary": "The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.",
+    "link": "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T20:00:02.000Z"
    },
    {
     "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
@@ -27,70 +57,40 @@
     "time": "2026-12-28T09:09:15.000Z"
    },
    {
-    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-    "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-    "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T08:29:23.000Z"
-   },
-   {
-    "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-    "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-    "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T23:05:52.000Z"
+    "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+    "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+    "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T10:58:53.000Z"
    },
    {
     "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
     "summary": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?",
     "link": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T03:49:15.000Z"
+    "time": "2026-12-28T14:56:00.000Z"
    },
    {
-    "title": "Public sector workers can't afford pay cuts, TUC leader warns",
-    "summary": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\".",
-    "link": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T04:29:56.000Z"
+    "title": "'Fireball' meteor shower to end the year and start 2027",
+    "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
+    "link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T14:16:14.000Z"
    },
    {
-    "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
-    "summary": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
-    "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T23:45:03.000Z"
+    "title": "Brilliant Bedingham leaves England needing history",
+    "summary": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T16:06:35.000Z"
    },
    {
-    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-    "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-    "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T03:37:58.000Z"
-   },
-   {
-    "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-    "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-    "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T19:07:14.000Z"
-   },
-   {
-    "title": "Colder air to return to UK this week with chances for snow",
-    "summary": "After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.",
-    "link": "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T03:12:53.000Z"
-   },
-   {
-    "title": "Quiz of the Year 2026, Part 4: How long did Katie Zacharia last as White House press secretary?",
-    "summary": "How much attention did you pay to what happened in the world over the last three months of 2026.",
-    "link": "https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T01:01:56.000Z"
-   },
-   {
-    "title": "Five remarkable stories we heard this year - from surprise sisters to epic journeys",
-    "summary": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
-    "link": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T09:35:53.000Z"
+    "title": "The US and Cuba: How we got here",
+    "summary": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.",
+    "link": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T19:52:02.000Z"
    }
   ],
   "twenty": [
    {
-    "title": "Christian Eichner becomes the new FCB coach: The German (44) signs until 2029",
-    "titleDe": "Christian Eichner wird neuer FCB-Trainer: Der Deutsche (44) unterschreibt bis 2029",
+    "title": "Christian Eichner takes over the FCB – contract until summer 2029",
+    "titleDe": "Christian Eichner übernimmt den FCB – Vertrag bis Sommer 2029",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3k5Rlg5YnF4Mmltb2Q1c1R4ZUluRVVQMEJuMmhIRW1jOTV4UUJnY2wxQS1xMENUbW4wZDhIUHZ0aW9Ib0hENTR2Q184aVdrMkRKWU1WbEdYTWl4cTNSRU54bFkwbklJZ2FPcG56UWI0ZTJSdWo2R2hUMmFvaXB1dkJadVZfeWVjdUthY0w1bWJnMkwzS2M5RnhYMnR6YVFiZnZz?oc=5",
@@ -105,20 +105,28 @@
     "time": "2026-12-27T12:37:09.000Z"
    },
    {
-    "title": "Haaland asked for the agent's number: That's how Akanji came to Man City",
-    "titleDe": "Haaland fragte nach der Nummer des Beraters: So kam Akanji zu ManCity",
+    "title": "“I feel powerless”: Motorbike driver (26) defends himself against accusations of speeding",
+    "titleDe": "«Fühle mich machtlos»: Töfffahrer (26) wehrt sich gegen Raservorwurf",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVHA0anRucV9zOW1RM3Fjc29tLTItbEw3MXJmOFNrWHo4a2hwa3RDNWd3d1V3U3BmUVJaUVpadkozWUF3eDd6WUFXWlVVMjNyOWdvWWR1RV9UN2phV3Z5NEZXQ2cxRE82X0NqWVBobkt3OERsWjFxM3h0b016SDhtRzRsbm5SVDdCSW5FLU56VU5UZ19ZOVhsQVhjWEtiSm9uZXRUaG5wVnVXUQ?oc=5",
-    "time": "2026-12-25T12:53:35.000Z"
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaXdrQUl5Mm5TNEI3RXBsUV9pSTlQZUstbkpHZVI3NFVaeGxDempSQmw1dTRSRENlY1ptUUlhdDM2MDR4ekxIdmlSM29QRUxqd0dDN25ERk1zMlpVY19Wd0paSjRPVDNEaWtEZmcwVTU0R29Od3U5NUkzbkNlWXJ2Z1EyZ3BuR1RFck01V3BtNWdNQ1NISUZoZ1VxakZ3dmZnQ0xzeHFMWnBEeHB5YWxmcnFNQ1U?oc=5",
+    "time": "2026-12-26T09:53:26.000Z"
    },
    {
-    "title": "“Crazy, what’s going on here”: Fans storm Nati star Ruben Vargas’ fashion van at Hardbrücke train station",
-    "titleDe": "«Crazy, was hier abgeht»: Fans stürmen am Bahnhof Hardbrücke den Fashion-Van von Nati-Star Ruben Vargas",
+    "title": "Memorial for Jewish refugees sprayed in Riehen",
+    "titleDe": "Gedenkmal für jüdische Flüchtlinge in Riehen besprayt",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVTN5bFFxSTQzZjNhckRIU3pweDhsMjhjQ0I4bFpQRFNUOE9BUDhGVUhCX3hudUdtd2QyX0tiVEJvTWhBVUNwM0JqREcyNGd1dHBwZkEyLUNNcG4yX21ZRnVVMWtoYlJRNkFqeEctTFdLS040aTkwTFE0M1ptaWMtQUlabVNla0RocjBFMkRCdHV4VnFzTmV5VDhiaVl6TUo1QW0xeWxlbkxnRDlyV0RDdjd1d01pOG8?oc=5",
-    "time": "2026-12-27T14:46:09.000Z"
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRnVEMUZaTElGRHlYYW9BUkw0el9ESlNhV0loU0NXcVZPQkFRQ1VTNmszSmFCRFdZTFZ1cXhDWFBiWHZ0OG4zd2tBWkgxUG5VZTFXaS03YUFfeG9CMFhEVTBIUjFITmlTRDRMb0pNOGNjMXVMemQxekltelh1d21jNnItNnlyeWowSFhrSGRrc3cwV1U1RnZvWXNublY?oc=5",
+    "time": "2026-12-28T13:13:07.000Z"
+   },
+   {
+    "title": "Studied to be a teacher, now FCB coach: Who is Christian Eichner?",
+    "titleDe": "Lehramt studiert, jetzt FCB-Trainer: Wer ist Christian Eichner?",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUUxGN1BlTEpiRFl3SjdsV1dKZmc1WUJ1SmNYSE1NbDNGb2tUVi1jUHJJMFVWTHRHcEpzbUZraEQ2RFJ2akJKd2NxZmtWWlN4YWM0dGV4Z2xvWUhERi12QWlJd0ttTjdQVjYzS1ltSUpLY0ptcWV4OTRUb3Q3cUVlUjZKNHAyRi1QcVlpSi1YOVF4TWtxZExodTJZY2c5cEU?oc=5",
+    "time": "2026-12-28T16:49:19.000Z"
    },
    {
     "title": "“Should have died in her place”: Why Crans-Montana survivors feel guilty",
@@ -158,6 +166,16 @@
   "matches": [],
   "headlines": [
    {
+    "title": "McParland hat-trick helps Northampton past Harlequins",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T19:47:10.000Z"
+   },
+   {
+    "title": "Scotland's Brown and McBeth poised to exit Glasgow in summer",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cq4ggx1rxpzjo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T15:42:36.000Z"
+   },
+   {
     "title": "Tigers ransack Bath to storm back to top of Prem",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-27T20:27:08.000Z"
@@ -186,27 +204,27 @@
     "title": "Glasgow edge tight 1872 Cup tussle to go top of URC",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yyvg2z90yo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-27T17:16:53.000Z"
-   },
-   {
-    "title": "Will 2027 finally see Ireland end hoodoo on biggest stage?",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ck053335mdy9o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T10:42:51.000Z"
-   },
-   {
-    "title": "Exeter seal dramatic win over Saracens in Prem",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3q01gq9o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T17:58:20.000Z"
    }
   ]
  },
  "cricket": {
   "live": [
    {
-    "title": "South Africa 247/10 & 186/2 * v England 267/10",
+    "title": "South Africa 247/10 & 405/9 * v England 267/10",
     "link": "https://www.cricinfo.com/ci/engine/match/1525672.html?CMP=OTC-RSS"
    }
   ],
   "headlines": [
+   {
+    "title": "Stokesian Sonny shows he can handle the heat",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T19:06:37.000Z"
+   },
+   {
+    "title": "Brilliant Bedingham leaves England needing history",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T16:06:35.000Z"
+   },
    {
     "title": "England call up spinner Leach for third Test",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss",
@@ -233,19 +251,9 @@
     "time": "2026-12-26T17:39:04.000Z"
    },
    {
-    "title": "Bavuma battles before England dismiss SA for 247",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T16:04:16.000Z"
-   },
-   {
     "title": "When England's players held a Christmas panto",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-25T12:04:29.000Z"
-   },
-   {
-    "title": "Tribe out of tour after Christmas Eve eye surgery",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T09:43:10.000Z"
    }
   ]
  },
