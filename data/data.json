@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-27T21:24:48.557Z",
+ "updated": "2026-12-28T01:39:44.726Z",
  "water": {
   "rhein": {
-   "flow": 618.34,
+   "flow": 606.46,
    "temp": null,
-   "time": "2026-12-27T21:10:00.000Z"
+   "time": "2026-12-28T01:30:00.000Z"
   },
   "thunersee": {
    "temp": 8,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-27T21:10:00.000Z"
+   "time": "2026-12-28T01:30:00.000Z"
   }
  },
  "news": {
@@ -19,6 +19,24 @@
     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-27T17:51:10.000Z"
+   },
+   {
+    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+    "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T22:57:46.000Z"
+   },
+   {
+    "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+    "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T23:05:52.000Z"
+   },
+   {
+    "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
+    "summary": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T23:45:03.000Z"
    },
    {
     "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
@@ -31,12 +49,6 @@
     "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
     "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-27T19:07:14.000Z"
-   },
-   {
-    "title": "Two police motorcyclists seriously injured in M40 crash",
-    "summary": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T19:55:12.000Z"
    },
    {
     "title": "Serbia's student-led movement declares victory in presidential election",
@@ -54,37 +66,25 @@
     "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
     "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
     "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T18:18:37.000Z"
+    "time": "2026-12-27T22:37:54.000Z"
    },
    {
-    "title": "Tributes to men killed in Christmas Day house fire",
-    "summary": "Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.",
-    "link": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T19:27:49.000Z"
+    "title": "Trump says he plans to ban US cash transfers to Somalia",
+    "summary": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
+    "link": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T21:44:15.000Z"
+   },
+   {
+    "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
+    "summary": "Simon Harris says the Irish government will step up its planning for unification in the new year.",
+    "link": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T18:22:24.000Z"
    },
    {
     "title": "US northeast braces for another powerful winter storm",
     "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
     "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T17:48:06.000Z"
-   },
-   {
-    "title": "Man charged with murder of teen stabbed in Eltham",
-    "summary": "Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.",
-    "link": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T15:14:10.000Z"
-   },
-   {
-    "title": "Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year",
-    "summary": "How much attention did you pay to what happened in the world between July and September?",
-    "link": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T23:51:05.000Z"
-   },
-   {
-    "title": "Korean food is having a global moment but is struggling at home",
-    "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
-    "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T23:05:52.000Z"
+    "time": "2026-12-27T22:04:40.000Z"
    }
   ],
   "twenty": [
@@ -111,14 +111,6 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVHA0anRucV9zOW1RM3Fjc29tLTItbEw3MXJmOFNrWHo4a2hwa3RDNWd3d1V3U3BmUVJaUVpadkozWUF3eDd6WUFXWlVVMjNyOWdvWWR1RV9UN2phV3Z5NEZXQ2cxRE82X0NqWVBobkt3OERsWjFxM3h0b016SDhtRzRsbm5SVDdCSW5FLU56VU5UZ19ZOVhsQVhjWEtiSm9uZXRUaG5wVnVXUQ?oc=5",
     "time": "2026-12-25T12:53:35.000Z"
-   },
-   {
-    "title": "All news from December 7th, 2026",
-    "titleDe": "Alle Nachrichten vom 07.12.2026",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96Q3gyMGRPeGdZUE5BRlZQdnV6WnNMdUtRZllGTFdDaTh0LUNwMTFVZXBqQ3VLUXl3ejBfMWVlNWxNOV9NWXFiWUM0bF9zcUdi?oc=5",
-    "time": "2026-12-27T07:05:12.000Z"
    },
    {
     "title": "Laali Sascha was born just in time for Christmas",
@@ -167,6 +159,14 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV0pfZTVobUJGM1BQelFXWlRyZHVUb3Zqc05maG1GUFpacWtfSmplNXVNbG9TbTR2SFVHUTI5c25yY21tNUVvNFlYS3NLQnJsR2FodUJBVTBNSkNKSFNfNlNabVdFbUNRYTcycEVQckVFOUlFUjctQVdzWlNXSHRoWTlpb3BER2tkOTBCd1J4aDlmQjAtZWg1MzRCdE1WVjhjZllLVmlQbw?oc=5",
     "time": "2026-12-26T10:52:58.000Z"
+   },
+   {
+    "title": "All news from December 7th, 2026",
+    "titleDe": "Alle Nachrichten vom 07.12.2026",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96Q3gyMGRPeGdZUE5BRlZQdnV6WnNMdUtRZllGTFdDaTh0LUNwMTFVZXBqQ3VLUXl3ejBfMWVlNWxNOV9NWXFiWUM0bF9zcUdi?oc=5",
+    "time": "2026-12-27T07:05:12.000Z"
    }
   ]
  },
@@ -184,6 +184,11 @@
     "time": "2026-12-27T17:58:20.000Z"
    },
    {
+    "title": "Munster defeat Leinster in gruelling affair",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmp33we756kpo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T21:45:36.000Z"
+   },
+   {
     "title": "Ulster beat Connacht in festive derby to extend run",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cxzddln95vn7o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-27T19:35:56.000Z"
@@ -192,11 +197,6 @@
     "title": "Glasgow edge tight 1872 Cup tussle to go top of URC",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yyvg2z90yo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-27T17:16:53.000Z"
-   },
-   {
-    "title": "Dragons end hoodoo and Davies under pressure",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr44rv05yv1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T12:08:05.000Z"
    },
    {
     "title": "Will 2027 finally see Ireland end hoodoo on biggest stage?",
@@ -209,9 +209,9 @@
     "time": "2026-12-26T17:20:21.000Z"
    },
    {
-    "title": "Parry hat-trick inspires Ospreys win against Scarlets",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw777jm6xjjjo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T19:35:10.000Z"
+    "title": "Dragons end hoodoo and Davies under pressure",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr44rv05yv1o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T12:08:05.000Z"
    }
   ]
  },
