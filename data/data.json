@@ -1,30 +1,36 @@
 {
- "updated": "2026-12-28T01:39:44.726Z",
+ "updated": "2026-12-28T09:42:12.655Z",
  "water": {
   "rhein": {
-   "flow": 606.46,
+   "flow": 641.3,
    "temp": null,
-   "time": "2026-12-28T01:30:00.000Z"
+   "time": "2026-12-28T09:30:00.000Z"
   },
   "thunersee": {
-   "temp": 8,
+   "temp": 7.9,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-28T01:30:00.000Z"
+   "time": "2026-12-28T09:30:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
-    "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T17:51:10.000Z"
+    "title": "Why has the US struck Cuba and what do we know so far?",
+    "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T09:26:40.000Z"
+   },
+   {
+    "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+    "summary": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+    "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T09:09:15.000Z"
    },
    {
     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-    "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+    "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
     "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T22:57:46.000Z"
+    "time": "2026-12-28T08:29:23.000Z"
    },
    {
     "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
@@ -33,16 +39,28 @@
     "time": "2026-12-27T23:05:52.000Z"
    },
    {
+    "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
+    "summary": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?",
+    "link": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T03:49:15.000Z"
+   },
+   {
+    "title": "Public sector workers can't afford pay cuts, TUC leader warns",
+    "summary": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\".",
+    "link": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T04:29:56.000Z"
+   },
+   {
     "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
     "summary": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
     "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-27T23:45:03.000Z"
    },
    {
-    "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-    "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-    "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T19:16:26.000Z"
+    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+    "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T03:37:58.000Z"
    },
    {
     "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
@@ -51,50 +69,32 @@
     "time": "2026-12-27T19:07:14.000Z"
    },
    {
-    "title": "Serbia's student-led movement declares victory in presidential election",
-    "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-    "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T21:08:48.000Z"
+    "title": "Colder air to return to UK this week with chances for snow",
+    "summary": "After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.",
+    "link": "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T03:12:53.000Z"
    },
    {
-    "title": "Ruth Jones rules out return of Gavin and Stacey to screens",
-    "summary": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
-    "link": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T15:45:04.000Z"
+    "title": "Quiz of the Year 2026, Part 4: How long did Katie Zacharia last as White House press secretary?",
+    "summary": "How much attention did you pay to what happened in the world over the last three months of 2026.",
+    "link": "https://www.bbc.co.uk/news/articles/c9gkkypnxnyzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T01:01:56.000Z"
    },
    {
-    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-    "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-    "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T22:37:54.000Z"
-   },
-   {
-    "title": "Trump says he plans to ban US cash transfers to Somalia",
-    "summary": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
-    "link": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T21:44:15.000Z"
-   },
-   {
-    "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
-    "summary": "Simon Harris says the Irish government will step up its planning for unification in the new year.",
-    "link": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T18:22:24.000Z"
-   },
-   {
-    "title": "US northeast braces for another powerful winter storm",
-    "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
-    "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T22:04:40.000Z"
+    "title": "Five remarkable stories we heard this year - from surprise sisters to epic journeys",
+    "summary": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
+    "link": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T09:35:53.000Z"
    }
   ],
   "twenty": [
    {
-    "title": "“I feel powerless”: Motorbike driver (26) defends himself against accusations of speeding",
-    "titleDe": "«Fühle mich machtlos»: Töfffahrer (26) wehrt sich gegen Raservorwurf",
+    "title": "Christian Eichner becomes the new FCB coach: The German (44) signs until 2029",
+    "titleDe": "Christian Eichner wird neuer FCB-Trainer: Der Deutsche (44) unterschreibt bis 2029",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaXdrQUl5Mm5TNEI3RXBsUV9pSTlQZUstbkpHZVI3NFVaeGxDempSQmw1dTRSRENlY1ptUUlhdDM2MDR4ekxIdmlSM29QRUxqd0dDN25ERk1zMlpVY19Wd0paSjRPVDNEaWtEZmcwVTU0R29Od3U5NUkzbkNlWXJ2Z1EyZ3BuR1RFck01V3BtNWdNQ1NISUZoZ1VxakZ3dmZnQ0xzeHFMWnBEeHB5YWxmcnFNQ1U?oc=5",
-    "time": "2026-12-26T09:53:26.000Z"
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3k5Rlg5YnF4Mmltb2Q1c1R4ZUluRVVQMEJuMmhIRW1jOTV4UUJnY2wxQS1xMENUbW4wZDhIUHZ0aW9Ib0hENTR2Q184aVdrMkRKWU1WbEdYTWl4cTNSRU54bFkwbklJZ2FPcG56UWI0ZTJSdWo2R2hUMmFvaXB1dkJadVZfeWVjdUthY0w1bWJnMkwzS2M5RnhYMnR6YVFiZnZz?oc=5",
+    "time": "2026-12-28T09:05:23.000Z"
    },
    {
     "title": "Bus stop busi from Füllinsdorf BL is now also a star in Taiwan, China and the USA",
@@ -113,22 +113,6 @@
     "time": "2026-12-25T12:53:35.000Z"
    },
    {
-    "title": "Laali Sascha was born just in time for Christmas",
-    "titleDe": "Laali Sascha kam pünktlich zum Weihnachtsfest zur Welt",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRk42Qjk3OVNCanZWa1JUXzBGZU12VzVGc3VobkRHMlBJMGVoS2ctTWh1dnZFNTQzSDEzZmhHeUR3WXJHWkFGWHZQM1hMV2dmOFYzTElCM3M5UWlHQmpNTGYzNkVZa0pQWkRvR3ZMdVE5VklpX2M0OTlkTEJWc3IzWFphd1Y2cHY4MEVJY1JxYnZXUQ?oc=5",
-    "time": "2026-12-25T09:43:28.000Z"
-   },
-   {
-    "title": "“The Swiss treat me like a local”",
-    "titleDe": "«Die Schweizer behandeln mich wie einen Einheimischen»",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSzdxM0d5dXJvSjUtd0tubnZURWhDVHBPWlZDNHdwS0ZoV0xiN2dwOG4yeVBnNzZHVDJsVzc2SUJ5VS1HU0I1ZDJrbFR3ZVQxMWJQeXg3T3pQcWYxWldlalU0aVY5ZXpFTkdVT1JndjhJUkJ6WTUtd2VqOE5sZ1IzZVIyMDVzTWRYUjh6emhYWVJfNTJIZ3dFaWwwS3RSNEhGY0twUmZ2TDE?oc=5",
-    "time": "2026-12-25T03:28:33.000Z"
-   },
-   {
     "title": "“Crazy, what’s going on here”: Fans storm Nati star Ruben Vargas’ fashion van at Hardbrücke train station",
     "titleDe": "«Crazy, was hier abgeht»: Fans stürmen am Bahnhof Hardbrücke den Fashion-Van von Nati-Star Ruben Vargas",
     "translated": true,
@@ -145,14 +129,6 @@
     "time": "2026-12-26T14:23:42.000Z"
    },
    {
-    "title": "Fondue Chinoise, Panettone, Pokémon: This is what Migros customers liked to buy at Christmas",
-    "titleDe": "Fondue Chinoise, Panettone, Pokémon: Das haben die Migros-Kunden an Weihnachten am liebsten gekauft",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQby1wWkE1VU8wWDRHQTJ0MDlXMm9oOUl4dWdXZEFzMGtOV2V3SEFxeEtRMWJxamVhckN0TDZ0YmUtdlZOdk93SGM1Wk9uSkxtUzBsZVgzYnhIOHVQcUFpN1JBd1JuNFVFRzhrZmxNNk5mc0hmcS1pbnVMYkZ2eUFaM2o0MlY1MFJyZ2JqTVlLUzlYNlczV1YzVWdRR29USWZmTU9PT2xmdHE5SjU2?oc=5",
-    "time": "2026-12-27T13:00:12.000Z"
-   },
-   {
     "title": "700 types of cheese, no winner: Why finding the best Swiss cheese is impossible",
     "titleDe": "700 Käsesorten, kein Sieger: Warum die Suche nach dem besten Schweizer Käse unmöglich ist",
     "translated": true,
@@ -167,6 +143,14 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96Q3gyMGRPeGdZUE5BRlZQdnV6WnNMdUtRZllGTFdDaTh0LUNwMTFVZXBqQ3VLUXl3ejBfMWVlNWxNOV9NWXFiWUM0bF9zcUdi?oc=5",
     "time": "2026-12-27T07:05:12.000Z"
+   },
+   {
+    "title": "Horoscope",
+    "titleDe": "Horoscope",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE80T0RBb2ZVeVRMUnZlSDdFQkl2ZDNyYllmcmxicERSaC1fdGVFSURVOTNGMDRRN1ZTdU12R3JRaGU?oc=5",
+    "time": "2026-12-27T18:10:35.000Z"
    }
   ]
  },
@@ -179,9 +163,14 @@
     "time": "2026-12-27T20:27:08.000Z"
    },
    {
-    "title": "Exeter seal dramatic win over Saracens in Prem",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3q01gq9o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T17:58:20.000Z"
+    "title": "Welsh rugby's reasons to be optimistic in 2027",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmgqq8d7y5glo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T04:28:56.000Z"
+   },
+   {
+    "title": "Slade impresses on Exeter landmark with winning kick",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cv62278wkxl4o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T08:08:02.000Z"
    },
    {
     "title": "Munster defeat Leinster in gruelling affair",
@@ -204,25 +193,25 @@
     "time": "2026-12-27T10:42:51.000Z"
    },
    {
-    "title": "Six-try Bristol beat Newcastle to go top of Prem",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwzr5d5gy838o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T17:20:21.000Z"
-   },
-   {
-    "title": "Dragons end hoodoo and Davies under pressure",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr44rv05yv1o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T12:08:05.000Z"
+    "title": "Exeter seal dramatic win over Saracens in Prem",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3q01gq9o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T17:58:20.000Z"
    }
   ]
  },
  "cricket": {
   "live": [
    {
-    "title": "South Africa 247/10 & 83/2 * v England 267/10",
+    "title": "South Africa 247/10 & 186/2 * v England 267/10",
     "link": "https://www.cricinfo.com/ci/engine/match/1525672.html?CMP=OTC-RSS"
    }
   ],
   "headlines": [
+   {
+    "title": "England call up spinner Leach for third Test",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T09:00:58.000Z"
+   },
    {
     "title": "Captain's dream Atkinson a true all-rounder - Agnew",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss",
@@ -257,11 +246,6 @@
     "title": "Tribe out of tour after Christmas Eve eye surgery",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-25T09:43:10.000Z"
-   },
-   {
-    "title": "Robinson ranked best bowler in world - two years after nearly retiring",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-23T08:45:50.000Z"
    }
   ]
  },
