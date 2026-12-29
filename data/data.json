@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-29T03:38:24.919Z",
+ "updated": "2026-12-29T12:21:54.642Z",
  "water": {
   "rhein": {
-   "flow": 796,
+   "flow": 588.93,
    "temp": null,
-   "time": "2026-12-29T03:38:21.774Z"
+   "time": "2026-12-29T12:10:00.000Z"
   },
   "thunersee": {
-   "temp": 8,
+   "temp": 7.9,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-28T20:30:00.000Z"
+   "time": "2026-12-29T12:10:00.000Z"
   }
  },
  "news": {
@@ -21,28 +21,34 @@
     "time": "2026-12-29T02:49:28.000Z"
    },
    {
-    "title": "'It's bombs, not thunder': Cubans at home and abroad react",
-    "summary": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
-    "link": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T20:14:24.000Z"
+    "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+    "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+    "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T01:01:47.000Z"
    },
    {
-    "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
-    "summary": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
-    "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T02:51:30.000Z"
+    "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
+    "summary": "The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to \"smash the gangs\".",
+    "link": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T05:48:49.000Z"
    },
    {
-    "title": "What we know so far about US attack on Cuba",
-    "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T02:58:07.000Z"
+    "title": "Discounter retailer Poundstretcher on brink of administration",
+    "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+    "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T11:59:19.000Z"
    },
    {
-    "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
-    "summary": "The group of MPs and peers say the US strike on Havana \"bypasses the international rule of law\".",
-    "link": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T21:49:34.000Z"
+    "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
+    "summary": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
+    "link": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T03:21:17.000Z"
+   },
+   {
+    "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
+    "summary": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
+    "link": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T11:27:13.000Z"
    },
    {
     "title": "Putin admits Russian cruise missile entered Finnish airspace",
@@ -57,47 +63,41 @@
     "time": "2026-12-29T03:11:34.000Z"
    },
    {
-    "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
-    "summary": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
-    "link": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T03:21:17.000Z"
+    "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+    "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+    "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T11:22:35.000Z"
    },
    {
-    "title": "British couple in Iran sign letter appealing for help",
-    "summary": "The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.",
-    "link": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T18:24:06.000Z"
+    "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+    "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+    "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T11:19:52.000Z"
    },
    {
-    "title": "Sir Tony Robinson to join EastEnders for special appearance",
-    "summary": "The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.",
-    "link": "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T20:00:02.000Z"
+    "title": "Why has the US struck Cuba and what do we know so far?",
+    "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T05:18:53.000Z"
    },
    {
-    "title": "'Fireball' meteor shower to end the year and start 2027",
-    "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
-    "link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T14:16:14.000Z"
-   },
-   {
-    "title": "Brilliant Bedingham leaves England needing history",
-    "summary": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T16:06:35.000Z"
+    "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+    "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+    "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T01:41:10.000Z"
    }
   ],
   "twenty": [
    {
-    "title": "Memorial for Jewish refugees sprayed in Riehen",
-    "titleDe": "Gedenkmal für jüdische Flüchtlinge in Riehen besprayt",
+    "title": "Basel: Unknown dead people from the Rhine – police now show a photo of the 70-year-old woman",
+    "titleDe": "Basel: Unbekannte Tote aus dem Rhein – Polizei zeigt jetzt Foto der rund 70-jährigen Frau",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRnVEMUZaTElGRHlYYW9BUkw0el9ESlNhV0loU0NXcVZPQkFRQ1VTNmszSmFCRFdZTFZ1cXhDWFBiWHZ0OG4zd2tBWkgxUG5VZTFXaS03YUFfeG9CMFhEVTBIUjFITmlTRDRMb0pNOGNjMXVMemQxekltelh1d21jNnItNnlyeWowSFhrSGRrc3cwV1U1RnZvWXNublY?oc=5",
-    "time": "2026-12-28T13:13:07.000Z"
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU01mOHV5Z1ZwXzN4Q29paFYzVjVkTFQwdXNnTnF0bTZkZ0EtM2dCWmRvbjRqM3N6T2liek1HczBOUnpiME5iUlV0VVUyUGVuUFd1SDdHMllIWWFxVzJBNWNlZmxJMDlfc1FvaHdEa1BpeEE1ZTNDeDFNUzdjemlRMDVaelhxSEQ0TldlQ2tfYTVpaXQwUnAxaFMwR1djMWcyV1lEMEQtZUVkekU?oc=5",
+    "time": "2026-12-29T09:10:14.000Z"
    },
    {
-    "title": "Christian Eichner takes over the FCB – contract until summer 2029",
+    "title": "Christian Eichner takes over FCB – contract until summer 2029",
     "titleDe": "Christian Eichner übernimmt den FCB – Vertrag bis Sommer 2029",
     "translated": true,
     "summary": "",
@@ -121,12 +121,20 @@
     "time": "2026-12-28T16:49:19.000Z"
    },
    {
-    "title": "“I feel powerless”: Motorbike driver (26) defends himself against accusations of speeding",
-    "titleDe": "«Fühle mich machtlos»: Töfffahrer (26) wehrt sich gegen Raservorwurf",
+    "title": "Naked or in a bathing suit: Why German-speaking Swiss and French-speaking Swiss take saunas so differently",
+    "titleDe": "Nackt oder im Badekleid: Warum Deutschschweizer und Romands so unterschiedlich saunieren",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaXdrQUl5Mm5TNEI3RXBsUV9pSTlQZUstbkpHZVI3NFVaeGxDempSQmw1dTRSRENlY1ptUUlhdDM2MDR4ekxIdmlSM29QRUxqd0dDN25ERk1zMlpVY19Wd0paSjRPVDNEaWtEZmcwVTU0R29Od3U5NUkzbkNlWXJ2Z1EyZ3BuR1RFck01V3BtNWdNQ1NISUZoZ1VxakZ3dmZnQ0xzeHFMWnBEeHB5YWxmcnFNQ1U?oc=5",
-    "time": "2026-12-26T09:53:26.000Z"
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOREVZRFlUeXJDbE5GY0lSeU95ejBYUjlOMUF0VlVqNVZVUzUydUNKcmVJZ2hrSk9EU1hJMHctNktuZFNUUzRFRTUyeFlad2FoeXI2X0tXMlh2WU56YUd5M1NfY3piOFV4OC1TbTZwYjJhaTU4TDFPMVE2a1BhX3oxQ1ZDWGg5ajEyLTF2MFhqcF9vTGVHd09KTzhrTFZpUWtsZTUyR0ZiVHBrX2hsbXQyMHUzQkY?oc=5",
+    "time": "2026-12-29T10:04:03.000Z"
+   },
+   {
+    "title": "24-hour Migros in Herisau: Young couple moves away because of noise in the parking lot",
+    "titleDe": "24-Stunden-Migros in Herisau: Junges Paar zieht wegen Lärm auf dem Parkplatz weg",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWlBIYmo1ejN4TWJIS3dLLXpLWkV0WE5MemFJM0M1SG9PQ0NLZmp6aUY3NG5xeVhlSXZObFZaZVY0NWhKNG5RT201RkgzaG14YWl0bkt4aU15S1FuSHpxMGVFa2tCa3NvdWtoc3k2RjRzZGd1Q0I3dm52TDhGMFhPREhGRjcza3FFMS1aZ2l5djBTT2Nub3BicVA4YzdlMGdjLUhhSXByTzdoMnlKYkxz?oc=5",
+    "time": "2026-12-29T10:57:34.000Z"
    },
    {
     "title": "“Should have died in her place”: Why Crans-Montana survivors feel guilty",
@@ -135,22 +143,6 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb205SV9zRDVORE05LUJkb0pCbFNKYzlJdWd2Zk1kZEFWRUlsRk9zMDlLVXJQT1RsN2FKYWJndVNMSHNsSlFtZVhCY0RZUno0UWlCamNsRk9kcjZpeHRQV0xRNVNZR0c1X2YxbENMdVViaXAwbjdxSXF1OUpoR1dyNzJySUZjRHlhT3dNQWxld0phbjNjanRqRHlhSU1oVzlTWjhreWhPeF81dlE?oc=5",
     "time": "2026-12-26T14:23:42.000Z"
-   },
-   {
-    "title": "700 types of cheese, no winner: Why finding the best Swiss cheese is impossible",
-    "titleDe": "700 Käsesorten, kein Sieger: Warum die Suche nach dem besten Schweizer Käse unmöglich ist",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV0pfZTVobUJGM1BQelFXWlRyZHVUb3Zqc05maG1GUFpacWtfSmplNXVNbG9TbTR2SFVHUTI5c25yY21tNUVvNFlYS3NLQnJsR2FodUJBVTBNSkNKSFNfNlNabVdFbUNRYTcycEVQckVFOUlFUjctQVdzWlNXSHRoWTlpb3BER2tkOTBCd1J4aDlmQjAtZWg1MzRCdE1WVjhjZllLVmlQbw?oc=5",
-    "time": "2026-12-26T10:52:58.000Z"
-   },
-   {
-    "title": "All news from December 7th, 2026",
-    "titleDe": "Alle Nachrichten vom 07.12.2026",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96Q3gyMGRPeGdZUE5BRlZQdnV6WnNMdUtRZllGTFdDaTh0LUNwMTFVZXBqQ3VLUXl3ejBfMWVlNWxNOV9NWXFiWUM0bF9zcUdi?oc=5",
-    "time": "2026-12-27T07:05:12.000Z"
    },
    {
     "title": "Horoscope",
@@ -166,14 +158,19 @@
   "matches": [],
   "headlines": [
    {
+    "title": "Misfiring Bath, a Bristol bolter and restart skullduggery - Prem talking points",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr442zwnqw6o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T10:34:07.000Z"
+   },
+   {
     "title": "McParland hat-trick helps Northampton past Harlequins",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-28T19:47:10.000Z"
    },
    {
-    "title": "Scotland's Brown and McBeth poised to exit Glasgow in summer",
+    "title": "Scotland's Brown and McBeth to exit Glasgow in summer",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cq4ggx1rxpzjo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T15:42:36.000Z"
+    "time": "2026-12-29T10:34:42.000Z"
    },
    {
     "title": "Tigers ransack Bath to storm back to top of Prem",
@@ -199,18 +196,13 @@
     "title": "Ulster beat Connacht in festive derby to extend run",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cxzddln95vn7o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-27T19:35:56.000Z"
-   },
-   {
-    "title": "Glasgow edge tight 1872 Cup tussle to go top of URC",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yyvg2z90yo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T17:16:53.000Z"
    }
   ]
  },
  "cricket": {
   "live": [
    {
-    "title": "South Africa 247/10 & 405/9 * v England 267/10",
+    "title": "South Africa 428/10 & 247/10 v England 146/8 & 267/10 *",
     "link": "https://www.cricinfo.com/ci/engine/match/1525672.html?CMP=OTC-RSS"
    }
   ],
@@ -261,7 +253,7 @@
   "bbc": true,
   "twenty": true,
   "rhein": true,
-  "thunersee": false,
+  "thunersee": true,
   "rugby": false,
   "cricket": true
  }
