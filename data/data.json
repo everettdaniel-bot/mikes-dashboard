@@ -1,30 +1,48 @@
 {
- "updated": "2026-12-29T12:21:54.642Z",
+ "updated": "2026-12-29T20:26:17.663Z",
  "water": {
   "rhein": {
-   "flow": 588.93,
+   "flow": 569.91,
    "temp": null,
-   "time": "2026-12-29T12:10:00.000Z"
+   "time": "2026-12-29T20:10:00.000Z"
   },
   "thunersee": {
    "temp": 7.9,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-29T12:10:00.000Z"
+   "time": "2026-12-29T20:10:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
-    "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-    "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
-    "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T02:49:28.000Z"
+    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+    "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T19:53:33.000Z"
    },
    {
-    "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-    "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
-    "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T01:01:47.000Z"
+    "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+    "summary": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
+    "link": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T15:51:58.000Z"
+   },
+   {
+    "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
+    "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+    "link": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T16:09:29.000Z"
+   },
+   {
+    "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+    "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+    "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T16:44:33.000Z"
+   },
+   {
+    "title": "Discount retailer Poundstretcher on brink of administration",
+    "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+    "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T16:18:28.000Z"
    },
    {
     "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
@@ -33,40 +51,28 @@
     "time": "2026-12-29T05:48:49.000Z"
    },
    {
-    "title": "Discounter retailer Poundstretcher on brink of administration",
-    "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-    "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T11:59:19.000Z"
-   },
-   {
-    "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
-    "summary": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
-    "link": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T03:21:17.000Z"
-   },
-   {
-    "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
+    "title": "Harry Potter series reaches 46.8m global viewers, HBO owners say",
     "summary": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
     "link": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-29T11:27:13.000Z"
    },
    {
-    "title": "Putin admits Russian cruise missile entered Finnish airspace",
-    "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
-    "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T20:03:17.000Z"
+    "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
+    "summary": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T13:57:24.000Z"
    },
    {
-    "title": "Special educational needs reform rollout 'patchy', minister says",
-    "summary": "Councils say a \"chronic short supply\" of speech and language therapists could undermine the plans.",
-    "link": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T03:11:34.000Z"
+    "title": "Tribute to dad stabbed outside home on Christmas Day",
+    "summary": "David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.",
+    "link": "https://www.bbc.co.uk/news/articles/crd6653ew5eno?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T16:06:35.000Z"
    },
    {
-    "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-    "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-    "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T11:22:35.000Z"
+    "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+    "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+    "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T17:54:00.000Z"
    },
    {
     "title": "Pope welcomes Chow Chow puppy Max to Vatican",
@@ -75,19 +81,21 @@
     "time": "2026-12-29T11:19:52.000Z"
    },
    {
-    "title": "Why has the US struck Cuba and what do we know so far?",
-    "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T05:18:53.000Z"
-   },
-   {
-    "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-    "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-    "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T01:41:10.000Z"
+    "title": "US strike on Havana in maps and images",
+    "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
+    "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T13:34:52.000Z"
    }
   ],
   "twenty": [
+   {
+    "title": "Maggots, rats, smelly chicken: Kleinbasel restaurant repeatedly failed inspections",
+    "titleDe": "Maden, Ratten, stinkendes Poulet: Kleinbasler Restaurant fiel bei Kontrollen immer wieder durch",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONG5TaFJmMGNsR1hTU3BidDZ2WEVoZENoLVRseGhWaE1FdGZjZ0ctbFVacU1KVm0wZUJ1UmlTZzdnMDQ4V2tHVkRqUkE0UjBUOUYyRWQ4QjhHemxVSXlZYmYxSXU4a1FkZURTQnhlaGNySjVPYzU3VTREYVRud3hWZ0RRZjd2SnQ5NUZpblZ3RThhTTVVS01YR0RQUlZwNzBMWTgxZg?oc=5",
+    "time": "2026-12-29T16:57:27.000Z"
+   },
    {
     "title": "Basel: Unknown dead people from the Rhine – police now show a photo of the 70-year-old woman",
     "titleDe": "Basel: Unbekannte Tote aus dem Rhein – Polizei zeigt jetzt Foto der rund 70-jährigen Frau",
@@ -105,14 +113,6 @@
     "time": "2026-12-28T09:05:23.000Z"
    },
    {
-    "title": "Bus stop busi from Füllinsdorf BL is now also a star in Taiwan, China and the USA",
-    "titleDe": "Bushaltestellen-Büsi aus Füllinsdorf BL ist jetzt auch in Taiwan, China und den USA ein Star",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRElNNEFBRmhpcnVINzZvZmdsR2JIc3RxSmk5VzF1YTJwa1B6TEdRMFFKLTRpYXNCa2x5Q0ZSa2tNUnpqUlkzM3o2MFk4cVBoWFNtQXE0aVIxN3RjZTdvY2swUHhjcktuLUlIeFBDaldNUnFGOWxYdmJtTXZTNlRfX3ZoS19OTlBGLWZmTWxqUFgzS2ViZ3ZFUTBYSGZnbDk3XzdRR1RXVkR5RWdxY2tqVw?oc=5",
-    "time": "2026-12-27T12:37:09.000Z"
-   },
-   {
     "title": "Studied to be a teacher, now FCB coach: Who is Christian Eichner?",
     "titleDe": "Lehramt studiert, jetzt FCB-Trainer: Wer ist Christian Eichner?",
     "translated": true,
@@ -121,12 +121,28 @@
     "time": "2026-12-28T16:49:19.000Z"
    },
    {
-    "title": "Naked or in a bathing suit: Why German-speaking Swiss and French-speaking Swiss take saunas so differently",
-    "titleDe": "Nackt oder im Badekleid: Warum Deutschschweizer und Romands so unterschiedlich saunieren",
+    "title": "Explosions and shots: The trail of the Gen-Z mafia leads to Aargau",
+    "titleDe": "Explosionen und Schüsse: Spur der Gen-Z-Mafia führt ins Aargau",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOREVZRFlUeXJDbE5GY0lSeU95ejBYUjlOMUF0VlVqNVZVUzUydUNKcmVJZ2hrSk9EU1hJMHctNktuZFNUUzRFRTUyeFlad2FoeXI2X0tXMlh2WU56YUd5M1NfY3piOFV4OC1TbTZwYjJhaTU4TDFPMVE2a1BhX3oxQ1ZDWGg5ajEyLTF2MFhqcF9vTGVHd09KTzhrTFZpUWtsZTUyR0ZiVHBrX2hsbXQyMHUzQkY?oc=5",
-    "time": "2026-12-29T10:04:03.000Z"
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ2s1UjFoWWx0NTl1WWFCTjZTMXRIbC10eDJnWVhaQ0hCUlBfT0Z0c1Q0TUU2Yy1OY0pFZUdZUi1tYW9mc2ZCdktGdlMzUDJNT19YOWdhcUZuMlAzaVJUTi0yeFN4M1ZHUlBGTUNJY3g1eDY2bjJhbXZqbXpHMVRtN1FyaHpBM1BSRW43cUlOcENFS3NJbVcw?oc=5",
+    "time": "2026-12-29T12:35:27.000Z"
+   },
+   {
+    "title": "Bus stop busi from Füllinsdorf BL is now also a star in Taiwan, China and the USA",
+    "titleDe": "Bushaltestellen-Büsi aus Füllinsdorf BL ist jetzt auch in Taiwan, China und den USA ein Star",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRElNNEFBRmhpcnVINzZvZmdsR2JIc3RxSmk5VzF1YTJwa1B6TEdRMFFKLTRpYXNCa2x5Q0ZSa2tNUnpqUlkzM3o2MFk4cVBoWFNtQXE0aVIxN3RjZTdvY2swUHhjcktuLUlIeFBDaldNUnFGOWxYdmJtTXZTNlRfX3ZoS19OTlBGLWZmTWxqUFgzS2ViZ3ZFUTBYSGZnbDk3XzdRR1RXVkR5RWdxY2tqVw?oc=5",
+    "time": "2026-12-27T12:37:09.000Z"
+   },
+   {
+    "title": "“I hardly eat meat in Switzerland because it’s not halal.”",
+    "titleDe": "«Ich esse kaum Fleisch in der Schweiz, weil es nicht halal ist»",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc05JZFJUNjY0aFl5Z0ZhYUZnZUZNbmJaRFhYSXk1b2xidk9rWXJYbUVrOUVTY1dhaU5peTBBMnZFSThTM2I3VXg0aDl4NFF0UnZtTUlCSnlwNkwxc1lVcGRWVXZFLUhETHJSTFpSdklTams3bXI0VFg4a0FJWTlPYlZyUHhlRGpoMWh4Sm5XNE1zUjhaYzk3czd6b1ByMHFSb3NST1RMYw?oc=5",
+    "time": "2026-12-27T19:47:30.000Z"
    },
    {
     "title": "24-hour Migros in Herisau: Young couple moves away because of noise in the parking lot",
@@ -135,14 +151,6 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWlBIYmo1ejN4TWJIS3dLLXpLWkV0WE5MemFJM0M1SG9PQ0NLZmp6aUY3NG5xeVhlSXZObFZaZVY0NWhKNG5RT201RkgzaG14YWl0bkt4aU15S1FuSHpxMGVFa2tCa3NvdWtoc3k2RjRzZGd1Q0I3dm52TDhGMFhPREhGRjcza3FFMS1aZ2l5djBTT2Nub3BicVA4YzdlMGdjLUhhSXByTzdoMnlKYkxz?oc=5",
     "time": "2026-12-29T10:57:34.000Z"
-   },
-   {
-    "title": "“Should have died in her place”: Why Crans-Montana survivors feel guilty",
-    "titleDe": "«Hätte an ihrer Stelle sterben sollen»: Warum Überlebende von Crans-Montana sich schuldig fühlen",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb205SV9zRDVORE05LUJkb0pCbFNKYzlJdWd2Zk1kZEFWRUlsRk9zMDlLVXJQT1RsN2FKYWJndVNMSHNsSlFtZVhCY0RZUno0UWlCamNsRk9kcjZpeHRQV0xRNVNZR0c1X2YxbENMdVViaXAwbjdxSXF1OUpoR1dyNzJySUZjRHlhT3dNQWxld0phbjNjanRqRHlhSU1oVzlTWjhreWhPeF81dlE?oc=5",
-    "time": "2026-12-26T14:23:42.000Z"
    },
    {
     "title": "Horoscope",
@@ -202,50 +210,50 @@
  "cricket": {
   "live": [
    {
-    "title": "South Africa 428/10 & 247/10 v England 146/8 & 267/10 *",
+    "title": "South Africa 247/10 & 428/10 v England 217/10 & 267/10 *",
     "link": "https://www.cricinfo.com/ci/engine/match/1525672.html?CMP=OTC-RSS"
    }
   ],
   "headlines": [
+   {
+    "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T19:13:29.000Z"
+   },
+   {
+    "title": "Fleming 'learning a lot' from 'different' Brook",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T14:35:57.000Z"
+   },
+   {
+    "title": "England crumble to huge defeat in second Test",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T13:15:53.000Z"
+   },
+   {
+    "title": "A collective top-order disappointment - SA-England player ratings",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cjzxxk2y4gx7o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T13:06:40.000Z"
+   },
+   {
+    "title": "Test Match Special Podcast",
+    "link": "https://www.bbc.co.uk/sounds/play/p0pwk2h8?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T16:11:00.000Z"
+   },
+   {
+    "title": "South Africa's Markram fined after bat hits fan",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T15:11:28.000Z"
+   },
    {
     "title": "Stokesian Sonny shows he can handle the heat",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-28T19:06:37.000Z"
    },
    {
-    "title": "Brilliant Bedingham leaves England needing history",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T16:06:35.000Z"
-   },
-   {
     "title": "England call up spinner Leach for third Test",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-28T09:00:58.000Z"
-   },
-   {
-    "title": "Captain's dream Atkinson a true all-rounder - Agnew",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T16:40:12.000Z"
-   },
-   {
-    "title": "South Africa apology after Markram's bat hits fan",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T17:50:43.000Z"
-   },
-   {
-    "title": "Atkinson keeps England alive in gripping Test",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T15:54:26.000Z"
-   },
-   {
-    "title": "Boundary pegs removed after injury to Root",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-26T17:39:04.000Z"
-   },
-   {
-    "title": "When England's players held a Christmas panto",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-25T12:04:29.000Z"
    }
   ]
  },
