@@ -1,19 +1,43 @@
 {
- "updated": "2026-12-30T16:56:51.471Z",
+ "updated": "2026-12-30T22:45:02.731Z",
  "water": {
   "rhein": {
-   "flow": 609.26,
+   "flow": 633.66,
    "temp": null,
-   "time": "2026-12-30T16:40:00.000Z"
+   "time": "2026-12-30T22:30:00.000Z"
   },
   "thunersee": {
    "temp": 7.9,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-30T16:40:00.000Z"
+   "time": "2026-12-30T22:30:00.000Z"
   }
  },
  "news": {
   "bbc": [
+   {
+    "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+    "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
+    "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T22:30:05.000Z"
+   },
+   {
+    "title": "Mums who pushed for online safety changes get New Year Honours",
+    "summary": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
+    "link": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T22:32:39.000Z"
+   },
+   {
+    "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+    "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T21:03:27.000Z"
+   },
+   {
+    "title": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
+    "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
+    "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T18:33:47.000Z"
+   },
    {
     "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
     "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
@@ -21,34 +45,10 @@
     "time": "2026-12-30T16:12:12.000Z"
    },
    {
-    "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-    "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T16:25:19.000Z"
-   },
-   {
-    "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-    "summary": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
-    "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T13:02:34.000Z"
-   },
-   {
-    "title": "New UK-funded French task force to target small boat crossings from remote spots",
-    "summary": "The unit has been created to stop boats in remote areas amid fears that gangs will move operations.",
-    "link": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T08:27:38.000Z"
-   },
-   {
-    "title": "Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'",
-    "summary": "David Parkes, together with his wife and son, are indefinitely banned from keeping animals.",
-    "link": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T16:55:03.000Z"
-   },
-   {
     "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
     "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
     "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T13:29:04.000Z"
+    "time": "2026-12-30T20:19:05.000Z"
    },
    {
     "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
@@ -57,16 +57,22 @@
     "time": "2026-12-30T16:27:31.000Z"
    },
    {
-    "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-    "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-    "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T13:03:45.000Z"
+    "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+    "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+    "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T19:17:46.000Z"
    },
    {
-    "title": "Man charged with murder of his mother in south-east London",
-    "summary": "Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.",
-    "link": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T15:34:27.000Z"
+    "title": "Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'",
+    "summary": "David Parkes, together with his wife and son, are indefinitely banned from keeping animals.",
+    "link": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T16:55:03.000Z"
+   },
+   {
+    "title": "Brazilian goalkeeper Diogenes and his baby son die in speedboat accident",
+    "summary": "Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T08:23:09.000Z"
    },
    {
     "title": "Meta's chief AI officer apologises for using slur and calling humans 'stupid'",
@@ -75,19 +81,21 @@
     "time": "2026-12-30T15:32:19.000Z"
    },
    {
-    "title": "Santos goalkeeper and baby son die in speedboat accident",
-    "summary": "Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T08:23:09.000Z"
-   },
-   {
-    "title": "Stolen Christmas presents tracked down by police and returned within two hours",
-    "summary": "The Bishop Auckland family's haul was returned on Christmas Day, according to Durham Police.",
-    "link": "https://www.bbc.co.uk/news/articles/cm79982l7r3yo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T10:54:22.000Z"
+    "title": "'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help",
+    "summary": "Three commandos were on an afternoon hike in Eryri National Park, also known as Snowdonia, when they heard a cry of “help”.",
+    "link": "https://www.bbc.co.uk/news/articles/cwm22j2y36jyo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T13:11:10.000Z"
    }
   ],
   "twenty": [
+   {
+    "title": "“Give me your cell phone!”: Bachelorette Ariel and Jan get personal on their date in Basel",
+    "titleDe": "«Gib mir mal dein Handy!»: Bachelorette Ariel und Jan werden beim Date in Basel persönlich",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWUEtMmtMcXI4aWFSMzdGcDZBY1FuU2txcDNKQ0JJSHJvZkgwSnU0M1M4c1A0emZ3N2hmR29FaG83b0pGX0NZanRqN2cyZ25CNjZYSmdCeG1raHRlenNERWlfNWFBU2FZTVFuRDh1djhWcjVRckZGa2Q4dER0RVFseTJOUnBXaUQzQ0R6bXZEaUpxXzNNRHh3d2ZxOA?oc=5",
+    "time": "2026-12-30T17:47:53.000Z"
+   },
    {
     "title": "Maggots, rats, smelly chicken: Kleinbasel restaurant repeatedly failed inspections",
     "titleDe": "Maden, Ratten, stinkendes Poulet: Kleinbasler Restaurant fiel bei Kontrollen immer wieder durch",
@@ -95,14 +103,6 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONG5TaFJmMGNsR1hTU3BidDZ2WEVoZENoLVRseGhWaE1FdGZjZ0ctbFVacU1KVm0wZUJ1UmlTZzdnMDQ4V2tHVkRqUkE0UjBUOUYyRWQ4QjhHemxVSXlZYmYxSXU4a1FkZURTQnhlaGNySjVPYzU3VTREYVRud3hWZ0RRZjd2SnQ5NUZpblZ3RThhTTVVS01YR0RQUlZwNzBMWTgxZg?oc=5",
     "time": "2026-12-29T16:57:27.000Z"
-   },
-   {
-    "title": "Mare intentionally injured in pasture in Weil am Rhein – police are looking for witnesses and videos",
-    "titleDe": "Stute auf Weide in Weil am Rhein absichtlich verletzt – Polizei sucht Zeugen und Videos",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOak5acG9fN3h6Z0R1WHZLVUZ5THVfS183bDVyQkp3RVo5bHFIOGhBd2wzdG1NQXFOQjdDWFhZTzNsYng2djVnX3hsaTVSbUU2QTVtME9SVGZBUWpEdWM2MmpiQ1dSYjhpdHk2bDJHLVpDMWc3TmNEQzV5VnFwVnp1YnItOWlpYWk2dmlfRXdOZ3ZiYlk4SUR6cXp1ck92RmI1aFQ3OVBEUml1bjhrTkVuSG54Nl9EMTQ?oc=5",
-    "time": "2026-12-29T18:34:46.000Z"
    },
    {
     "title": "Christian Eichner takes over FCB – contract until summer 2029",
@@ -137,20 +137,12 @@
     "time": "2026-12-29T10:57:34.000Z"
    },
    {
-    "title": "“I hardly eat meat in Switzerland because it’s not halal.”",
-    "titleDe": "«Ich esse kaum Fleisch in der Schweiz, weil es nicht halal ist»",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc05JZFJUNjY0aFl5Z0ZhYUZnZUZNbmJaRFhYSXk1b2xidk9rWXJYbUVrOUVTY1dhaU5peTBBMnZFSThTM2I3VXg0aDl4NFF0UnZtTUlCSnlwNkwxc1lVcGRWVXZFLUhETHJSTFpSdklTams3bXI0VFg4a0FJWTlPYlZyUHhlRGpoMWh4Sm5XNE1zUjhaYzk3czd6b1ByMHFSb3NST1RMYw?oc=5",
-    "time": "2026-12-27T19:47:30.000Z"
-   },
-   {
     "title": "Horoscope",
     "titleDe": "Horoscope",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE80T0RBb2ZVeVRMUnZlSDdFQkl2ZDNyYllmcmxicERSaC1fdGVFSURVOTNGMDRRN1ZTdU12R3JRaGU?oc=5",
-    "time": "2026-12-27T18:10:35.000Z"
+    "time": "2026-12-30T20:17:10.000Z"
    }
   ]
  },
@@ -158,9 +150,19 @@
   "matches": [],
   "headlines": [
    {
+    "title": "Rugby Union Weekly: Team of the Year",
+    "link": "https://www.bbc.co.uk/sounds/play/p0pwc351?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T01:00:00.000Z"
+   },
+   {
     "title": "Sale flanker Ben Curry extends contract",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm200l02y96zo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-30T12:55:13.000Z"
+   },
+   {
+    "title": "I expected more from Scarlets squad - boss Davies",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cxr55d4j9vnno?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T17:22:50.000Z"
    },
    {
     "title": "Ulster's Henderson feels hip issues are behind him",
@@ -178,24 +180,14 @@
     "time": "2026-12-30T10:25:02.000Z"
    },
    {
-    "title": "McParland hat-trick helps Northampton past Harlequins",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T19:47:10.000Z"
-   },
-   {
-    "title": "Ulster wing Baloucoune out after hand surgery",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmn004ryp2n8o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T15:10:18.000Z"
-   },
-   {
     "title": "Scotland's Brown and McBeth to exit Glasgow in summer",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cq4ggx1rxpzjo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-29T10:34:42.000Z"
    },
    {
-    "title": "Tigers ransack Bath to storm back to top of Prem",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T20:27:08.000Z"
+    "title": "McParland hat-trick helps Northampton past Harlequins",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T19:47:10.000Z"
    }
   ]
  },
