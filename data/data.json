@@ -1,48 +1,54 @@
 {
- "updated": "2026-12-30T01:33:42.190Z",
+ "updated": "2026-12-30T08:37:26.095Z",
  "water": {
   "rhein": {
-   "flow": 613.45,
+   "flow": 595.95,
    "temp": null,
-   "time": "2026-12-30T01:20:00.000Z"
+   "time": "2026-12-30T08:20:00.000Z"
   },
   "thunersee": {
-   "temp": 7.9,
+   "temp": 7.6,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-30T01:20:00.000Z"
+   "time": "2026-12-30T08:20:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
-    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-    "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+    "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+    "summary": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
     "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T01:21:28.000Z"
+    "time": "2026-12-30T07:34:28.000Z"
    },
    {
-    "title": "UK 'can't support' US strikes on Cuba, says Burnham",
-    "summary": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
-    "link": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T15:51:58.000Z"
+    "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+    "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+    "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T01:33:11.000Z"
+   },
+   {
+    "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+    "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+    "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T21:34:32.000Z"
    },
    {
     "title": "Google says cutting-edge AI code stolen in Christmas hack",
     "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
     "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T01:21:01.000Z"
+    "time": "2026-12-30T03:43:45.000Z"
    },
    {
-    "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
-    "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
-    "link": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T16:09:29.000Z"
+    "title": "Philomena Lee, whose 50-year search for son inspired Oscar-nominated film, dies aged 93",
+    "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+    "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T05:07:00.000Z"
    },
    {
-    "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-    "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
-    "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T16:44:33.000Z"
+    "title": "The end of the world? Why some experts are worried - and others aren't",
+    "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+    "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T01:03:49.000Z"
    },
    {
     "title": "Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion",
@@ -51,40 +57,34 @@
     "time": "2026-12-29T23:45:50.000Z"
    },
    {
-    "title": "Harry Potter series reaches 46.8m global viewers, HBO owners say",
-    "summary": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
-    "link": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T11:27:13.000Z"
-   },
-   {
-    "title": "'Giant of Northern Soul' DJ Russ Winstanley dies",
+    "title": "'Giant of Northern Soul' Russ Winstanley dies",
     "summary": "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.",
     "link": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T22:12:18.000Z"
+    "time": "2026-12-30T08:32:08.000Z"
    },
    {
-    "title": "Tribute to dad stabbed outside home on Christmas Day",
-    "summary": "David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.",
-    "link": "https://www.bbc.co.uk/news/articles/crd6653ew5eno?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T16:06:35.000Z"
+    "title": "Newly released government files show concerns over George Best's funeral funding",
+    "summary": "BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.",
+    "link": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T01:20:21.000Z"
    },
    {
-    "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-    "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-    "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T23:46:29.000Z"
+    "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
+    "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+    "link": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T16:09:29.000Z"
    },
    {
-    "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-    "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-    "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T17:54:00.000Z"
+    "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+    "summary": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
+    "link": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T05:02:01.000Z"
    },
    {
-    "title": "US strike on Havana in maps and images",
-    "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
-    "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T13:34:52.000Z"
+    "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+    "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
+    "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T07:09:20.000Z"
    }
   ],
   "twenty": [
@@ -105,7 +105,7 @@
     "time": "2026-12-29T09:10:14.000Z"
    },
    {
-    "title": "Christian Eichner takes over FCB – contract until summer 2029",
+    "title": "Christian Eichner takes over the FCB – contract until summer 2029",
     "titleDe": "Christian Eichner übernimmt den FCB – Vertrag bis Sommer 2029",
     "translated": true,
     "summary": "",
