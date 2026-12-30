@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-29T20:26:17.663Z",
+ "updated": "2026-12-30T01:33:42.190Z",
  "water": {
   "rhein": {
-   "flow": 569.91,
+   "flow": 613.45,
    "temp": null,
-   "time": "2026-12-29T20:10:00.000Z"
+   "time": "2026-12-30T01:20:00.000Z"
   },
   "thunersee": {
    "temp": 7.9,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-29T20:10:00.000Z"
+   "time": "2026-12-30T01:20:00.000Z"
   }
  },
  "news": {
@@ -18,13 +18,19 @@
     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
     "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
     "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T19:53:33.000Z"
+    "time": "2026-12-30T01:21:28.000Z"
    },
    {
     "title": "UK 'can't support' US strikes on Cuba, says Burnham",
     "summary": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
     "link": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-29T15:51:58.000Z"
+   },
+   {
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T01:21:01.000Z"
    },
    {
     "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
@@ -39,16 +45,10 @@
     "time": "2026-12-29T16:44:33.000Z"
    },
    {
-    "title": "Discount retailer Poundstretcher on brink of administration",
-    "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-    "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T16:18:28.000Z"
-   },
-   {
-    "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
-    "summary": "The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to \"smash the gangs\".",
-    "link": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T05:48:49.000Z"
+    "title": "Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion",
+    "summary": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T23:45:50.000Z"
    },
    {
     "title": "Harry Potter series reaches 46.8m global viewers, HBO owners say",
@@ -57,10 +57,10 @@
     "time": "2026-12-29T11:27:13.000Z"
    },
    {
-    "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
-    "summary": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T13:57:24.000Z"
+    "title": "'Giant of Northern Soul' DJ Russ Winstanley dies",
+    "summary": "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.",
+    "link": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T22:12:18.000Z"
    },
    {
     "title": "Tribute to dad stabbed outside home on Christmas Day",
@@ -69,16 +69,16 @@
     "time": "2026-12-29T16:06:35.000Z"
    },
    {
+    "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+    "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+    "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T23:46:29.000Z"
+   },
+   {
     "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
     "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
     "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-29T17:54:00.000Z"
-   },
-   {
-    "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-    "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-    "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T11:19:52.000Z"
    },
    {
     "title": "US strike on Havana in maps and images",
@@ -176,6 +176,11 @@
     "time": "2026-12-28T19:47:10.000Z"
    },
    {
+    "title": "Ulster wing Baloucoune out after hand surgery",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmn004ryp2n8o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T15:10:18.000Z"
+   },
+   {
     "title": "Scotland's Brown and McBeth to exit Glasgow in summer",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cq4ggx1rxpzjo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-29T10:34:42.000Z"
@@ -196,24 +201,14 @@
     "time": "2026-12-28T08:08:02.000Z"
    },
    {
-    "title": "Munster defeat Leinster in gruelling affair",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmp33we756kpo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T21:45:36.000Z"
-   },
-   {
-    "title": "Ulster beat Connacht in festive derby to extend run",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cxzddln95vn7o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T19:35:56.000Z"
+    "title": "Glasgow edge tight 1872 Cup tussle to go top of URC",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yyvg2z90yo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-27T17:16:53.000Z"
    }
   ]
  },
  "cricket": {
-  "live": [
-   {
-    "title": "South Africa 247/10 & 428/10 v England 217/10 & 267/10 *",
-    "link": "https://www.cricinfo.com/ci/engine/match/1525672.html?CMP=OTC-RSS"
-   }
-  ],
+  "live": [],
   "headlines": [
    {
     "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
