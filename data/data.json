@@ -1,90 +1,90 @@
 {
- "updated": "2026-12-30T08:37:26.095Z",
+ "updated": "2026-12-30T16:56:51.471Z",
  "water": {
   "rhein": {
-   "flow": 595.95,
+   "flow": 609.26,
    "temp": null,
-   "time": "2026-12-30T08:20:00.000Z"
+   "time": "2026-12-30T16:40:00.000Z"
   },
   "thunersee": {
-   "temp": 7.6,
+   "temp": 7.9,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-30T08:20:00.000Z"
+   "time": "2026-12-30T16:40:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
-    "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-    "summary": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T07:34:28.000Z"
+    "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+    "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+    "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T16:12:12.000Z"
    },
    {
-    "title": "Cuba backlash at UN meeting puts distance between US and European allies",
-    "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
-    "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T01:33:11.000Z"
+    "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+    "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T16:25:19.000Z"
    },
    {
-    "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-    "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-    "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T21:34:32.000Z"
+    "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+    "summary": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
+    "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T13:02:34.000Z"
    },
    {
-    "title": "Google says cutting-edge AI code stolen in Christmas hack",
-    "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T03:43:45.000Z"
+    "title": "New UK-funded French task force to target small boat crossings from remote spots",
+    "summary": "The unit has been created to stop boats in remote areas amid fears that gangs will move operations.",
+    "link": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T08:27:38.000Z"
    },
    {
-    "title": "Philomena Lee, whose 50-year search for son inspired Oscar-nominated film, dies aged 93",
+    "title": "Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'",
+    "summary": "David Parkes, together with his wife and son, are indefinitely banned from keeping animals.",
+    "link": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T16:55:03.000Z"
+   },
+   {
+    "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
+    "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+    "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T13:29:04.000Z"
+   },
+   {
+    "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+    "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+    "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T16:27:31.000Z"
+   },
+   {
+    "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
     "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
     "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T05:07:00.000Z"
+    "time": "2026-12-30T13:03:45.000Z"
    },
    {
-    "title": "The end of the world? Why some experts are worried - and others aren't",
-    "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
-    "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T01:03:49.000Z"
+    "title": "Man charged with murder of his mother in south-east London",
+    "summary": "Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.",
+    "link": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T15:34:27.000Z"
    },
    {
-    "title": "Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion",
-    "summary": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.",
-    "link": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T23:45:50.000Z"
+    "title": "Meta's chief AI officer apologises for using slur and calling humans 'stupid'",
+    "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+    "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T15:32:19.000Z"
    },
    {
-    "title": "'Giant of Northern Soul' Russ Winstanley dies",
-    "summary": "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.",
-    "link": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T08:32:08.000Z"
+    "title": "Santos goalkeeper and baby son die in speedboat accident",
+    "summary": "Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T08:23:09.000Z"
    },
    {
-    "title": "Newly released government files show concerns over George Best's funeral funding",
-    "summary": "BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.",
-    "link": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T01:20:21.000Z"
-   },
-   {
-    "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
-    "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
-    "link": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T16:09:29.000Z"
-   },
-   {
-    "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
-    "summary": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
-    "link": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T05:02:01.000Z"
-   },
-   {
-    "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-    "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
-    "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T07:09:20.000Z"
+    "title": "Stolen Christmas presents tracked down by police and returned within two hours",
+    "summary": "The Bishop Auckland family's haul was returned on Christmas Day, according to Durham Police.",
+    "link": "https://www.bbc.co.uk/news/articles/cm79982l7r3yo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T10:54:22.000Z"
    }
   ],
   "twenty": [
@@ -97,15 +97,15 @@
     "time": "2026-12-29T16:57:27.000Z"
    },
    {
-    "title": "Basel: Unknown dead people from the Rhine – police now show a photo of the 70-year-old woman",
-    "titleDe": "Basel: Unbekannte Tote aus dem Rhein – Polizei zeigt jetzt Foto der rund 70-jährigen Frau",
+    "title": "Mare intentionally injured in pasture in Weil am Rhein – police are looking for witnesses and videos",
+    "titleDe": "Stute auf Weide in Weil am Rhein absichtlich verletzt – Polizei sucht Zeugen und Videos",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU01mOHV5Z1ZwXzN4Q29paFYzVjVkTFQwdXNnTnF0bTZkZ0EtM2dCWmRvbjRqM3N6T2liek1HczBOUnpiME5iUlV0VVUyUGVuUFd1SDdHMllIWWFxVzJBNWNlZmxJMDlfc1FvaHdEa1BpeEE1ZTNDeDFNUzdjemlRMDVaelhxSEQ0TldlQ2tfYTVpaXQwUnAxaFMwR1djMWcyV1lEMEQtZUVkekU?oc=5",
-    "time": "2026-12-29T09:10:14.000Z"
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOak5acG9fN3h6Z0R1WHZLVUZ5THVfS183bDVyQkp3RVo5bHFIOGhBd2wzdG1NQXFOQjdDWFhZTzNsYng2djVnX3hsaTVSbUU2QTVtME9SVGZBUWpEdWM2MmpiQ1dSYjhpdHk2bDJHLVpDMWc3TmNEQzV5VnFwVnp1YnItOWlpYWk2dmlfRXdOZ3ZiYlk4SUR6cXp1ck92RmI1aFQ3OVBEUml1bjhrTkVuSG54Nl9EMTQ?oc=5",
+    "time": "2026-12-29T18:34:46.000Z"
    },
    {
-    "title": "Christian Eichner takes over the FCB – contract until summer 2029",
+    "title": "Christian Eichner takes over FCB – contract until summer 2029",
     "titleDe": "Christian Eichner übernimmt den FCB – Vertrag bis Sommer 2029",
     "translated": true,
     "summary": "",
@@ -129,12 +129,12 @@
     "time": "2026-12-29T12:35:27.000Z"
    },
    {
-    "title": "Bus stop busi from Füllinsdorf BL is now also a star in Taiwan, China and the USA",
-    "titleDe": "Bushaltestellen-Büsi aus Füllinsdorf BL ist jetzt auch in Taiwan, China und den USA ein Star",
+    "title": "24-hour Migros in Herisau: Young couple moves away because of noise in the parking lot",
+    "titleDe": "24-Stunden-Migros in Herisau: Junges Paar zieht wegen Lärm auf dem Parkplatz weg",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRElNNEFBRmhpcnVINzZvZmdsR2JIc3RxSmk5VzF1YTJwa1B6TEdRMFFKLTRpYXNCa2x5Q0ZSa2tNUnpqUlkzM3o2MFk4cVBoWFNtQXE0aVIxN3RjZTdvY2swUHhjcktuLUlIeFBDaldNUnFGOWxYdmJtTXZTNlRfX3ZoS19OTlBGLWZmTWxqUFgzS2ViZ3ZFUTBYSGZnbDk3XzdRR1RXVkR5RWdxY2tqVw?oc=5",
-    "time": "2026-12-27T12:37:09.000Z"
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWlBIYmo1ejN4TWJIS3dLLXpLWkV0WE5MemFJM0M1SG9PQ0NLZmp6aUY3NG5xeVhlSXZObFZaZVY0NWhKNG5RT201RkgzaG14YWl0bkt4aU15S1FuSHpxMGVFa2tCa3NvdWtoc3k2RjRzZGd1Q0I3dm52TDhGMFhPREhGRjcza3FFMS1aZ2l5djBTT2Nub3BicVA4YzdlMGdjLUhhSXByTzdoMnlKYkxz?oc=5",
+    "time": "2026-12-29T10:57:34.000Z"
    },
    {
     "title": "“I hardly eat meat in Switzerland because it’s not halal.”",
@@ -143,14 +143,6 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc05JZFJUNjY0aFl5Z0ZhYUZnZUZNbmJaRFhYSXk1b2xidk9rWXJYbUVrOUVTY1dhaU5peTBBMnZFSThTM2I3VXg0aDl4NFF0UnZtTUlCSnlwNkwxc1lVcGRWVXZFLUhETHJSTFpSdklTams3bXI0VFg4a0FJWTlPYlZyUHhlRGpoMWh4Sm5XNE1zUjhaYzk3czd6b1ByMHFSb3NST1RMYw?oc=5",
     "time": "2026-12-27T19:47:30.000Z"
-   },
-   {
-    "title": "24-hour Migros in Herisau: Young couple moves away because of noise in the parking lot",
-    "titleDe": "24-Stunden-Migros in Herisau: Junges Paar zieht wegen Lärm auf dem Parkplatz weg",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWlBIYmo1ejN4TWJIS3dLLXpLWkV0WE5MemFJM0M1SG9PQ0NLZmp6aUY3NG5xeVhlSXZObFZaZVY0NWhKNG5RT201RkgzaG14YWl0bkt4aU15S1FuSHpxMGVFa2tCa3NvdWtoc3k2RjRzZGd1Q0I3dm52TDhGMFhPREhGRjcza3FFMS1aZ2l5djBTT2Nub3BicVA4YzdlMGdjLUhhSXByTzdoMnlKYkxz?oc=5",
-    "time": "2026-12-29T10:57:34.000Z"
    },
    {
     "title": "Horoscope",
@@ -166,9 +158,24 @@
   "matches": [],
   "headlines": [
    {
+    "title": "Sale flanker Ben Curry extends contract",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm200l02y96zo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T12:55:13.000Z"
+   },
+   {
+    "title": "Ulster's Henderson feels hip issues are behind him",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c85yy4y9v97vo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T12:59:20.000Z"
+   },
+   {
     "title": "Misfiring Bath, a Bristol bolter and restart skullduggery - Prem talking points",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr442zwnqw6o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-29T10:34:07.000Z"
+   },
+   {
+    "title": "Ireland's Casey says he has not yet hit potential",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c9144jvp3vyyo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T10:25:02.000Z"
    },
    {
     "title": "McParland hat-trick helps Northampton past Harlequins",
@@ -189,27 +196,17 @@
     "title": "Tigers ransack Bath to storm back to top of Prem",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-27T20:27:08.000Z"
-   },
-   {
-    "title": "Welsh rugby's reasons to be optimistic in 2027",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmgqq8d7y5glo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T04:28:56.000Z"
-   },
-   {
-    "title": "Slade impresses on Exeter landmark with winning kick",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cv62278wkxl4o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T08:08:02.000Z"
-   },
-   {
-    "title": "Glasgow edge tight 1872 Cup tussle to go top of URC",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yyvg2z90yo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-27T17:16:53.000Z"
    }
   ]
  },
  "cricket": {
   "live": [],
   "headlines": [
+   {
+    "title": "England to discuss moving Root & Brook up order",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T12:00:07.000Z"
+   },
    {
     "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
@@ -219,11 +216,6 @@
     "title": "Fleming 'learning a lot' from 'different' Brook",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-29T14:35:57.000Z"
-   },
-   {
-    "title": "England crumble to huge defeat in second Test",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T13:15:53.000Z"
    },
    {
     "title": "A collective top-order disappointment - SA-England player ratings",
@@ -241,14 +233,14 @@
     "time": "2026-12-29T15:11:28.000Z"
    },
    {
+    "title": "England crumble to huge defeat in second Test",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T13:15:53.000Z"
+   },
+   {
     "title": "Stokesian Sonny shows he can handle the heat",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-28T19:06:37.000Z"
-   },
-   {
-    "title": "England call up spinner Leach for third Test",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T09:00:58.000Z"
    }
   ]
  },
