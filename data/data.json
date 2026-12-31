@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-30T22:45:02.731Z",
+ "updated": "2026-12-31T03:39:45.911Z",
  "water": {
   "rhein": {
-   "flow": 633.66,
+   "flow": 543.69,
    "temp": null,
-   "time": "2026-12-30T22:30:00.000Z"
+   "time": "2026-12-31T03:30:00.000Z"
   },
   "thunersee": {
    "temp": 7.9,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-30T22:30:00.000Z"
+   "time": "2026-12-31T03:30:00.000Z"
   }
  },
  "news": {
@@ -18,7 +18,7 @@
     "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
     "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
     "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T22:30:05.000Z"
+    "time": "2026-12-30T23:56:58.000Z"
    },
    {
     "title": "Mums who pushed for online safety changes get New Year Honours",
@@ -33,10 +33,28 @@
     "time": "2026-12-30T21:03:27.000Z"
    },
    {
-    "title": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
-    "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
-    "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T18:33:47.000Z"
+    "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+    "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+    "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T00:07:05.000Z"
+   },
+   {
+    "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
+    "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+    "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-30T20:19:05.000Z"
+   },
+   {
+    "title": "The dogs that survived a house of 'horror' and found loving homes",
+    "summary": "Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry.",
+    "link": "https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T00:03:27.000Z"
+   },
+   {
+    "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+    "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
+    "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T00:10:50.000Z"
    },
    {
     "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
@@ -45,10 +63,10 @@
     "time": "2026-12-30T16:12:12.000Z"
    },
    {
-    "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
-    "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
-    "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T20:19:05.000Z"
+    "title": "California's Rose Parade postponed for first time ever over relentless storm",
+    "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T02:19:56.000Z"
    },
    {
     "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
@@ -63,39 +81,13 @@
     "time": "2026-12-30T19:17:46.000Z"
    },
    {
-    "title": "Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'",
-    "summary": "David Parkes, together with his wife and son, are indefinitely banned from keeping animals.",
-    "link": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T16:55:03.000Z"
-   },
-   {
-    "title": "Brazilian goalkeeper Diogenes and his baby son die in speedboat accident",
-    "summary": "Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T08:23:09.000Z"
-   },
-   {
     "title": "Meta's chief AI officer apologises for using slur and calling humans 'stupid'",
     "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
     "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-30T15:32:19.000Z"
-   },
-   {
-    "title": "'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help",
-    "summary": "Three commandos were on an afternoon hike in Eryri National Park, also known as Snowdonia, when they heard a cry of “help”.",
-    "link": "https://www.bbc.co.uk/news/articles/cwm22j2y36jyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T13:11:10.000Z"
    }
   ],
   "twenty": [
-   {
-    "title": "“Give me your cell phone!”: Bachelorette Ariel and Jan get personal on their date in Basel",
-    "titleDe": "«Gib mir mal dein Handy!»: Bachelorette Ariel und Jan werden beim Date in Basel persönlich",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWUEtMmtMcXI4aWFSMzdGcDZBY1FuU2txcDNKQ0JJSHJvZkgwSnU0M1M4c1A0emZ3N2hmR29FaG83b0pGX0NZanRqN2cyZ25CNjZYSmdCeG1raHRlenNERWlfNWFBU2FZTVFuRDh1djhWcjVRckZGa2Q4dER0RVFseTJOUnBXaUQzQ0R6bXZEaUpxXzNNRHh3d2ZxOA?oc=5",
-    "time": "2026-12-30T17:47:53.000Z"
-   },
    {
     "title": "Maggots, rats, smelly chicken: Kleinbasel restaurant repeatedly failed inspections",
     "titleDe": "Maden, Ratten, stinkendes Poulet: Kleinbasler Restaurant fiel bei Kontrollen immer wieder durch",
@@ -103,6 +95,14 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONG5TaFJmMGNsR1hTU3BidDZ2WEVoZENoLVRseGhWaE1FdGZjZ0ctbFVacU1KVm0wZUJ1UmlTZzdnMDQ4V2tHVkRqUkE0UjBUOUYyRWQ4QjhHemxVSXlZYmYxSXU4a1FkZURTQnhlaGNySjVPYzU3VTREYVRud3hWZ0RRZjd2SnQ5NUZpblZ3RThhTTVVS01YR0RQUlZwNzBMWTgxZg?oc=5",
     "time": "2026-12-29T16:57:27.000Z"
+   },
+   {
+    "title": "Mare intentionally injured in pasture in Weil am Rhein – police are looking for witnesses and videos",
+    "titleDe": "Stute auf Weide in Weil am Rhein absichtlich verletzt – Polizei sucht Zeugen und Videos",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOak5acG9fN3h6Z0R1WHZLVUZ5THVfS183bDVyQkp3RVo5bHFIOGhBd2wzdG1NQXFOQjdDWFhZTzNsYng2djVnX3hsaTVSbUU2QTVtME9SVGZBUWpEdWM2MmpiQ1dSYjhpdHk2bDJHLVpDMWc3TmNEQzV5VnFwVnp1YnItOWlpYWk2dmlfRXdOZ3ZiYlk4SUR6cXp1ck92RmI1aFQ3OVBEUml1bjhrTkVuSG54Nl9EMTQ?oc=5",
+    "time": "2026-12-29T18:34:46.000Z"
    },
    {
     "title": "Christian Eichner takes over FCB – contract until summer 2029",
@@ -150,9 +150,9 @@
   "matches": [],
   "headlines": [
    {
-    "title": "Rugby Union Weekly: Team of the Year",
-    "link": "https://www.bbc.co.uk/sounds/play/p0pwc351?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T01:00:00.000Z"
+    "title": "Rugby Union Weekly",
+    "link": "https://www.bbc.co.uk/sounds/play/p0pwqh8r?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T01:00:00.000Z"
    },
    {
     "title": "Sale flanker Ben Curry extends contract",
