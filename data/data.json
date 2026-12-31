@@ -1,42 +1,36 @@
 {
- "updated": "2026-12-31T12:10:46.574Z",
+ "updated": "2026-12-31T20:10:51.089Z",
  "water": {
   "rhein": {
-   "flow": 629.49,
+   "flow": 667.59,
    "temp": null,
-   "time": "2026-12-31T12:00:00.000Z"
+   "time": "2026-12-31T20:00:00.000Z"
   },
   "thunersee": {
-   "temp": 7.8,
+   "temp": 8,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-31T12:00:00.000Z"
+   "time": "2026-12-31T20:00:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
-    "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
-    "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.",
-    "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T23:56:58.000Z"
-   },
-   {
-    "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
-    "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+    "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+    "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
     "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T11:19:18.000Z"
+    "time": "2026-12-31T17:53:40.000Z"
    },
    {
-    "title": "Trump signs legislation to ban Chinese cars from US market",
-    "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T07:20:23.000Z"
+    "title": "'This is no way to live': Cubans call for change after US strikes",
+    "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
+    "link": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T17:51:20.000Z"
    },
    {
-    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-    "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T08:35:33.000Z"
+    "title": "Child killer Mary Bell has died, BBC understands",
+    "summary": "Bell killed two toddlers, Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.",
+    "link": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T20:04:20.000Z"
    },
    {
     "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
@@ -45,56 +39,62 @@
     "time": "2026-12-31T10:11:44.000Z"
    },
    {
-    "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-    "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+    "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+    "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
+    "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T12:34:04.000Z"
+   },
+   {
+    "title": "Trump signs legislation to ban Chinese cars from US market",
+    "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T07:20:23.000Z"
+   },
+   {
+    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+    "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+    "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T12:33:17.000Z"
+   },
+   {
+    "title": "Mother found dead at Dulwich home helped women flee violence, family say",
+    "summary": "Melanie Carew's family say she \"always believed in the best of people\", after her death on Monday.",
+    "link": "https://www.bbc.co.uk/news/articles/cqvggpd251g3o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T15:45:42.000Z"
+   },
+   {
+    "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+    "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
     "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T11:25:36.000Z"
+    "time": "2026-12-31T20:05:30.000Z"
    },
    {
-    "title": "Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day",
-    "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
-    "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T04:15:32.000Z"
+    "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+    "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+    "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T17:09:13.000Z"
    },
    {
-    "title": "England's record-breaking coastal path facing rerouting in battle with sea",
-    "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
-    "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T00:10:50.000Z"
+    "title": "Wildcats breed in England for first time in a century",
+    "summary": "The critically endangered species has been spotted after being released in Somerset in 2025.",
+    "link": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T16:30:59.000Z"
    },
    {
-    "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-    "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
-    "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T11:08:35.000Z"
-   },
-   {
-    "title": "Household energy bills forecast to fall in spring - but by just 1%",
-    "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-    "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T09:21:59.000Z"
-   },
-   {
-    "title": "The dogs that survived a house of 'horror' and found loving homes",
-    "summary": "Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry.",
-    "link": "https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T00:03:27.000Z"
-   },
-   {
-    "title": "'I started a petition as a worried mum' - honours for social media campaigners",
-    "summary": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
-    "link": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T22:32:39.000Z"
+    "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+    "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.",
+    "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T18:12:13.000Z"
    }
   ],
   "twenty": [
    {
-    "title": "“Give me your cell phone!”: Bachelorette Ariel and Jan get personal on their date in Basel",
-    "titleDe": "«Gib mir mal dein Handy!»: Bachelorette Ariel und Jan werden beim Date in Basel persönlich",
+    "title": "Heavy smoke development in Aesch BL: Fire brigade on duty, streets around burning car repair shop closed",
+    "titleDe": "Starke Rauchentwicklung in Aesch BL: Feuerwehr im Einsatz, Strassen rund um brennende Autowerkstatt gesperrt",
     "translated": true,
     "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWUEtMmtMcXI4aWFSMzdGcDZBY1FuU2txcDNKQ0JJSHJvZkgwSnU0M1M4c1A0emZ3N2hmR29FaG83b0pGX0NZanRqN2cyZ25CNjZYSmdCeG1raHRlenNERWlfNWFBU2FZTVFuRDh1djhWcjVRckZGa2Q4dER0RVFseTJOUnBXaUQzQ0R6bXZEaUpxXzNNRHh3d2ZxOA?oc=5",
-    "time": "2026-12-30T17:47:53.000Z"
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcV9mX3lHQjFVSnM0VXRxTVg4T3B3bUNSUWhjOW94dU5GVzNYM1gtMEFtS0hSQ1lMbEo0RkJlUkJTOFRmM0kxcExlZWFMTlRIV2FxYmRMSzAteVctTTJfcjNUN2F4Qnc0ajEwNDZMeHQ2NG1KOXRHQ1pNQVVObWlXS3pwRktOWGFQQ0hNdU95NFNDNC1ic0R6aTFQNlp3Vmg1WHZN?oc=5",
+    "time": "2026-12-31T12:32:34.000Z"
    },
    {
     "title": "Maggots, rats, smelly chicken: Kleinbasel restaurant repeatedly failed inspections",
@@ -105,20 +105,28 @@
     "time": "2026-12-29T16:57:27.000Z"
    },
    {
-    "title": "Studied to be a teacher, now FCB coach: Who is Christian Eichner?",
-    "titleDe": "Lehramt studiert, jetzt FCB-Trainer: Wer ist Christian Eichner?",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUUxGN1BlTEpiRFl3SjdsV1dKZmc1WUJ1SmNYSE1NbDNGb2tUVi1jUHJJMFVWTHRHcEpzbUZraEQ2RFJ2akJKd2NxZmtWWlN4YWM0dGV4Z2xvWUhERi12QWlJd0ttTjdQVjYzS1ltSUpLY0ptcWV4OTRUb3Q3cUVlUjZKNHAyRi1QcVlpSi1YOVF4TWtxZExodTJZY2c5cEU?oc=5",
-    "time": "2026-12-28T16:49:19.000Z"
-   },
-   {
     "title": "Explosions and shots: The trail of the Gen-Z mafia leads to Aargau",
     "titleDe": "Explosionen und Schüsse: Spur der Gen-Z-Mafia führt ins Aargau",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ2s1UjFoWWx0NTl1WWFCTjZTMXRIbC10eDJnWVhaQ0hCUlBfT0Z0c1Q0TUU2Yy1OY0pFZUdZUi1tYW9mc2ZCdktGdlMzUDJNT19YOWdhcUZuMlAzaVJUTi0yeFN4M1ZHUlBGTUNJY3g1eDY2bjJhbXZqbXpHMVRtN1FyaHpBM1BSRW43cUlOcENFS3NJbVcw?oc=5",
     "time": "2026-12-29T12:35:27.000Z"
+   },
+   {
+    "title": "“Quite a regular event”: storm warning for Switzerland",
+    "titleDe": "«Recht ordentliches Ereignis»: Sturmwarnung für die Schweiz",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRnNaSFI0WkdzVmxnMXdtenZHb1dUUWhWWTlaa0VQWXFkWF9kWnprU09yQ0c3anpTTzk5SVBKbFhPUFRjUWlNUWotbDhYNHpRR0xuNWhseGY3MTFQVVBYVGt6Q3Q0X0NtRjRMWHdUTjJXQ3diRDJ0Njc4R1otemxoc1p4UzUybmtvOGFGMGY5T2RCLVJnaUF4MXRHaXdrYlhEbG9mV09DdnppdHFZcXBpZVJDT2k?oc=5",
+    "time": "2026-12-30T14:43:18.000Z"
+   },
+   {
+    "title": "Storm warning level 4: There is a risk of gusts of up to 160 km/h in eastern and central Switzerland",
+    "titleDe": "Sturmwarnung der Stufe 4: In der Ost- und Innerschweiz drohen Böen bis 160 km/h",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOF90NWNTRmR3S0U5ZG55US0yLXZSaHFQNF8xWURzOHRpRVFlVlN2Mmhrd0Z1ay1mUkQyemZodHFMWGswV01CSkpzT0FoVFkwd2VOQ1M1MjlTRzNadC0tbXdjMzJLbHFqQ0x2RUp6bkFRdnZWbWJiekFqV25IeU9FUU5wb1RaZFZranFmRmt6bHJaZlhXYjdWeGp4dVp4cTljZEN2RndQTTF3SEJ2NE5SNVhQNG9HNTA?oc=5",
+    "time": "2026-12-31T12:42:07.000Z"
    },
    {
     "title": "24-hour Migros in Herisau: Young couple moves away because of noise in the parking lot",
@@ -147,9 +155,29 @@
     "time": "2026-12-31T11:55:47.000Z"
    },
    {
+    "title": "WRU optimistic but expects more financial losses",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cjvggp1k74zyo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T12:03:05.000Z"
+   },
+   {
     "title": "Rugby Union Weekly",
     "link": "https://www.bbc.co.uk/sounds/play/p0pwqh8r?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-31T01:00:00.000Z"
+   },
+   {
+    "title": "How the Welsh clubs line up in derbies to start 2027",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c3rrr0vlj1weo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T14:00:33.000Z"
+   },
+   {
+    "title": "MacGinty back for Bristol's New Year's Day trip to Gloucester",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmn8891yl435o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T13:42:53.000Z"
+   },
+   {
+    "title": "Augustus returns to face Leinster - URC team news",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c5744z3lxm00o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T14:29:36.000Z"
    },
    {
     "title": "Captain McGuigan signs new deal at Newcastle",
@@ -157,29 +185,9 @@
     "time": "2026-12-31T11:47:10.000Z"
    },
    {
-    "title": "Sale flanker Ben Curry extends contract",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm200l02y96zo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T12:55:13.000Z"
-   },
-   {
     "title": "I expected more from Scarlets squad - boss Davies",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cxr55d4j9vnno?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-30T17:22:50.000Z"
-   },
-   {
-    "title": "Ulster's Henderson feels hip issues are behind him",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c85yy4y9v97vo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T12:59:20.000Z"
-   },
-   {
-    "title": "Misfiring Bath, a Bristol bolter and restart skullduggery - Prem talking points",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr442zwnqw6o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T10:34:07.000Z"
-   },
-   {
-    "title": "Ireland's Casey says he has not yet hit potential",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c9144jvp3vyyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T10:25:02.000Z"
    }
   ]
  },
@@ -212,19 +220,19 @@
     "time": "2026-12-29T13:06:40.000Z"
    },
    {
-    "title": "Test Match Special Podcast",
-    "link": "https://www.bbc.co.uk/sounds/play/p0pwk2h8?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T16:11:00.000Z"
-   },
-   {
     "title": "South Africa's Markram fined after bat hits fan",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-29T15:11:28.000Z"
    },
    {
-    "title": "England crumble to huge defeat in second Test",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T13:15:53.000Z"
+    "title": "Test Match Special Podcast",
+    "link": "https://www.bbc.co.uk/sounds/play/p0pwk2h8?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-29T16:11:00.000Z"
+   },
+   {
+    "title": "Stokesian Sonny shows he can handle the heat",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-28T19:06:37.000Z"
    }
   ]
  },
