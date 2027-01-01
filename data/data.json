@@ -1,36 +1,66 @@
 {
- "updated": "2027-01-01T09:39:23.309Z",
+ "updated": "2027-01-01T18:07:27.676Z",
  "water": {
   "rhein": {
-   "flow": 659.99,
+   "flow": 655.16,
    "temp": null,
-   "time": "2027-01-01T09:30:00.000Z"
+   "time": "2027-01-01T17:50:00.000Z"
   },
   "thunersee": {
-   "temp": 7.3,
+   "temp": 7.4,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2027-01-01T09:30:00.000Z"
+   "time": "2027-01-01T17:50:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
-    "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
-    "summary": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
-    "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T22:01:34.000Z"
-   },
-   {
-    "title": "Energy bills rise for millions as higher prices kick in",
-    "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+    "title": "Energy bills rise for millions as price cap jumps by 26%",
+    "summary": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.",
     "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T09:24:42.000Z"
+    "time": "2027-01-01T10:43:50.000Z"
    },
    {
-    "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
-    "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
-    "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T09:03:55.000Z"
+    "title": "Watch: BBC reports from inside Havana shipyard targeted by US strikes",
+    "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+    "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T17:12:38.000Z"
+   },
+   {
+    "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+    "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+    "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T17:37:50.000Z"
+   },
+   {
+    "title": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
+    "summary": "The Ukrainian military says six civilians have been killed since the 48-hour truce began on Wednesday evening.",
+    "link": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T14:22:43.000Z"
+   },
+   {
+    "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+    "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+    "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T15:21:46.000Z"
+   },
+   {
+    "title": "In pictures: World rings in new year with spectacular celebrations",
+    "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+    "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T11:47:07.000Z"
+   },
+   {
+    "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+    "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T16:22:45.000Z"
+   },
+   {
+    "title": "Teen dies after car carrying seven people crashes",
+    "summary": "Police make five arrests in connection with the crash in the early hours of New Year's Day.",
+    "link": "https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T12:26:53.000Z"
    },
    {
     "title": "Lifelong smoking ban for under-18s starts in UK",
@@ -39,52 +69,22 @@
     "time": "2027-01-01T00:03:29.000Z"
    },
    {
-    "title": "Two arrested after man dies in Slough triple stabbing",
-    "summary": "Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T06:39:10.000Z"
+    "title": "Man arrested over attempted rape of girl, 14",
+    "summary": "A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.",
+    "link": "https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T15:33:11.000Z"
    },
    {
-    "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
-    "summary": "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.",
-    "link": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T02:07:11.000Z"
+    "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+    "summary": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
+    "link": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T13:48:33.000Z"
    },
    {
-    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T04:10:27.000Z"
-   },
-   {
-    "title": "Child killer Mary Bell has died",
-    "summary": "Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.",
-    "link": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T21:54:34.000Z"
-   },
-   {
-    "title": "'They only want change' - One Cuban's hope for the future of the island",
-    "summary": "The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.",
-    "link": "https://www.bbc.co.uk/news/videos/c6j99epwepd4o?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T02:05:31.000Z"
-   },
-   {
-    "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-    "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T07:50:49.000Z"
-   },
-   {
-    "title": "Stop young people being 'left behind', archbishop to say in new year speech",
-    "summary": "Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.",
-    "link": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T00:23:20.000Z"
-   },
-   {
-    "title": "Weekly quiz: Which famous location does this puppy call his new home?",
-    "summary": "How much attention did you pay to what happened in the world over the past seven days?",
-    "link": "https://www.bbc.co.uk/news/articles/cqlyyw01jx87o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T17:03:13.000Z"
+    "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+    "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
+    "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T14:39:55.000Z"
    }
   ],
   "twenty": [
@@ -97,28 +97,28 @@
     "time": "2026-12-31T12:32:34.000Z"
    },
    {
-    "title": "Maggots, rats, smelly chicken: Kleinbasel restaurant repeatedly failed inspections",
-    "titleDe": "Maden, Ratten, stinkendes Poulet: Kleinbasler Restaurant fiel bei Kontrollen immer wieder durch",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONG5TaFJmMGNsR1hTU3BidDZ2WEVoZENoLVRseGhWaE1FdGZjZ0ctbFVacU1KVm0wZUJ1UmlTZzdnMDQ4V2tHVkRqUkE0UjBUOUYyRWQ4QjhHemxVSXlZYmYxSXU4a1FkZURTQnhlaGNySjVPYzU3VTREYVRud3hWZ0RRZjd2SnQ5NUZpblZ3RThhTTVVS01YR0RQUlZwNzBMWTgxZg?oc=5",
-    "time": "2026-12-29T16:57:27.000Z"
-   },
-   {
-    "title": "Explosions and shots: The trail of the Gen-Z mafia leads to Aargau",
-    "titleDe": "Explosionen und Schüsse: Spur der Gen-Z-Mafia führt ins Aargau",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ2s1UjFoWWx0NTl1WWFCTjZTMXRIbC10eDJnWVhaQ0hCUlBfT0Z0c1Q0TUU2Yy1OY0pFZUdZUi1tYW9mc2ZCdktGdlMzUDJNT19YOWdhcUZuMlAzaVJUTi0yeFN4M1ZHUlBGTUNJY3g1eDY2bjJhbXZqbXpHMVRtN1FyaHpBM1BSRW43cUlOcENFS3NJbVcw?oc=5",
-    "time": "2026-12-29T12:35:27.000Z"
-   },
-   {
     "title": "News & Events from December 19, 2026",
     "titleDe": "Nachrichten & Ereignisse vom 19. Dezember 2026",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5scG5pcldHcktHZWVIX3JHZExRb3NXbXB2ZF81MHhXQW5ZWXhHUlJoaEVuM2x5dno0dVlWRUlVdENIZWtyMVVjdGtEejJMejJa?oc=5",
     "time": "2027-01-01T00:51:56.000Z"
+   },
+   {
+    "title": "Storm Eric: Warning level 4 for parts of northern and eastern Switzerland",
+    "titleDe": "Sturm Eric: Warnstufe 4 für Teile der Nord- und Ostschweiz",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa0VUSWFHNDhvZWhvd1FjRjVMSGhwRVJVOUdHVjhGd3pnV19FMi1LYWdBckVqRVdzcURMbzNLSnI1ckVYa0JuUTVkU0xOQnZwQnNoeW1fQ3JhdFplQ1lFQmQ1S1lBR0ZRSlVsNjlaUkVWcGxFYzVSZ2VLOTFxMWNCUW1rbHRWY1RNOExtRHN2bDZfR2ZmMWxNeHo0SzJUQQ?oc=5",
+    "time": "2027-01-01T07:15:12.000Z"
+   },
+   {
+    "title": "Sports year 2027: Home World Cup in Crans-Montana, ice hockey start in the football stadium and world class Zurich",
+    "titleDe": "Sportjahr 2027: Heim-WM in Crans-Montana, Eishockey-Start im Fussballstadion und Weltklasse Zürich",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdml1VFFibmt0RFVJUFB6MUo1UGVnM3VkWlh2UVFsRzliV3o4eTM3elZ0REMtQU9VMnFGX0NYOVBXTFREd3ZmWWdOdkc4aFF5al83VC1Nb3VYS3FzME40SHVfT2xYcHc4T3dHZmpZWmprdXpMeFdWc3lSZXg2UV9NNmg5TGVGTWZ6dUZrSXZGSmRSWG5SMG5lWEZ4bS1qMWNmNV9aYjdJYi1WT1JreC1FLXJzaGc5S3pRbmc?oc=5",
+    "time": "2027-01-01T09:30:09.000Z"
    },
    {
     "title": "“Quite a regular event”: storm warning for Switzerland",
@@ -135,22 +135,6 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOF90NWNTRmR3S0U5ZG55US0yLXZSaHFQNF8xWURzOHRpRVFlVlN2Mmhrd0Z1ay1mUkQyemZodHFMWGswV01CSkpzT0FoVFkwd2VOQ1M1MjlTRzNadC0tbXdjMzJLbHFqQ0x2RUp6bkFRdnZWbWJiekFqV25IeU9FUU5wb1RaZFZranFmRmt6bHJaZlhXYjdWeGp4dVp4cTljZEN2RndQTTF3SEJ2NE5SNVhQNG9HNTA?oc=5",
     "time": "2026-12-31T12:42:07.000Z"
-   },
-   {
-    "title": "Sports year 2027: Home World Cup in Crans-Montana, ice hockey start in the football stadium and world class Zurich",
-    "titleDe": "Sportjahr 2027: Heim-WM in Crans-Montana, Eishockey-Start im Fussballstadion und Weltklasse Zürich",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdml1VFFibmt0RFVJUFB6MUo1UGVnM3VkWlh2UVFsRzliV3o4eTM3elZ0REMtQU9VMnFGX0NYOVBXTFREd3ZmWWdOdkc4aFF5al83VC1Nb3VYS3FzME40SHVfT2xYcHc4T3dHZmpZWmprdXpMeFdWc3lSZXg2UV9NNmg5TGVGTWZ6dUZrSXZGSmRSWG5SMG5lWEZ4bS1qMWNmNV9aYjdJYi1WT1JreC1FLXJzaGc5S3pRbmc?oc=5",
-    "time": "2027-01-01T09:30:09.000Z"
-   },
-   {
-    "title": "24-hour Migros in Herisau: Young couple moves away because of noise in the parking lot",
-    "titleDe": "24-Stunden-Migros in Herisau: Junges Paar zieht wegen Lärm auf dem Parkplatz weg",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWlBIYmo1ejN4TWJIS3dLLXpLWkV0WE5MemFJM0M1SG9PQ0NLZmp6aUY3NG5xeVhlSXZObFZaZVY0NWhKNG5RT201RkgzaG14YWl0bkt4aU15S1FuSHpxMGVFa2tCa3NvdWtoc3k2RjRzZGd1Q0I3dm52TDhGMFhPREhGRjcza3FFMS1aZ2l5djBTT2Nub3BicVA4YzdlMGdjLUhhSXByTzdoMnlKYkxz?oc=5",
-    "time": "2026-12-29T10:57:34.000Z"
    },
    {
     "title": "Horoscope",
@@ -171,6 +155,21 @@
     "time": "2027-01-01T08:54:41.000Z"
    },
    {
+    "title": "England face Ireland, France and Italy in World Cup warm-ups",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxxkl1kkwlo?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T10:00:07.000Z"
+   },
+   {
+    "title": "Barbeary starts for Saracens against former club Bath",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmn8891yl435o?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T14:51:56.000Z"
+   },
+   {
+    "title": "Glasgow's Brown agrees shock Edinburgh move",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm5yygedxn7no?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T12:17:38.000Z"
+   },
+   {
     "title": "Who makes our pundits' Lions women XV?",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-31T11:55:47.000Z"
@@ -189,27 +188,17 @@
     "title": "How the Welsh clubs line up in derbies to start 2027",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c3rrr0vlj1weo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-31T14:00:33.000Z"
-   },
-   {
-    "title": "MacGinty back for Bristol's New Year's Day trip to Gloucester",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmn8891yl435o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T13:42:53.000Z"
-   },
-   {
-    "title": "Can growing Dragons lose tag as Wales' bottom team?",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cklyynjd2en6o?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T08:28:48.000Z"
-   },
-   {
-    "title": "I expected more from Scarlets squad - boss Davies",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cxr55d4j9vnno?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-30T17:22:50.000Z"
    }
   ]
  },
  "cricket": {
   "live": [],
   "headlines": [
+   {
+    "title": "Patterson-White can handle decider - Atkinson",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T12:36:19.000Z"
+   },
    {
     "title": "Tribe could have lost some sight in right eye without Christmas operation",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss",
@@ -244,11 +233,6 @@
     "title": "South Africa's Markram fined after bat hits fan",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-29T15:11:28.000Z"
-   },
-   {
-    "title": "Stokesian Sonny shows he can handle the heat",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-28T19:06:37.000Z"
    }
   ]
  },
