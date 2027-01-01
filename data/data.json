@@ -1,24 +1,54 @@
 {
- "updated": "2026-12-31T20:10:51.089Z",
+ "updated": "2027-01-01T01:37:34.612Z",
  "water": {
   "rhein": {
-   "flow": 667.59,
+   "flow": 631.57,
    "temp": null,
-   "time": "2026-12-31T20:00:00.000Z"
+   "time": "2027-01-01T01:20:00.000Z"
   },
   "thunersee": {
-   "temp": 8,
+   "temp": 7.8,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2026-12-31T20:00:00.000Z"
+   "time": "2027-01-01T01:20:00.000Z"
   }
  },
  "news": {
   "bbc": [
    {
+    "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+    "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+    "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T22:01:34.000Z"
+   },
+   {
+    "title": "Energy bills rise for millions as new price cap kicks in",
+    "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+    "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T00:03:35.000Z"
+   },
+   {
     "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
     "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
     "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-31T17:53:40.000Z"
+   },
+   {
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T23:49:15.000Z"
+   },
+   {
+    "title": "Child killer Mary Bell has died",
+    "summary": "Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.",
+    "link": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T21:54:34.000Z"
+   },
+   {
+    "title": "Lifelong smoking ban for under-18s starts in UK",
+    "summary": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
+    "link": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T00:03:29.000Z"
    },
    {
     "title": "'This is no way to live': Cubans call for change after US strikes",
@@ -27,16 +57,10 @@
     "time": "2026-12-31T17:51:20.000Z"
    },
    {
-    "title": "Child killer Mary Bell has died, BBC understands",
-    "summary": "Bell killed two toddlers, Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.",
-    "link": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T20:04:20.000Z"
-   },
-   {
-    "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-    "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
-    "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T10:11:44.000Z"
+    "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+    "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+    "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T01:08:55.000Z"
    },
    {
     "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
@@ -45,40 +69,16 @@
     "time": "2026-12-31T12:34:04.000Z"
    },
    {
-    "title": "Trump signs legislation to ban Chinese cars from US market",
-    "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T07:20:23.000Z"
+    "title": "Stop young people being 'left behind', archbishop to say in new year speech",
+    "summary": "Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.",
+    "link": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T00:23:20.000Z"
    },
    {
-    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-    "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-    "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T12:33:17.000Z"
-   },
-   {
-    "title": "Mother found dead at Dulwich home helped women flee violence, family say",
-    "summary": "Melanie Carew's family say she \"always believed in the best of people\", after her death on Monday.",
-    "link": "https://www.bbc.co.uk/news/articles/cqvggpd251g3o?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T15:45:42.000Z"
-   },
-   {
-    "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-    "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T20:05:30.000Z"
-   },
-   {
-    "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-    "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-    "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T17:09:13.000Z"
-   },
-   {
-    "title": "Wildcats breed in England for first time in a century",
-    "summary": "The critically endangered species has been spotted after being released in Somerset in 2025.",
-    "link": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T16:30:59.000Z"
+    "title": "Murder arrest as Battersea stab victim named",
+    "summary": "The victim has been named as Jason Ellington. He was found with stab wounds in Battersea.",
+    "link": "https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo?at_medium=RSS&at_campaign=rss",
+    "time": "2026-12-31T21:08:31.000Z"
    },
    {
     "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
