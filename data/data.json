@@ -1,19 +1,25 @@
 {
- "updated": "2027-01-02T05:58:31.094Z",
+ "updated": "2027-01-02T13:30:13.330Z",
  "water": {
   "rhein": {
-   "flow": 716.34,
+   "flow": 663.45,
    "temp": null,
-   "time": "2027-01-02T05:40:00.000Z"
+   "time": "2027-01-02T13:20:00.000Z"
   },
   "thunersee": {
-   "temp": 7.7,
+   "temp": 7.6,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2027-01-02T05:40:00.000Z"
+   "time": "2027-01-02T13:20:00.000Z"
   }
  },
  "news": {
   "bbc": [
+   {
+    "title": "Watch: How fresh attacks on Iran by US and Israel have unfolded",
+    "summary": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
+    "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-02T11:15:04.000Z"
+   },
    {
     "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
     "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
@@ -24,25 +30,25 @@
     "title": "What we know about US and Israel's latest strikes on Iran",
     "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
     "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-02T03:30:48.000Z"
+    "time": "2027-01-02T12:31:31.000Z"
    },
    {
-    "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-    "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-    "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T23:42:46.000Z"
+    "title": "Middle East conflict could tip world closer to recession, economist warns",
+    "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says.",
+    "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-02T10:51:56.000Z"
    },
    {
-    "title": "We're hearing sirens and seeing flares: BBC reporter in Jerusalem",
-    "summary": "Iran has vowed a response to US-Israel strikes and air raid sirens have been heard across Israel.",
-    "link": "https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-02T05:01:01.000Z"
+    "title": "New snow and ice warnings issued as cold weather continues to grip UK",
+    "summary": "Storm Eric has moved away from the UK but cold weather continues, with ice and snow set to bring more travel disruption for some.",
+    "link": "https://www.bbc.co.uk/weather/articles/cmgqq3kwnpp2o?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-02T12:55:59.000Z"
    },
    {
-    "title": "Storm Eric brings snow and ice for parts of the UK",
-    "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
-    "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-02T03:28:08.000Z"
+    "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+    "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+    "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-02T06:01:22.000Z"
    },
    {
     "title": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
@@ -51,34 +57,28 @@
     "time": "2027-01-02T05:27:29.000Z"
    },
    {
-    "title": "Inside the Havana shipyard targeted by US strikes",
-    "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-    "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T17:12:38.000Z"
+    "title": "I kept my new year's resolution all year - here's how I did it",
+    "summary": "Four people who set goals at the start of this year and achieved them reveal how they did it.",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gglgdkk92o?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-02T01:12:28.000Z"
    },
    {
-    "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-    "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-    "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T17:37:50.000Z"
+    "title": "Dangerous drivers who kill could face lifetime driving ban",
+    "summary": "Transport Secretary Heidi Alexander says while causing death by dangerous driving can carry a heavy prison sentence, it is \"simply not right or fair\" those convicted can drive again under existing laws.",
+    "link": "https://www.bbc.co.uk/news/articles/c9144kmm5emyo?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-02T11:11:36.000Z"
    },
    {
-    "title": "Nigel Farage marries long-term partner Laure Ferrari",
-    "summary": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
-    "link": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T19:33:30.000Z"
+    "title": "Arrests after 52 dogs stolen from research site",
+    "summary": "Police detain seven people after dogs are taken from a company that breeds beagles for testing.",
+    "link": "https://www.bbc.co.uk/news/articles/c68jjgx81r8po?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-02T13:04:37.000Z"
    },
    {
-    "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
-    "summary": "Air raid alerts are sounding again in Kyiv after the 48-hour ceasefire ended.",
-    "link": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T21:47:59.000Z"
-   },
-   {
-    "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-    "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T22:20:53.000Z"
+    "title": "Raducanu helps GB win on her return from injury",
+    "summary": "Emma Raducanu returns from a near-seven month injury lay-off to help Great Britain start their United Cup campaign with a clean sweep against France.",
+    "link": "https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-02T06:59:27.000Z"
    },
    {
     "title": "How Pepsi lost its fizz in the soda wars",
@@ -113,8 +113,8 @@
     "time": "2027-01-01T00:51:56.000Z"
    },
    {
-    "title": "Fire protection in Crans-Montana: Interest in training quickly disappeared",
-    "titleDe": "Brandschutz nach Crans-Montana: Interesse an Schulungen schnell verflogen",
+    "title": "“After three weeks, interest in fire protection was gone”",
+    "titleDe": "«Nach drei Wochen war Interesse am Brandschutz weg»",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcE16a09kWVpQRWZjN1JvMWN2N002elRIZEV0ZDYtVnpwdTE4WVNaMjhWRWp2VUdNV1J2UFAwM0ZwQ3JiOVYxbktBYzl0cENBQS1BZDBZazJXYkhpY0c3TE9EV2RwdGVTMTY5c051Q0Nucm5wNGgzM2xqbnB1N2x0NThqRlVfcHNYNlJOd1U0bGMtempZUDQ1SXlIcnduUHpmVXZBU1dQRktoLURrRVdz?oc=5",
@@ -129,20 +129,20 @@
     "time": "2027-01-01T07:15:12.000Z"
    },
    {
-    "title": "Sports year 2027: Home World Cup in Crans-Montana, ice hockey start in the football stadium and world class Zurich",
-    "titleDe": "Sportjahr 2027: Heim-WM in Crans-Montana, Eishockey-Start im Fussballstadion und Weltklasse Zürich",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdml1VFFibmt0RFVJUFB6MUo1UGVnM3VkWlh2UVFsRzliV3o4eTM3elZ0REMtQU9VMnFGX0NYOVBXTFREd3ZmWWdOdkc4aFF5al83VC1Nb3VYS3FzME40SHVfT2xYcHc4T3dHZmpZWmprdXpMeFdWc3lSZXg2UV9NNmg5TGVGTWZ6dUZrSXZGSmRSWG5SMG5lWEZ4bS1qMWNmNV9aYjdJYi1WT1JreC1FLXJzaGc5S3pRbmc?oc=5",
-    "time": "2027-01-01T09:30:09.000Z"
-   },
-   {
     "title": "EU treaties: who benefits from whom - and what a no means",
     "titleDe": "EU-Verträge: Wer profitiert von wem – und was ein Nein bedeutet",
     "translated": true,
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbU1VSndwV0JDQUhNR0dYS2xST1FyajFYbXNKb21OS1lGdzlSWTFJRG9SUy1nYmQ5SXFfQkVHbWNoUi1IQVgxVElITHVzU2twLVY5dDFfX1NVYzk0OTZKNDZqN0hSQjZDQjNaa2RZNzNYS1pqVndWWGVGajdOR0dSckstd3IxYjJxQUFUQ0xySlhxV0VjMDdFOC1CbEtFYVdrak9FbXJYQlVrSnZhY19Sc2VBUnpNLUVfbUR4MTFxaw?oc=5",
     "time": "2027-01-02T03:58:19.000Z"
+   },
+   {
+    "title": "Sports year 2027: Home World Cup in Crans-Montana, ice hockey start in the football stadium and world class Zurich",
+    "titleDe": "Sportjahr 2027: Heim-WM in Crans-Montana, Eishockey-Start im Fussballstadion und Weltklasse Zürich",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdml1VFFibmt0RFVJUFB6MUo1UGVnM3VkWlh2UVFsRzliV3o4eTM3elZ0REMtQU9VMnFGX0NYOVBXTFREd3ZmWWdOdkc4aFF5al83VC1Nb3VYS3FzME40SHVfT2xYcHc4T3dHZmpZWmprdXpMeFdWc3lSZXg2UV9NNmg5TGVGTWZ6dUZrSXZGSmRSWG5SMG5lWEZ4bS1qMWNmNV9aYjdJYi1WT1JreC1FLXJzaGc5S3pRbmc?oc=5",
+    "time": "2027-01-01T09:30:09.000Z"
    },
    {
     "title": "“Quite a regular event”: storm warning for Switzerland",
@@ -174,14 +174,19 @@
   "matches": [],
   "headlines": [
    {
+    "title": "Babysitters & nappy-changing owner - England captain's rugby return",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ck30gy7z12m9o?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-02T07:31:00.000Z"
+   },
+   {
+    "title": "Gloucester excited by prospect Knight's composure",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckz770g0743ro?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-02T13:20:59.000Z"
+   },
+   {
     "title": "Will 2027 finally see a new name on the Rugby World Cup?",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno?at_medium=RSS&at_campaign=rss",
     "time": "2027-01-01T08:54:41.000Z"
-   },
-   {
-    "title": "Knight shines as Gloucester beat Bristol in snow",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxx248y7d0o?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T23:06:34.000Z"
    },
    {
     "title": "England face Ireland, France and Italy in World Cup warm-ups",
@@ -199,25 +204,25 @@
     "time": "2027-01-01T12:17:38.000Z"
    },
    {
+    "title": "Four-try Knight shines as Gloucester beat Bristol in snow",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxx248y7d0o?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T23:06:34.000Z"
+   },
+   {
     "title": "Who makes our pundits' Lions women XV?",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-31T11:55:47.000Z"
-   },
-   {
-    "title": "WRU optimistic but expects more financial losses",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cjvggp1k74zyo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T12:03:05.000Z"
-   },
-   {
-    "title": "Rugby Union Weekly",
-    "link": "https://www.bbc.co.uk/sounds/play/p0pwqh8r?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T01:00:00.000Z"
    }
   ]
  },
  "cricket": {
   "live": [],
   "headlines": [
+   {
+    "title": "The sidearm men - meet England's secret weapons",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-02T06:41:20.000Z"
+   },
    {
     "title": "Patterson-White can handle decider - Atkinson",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro?at_medium=RSS&at_campaign=rss",
@@ -252,11 +257,6 @@
     "title": "A collective top-order disappointment - SA-England player ratings",
     "link": "https://www.bbc.co.uk/sport/cricket/articles/cjzxxk2y4gx7o?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-29T13:06:40.000Z"
-   },
-   {
-    "title": "South Africa's Markram fined after bat hits fan",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-29T15:11:28.000Z"
    }
   ]
  },
