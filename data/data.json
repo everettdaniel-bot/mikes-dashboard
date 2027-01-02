@@ -1,19 +1,31 @@
 {
- "updated": "2027-01-01T18:07:27.676Z",
+ "updated": "2027-01-02T00:05:14.101Z",
  "water": {
   "rhein": {
-   "flow": 655.16,
+   "flow": 766.04,
    "temp": null,
-   "time": "2027-01-01T17:50:00.000Z"
+   "time": "2027-01-01T23:50:00.000Z"
   },
   "thunersee": {
-   "temp": 7.4,
+   "temp": 7.5,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2027-01-01T17:50:00.000Z"
+   "time": "2027-01-01T23:50:00.000Z"
   }
  },
  "news": {
   "bbc": [
+   {
+    "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+    "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+    "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T23:42:46.000Z"
+   },
+   {
+    "title": "Storm Eric brings snow and ice for parts of the UK",
+    "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+    "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T19:31:21.000Z"
+   },
    {
     "title": "Energy bills rise for millions as price cap jumps by 26%",
     "summary": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.",
@@ -21,10 +33,16 @@
     "time": "2027-01-01T10:43:50.000Z"
    },
    {
-    "title": "Watch: BBC reports from inside Havana shipyard targeted by US strikes",
+    "title": "Inside the Havana shipyard targeted by US strikes",
     "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
     "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
     "time": "2027-01-01T17:12:38.000Z"
+   },
+   {
+    "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+    "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+    "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T18:18:02.000Z"
    },
    {
     "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
@@ -33,28 +51,16 @@
     "time": "2027-01-01T17:37:50.000Z"
    },
    {
-    "title": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
-    "summary": "The Ukrainian military says six civilians have been killed since the 48-hour truce began on Wednesday evening.",
+    "title": "Nigel Farage marries long-term partner Laure Ferrari",
+    "summary": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
+    "link": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T19:33:30.000Z"
+   },
+   {
+    "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
+    "summary": "Air raid alerts are sounding again in Kyiv after the 48-hour ceasefire ended.",
     "link": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T14:22:43.000Z"
-   },
-   {
-    "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-    "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-    "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T15:21:46.000Z"
-   },
-   {
-    "title": "In pictures: World rings in new year with spectacular celebrations",
-    "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-    "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T11:47:07.000Z"
-   },
-   {
-    "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-    "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T16:22:45.000Z"
+    "time": "2027-01-01T21:47:59.000Z"
    },
    {
     "title": "Teen dies after car carrying seven people crashes",
@@ -63,28 +69,22 @@
     "time": "2027-01-01T12:26:53.000Z"
    },
    {
-    "title": "Lifelong smoking ban for under-18s starts in UK",
-    "summary": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
-    "link": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T00:03:29.000Z"
-   },
-   {
-    "title": "Man arrested over attempted rape of girl, 14",
-    "summary": "A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.",
-    "link": "https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T15:33:11.000Z"
-   },
-   {
-    "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
-    "summary": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
-    "link": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T13:48:33.000Z"
+    "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+    "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T22:20:53.000Z"
    },
    {
     "title": "As war drags on, what are Russians' hopes and fears for 2027?",
     "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
     "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
     "time": "2027-01-01T14:39:55.000Z"
+   },
+   {
+    "title": "In pictures: World rings in new year with spectacular celebrations",
+    "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+    "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T11:47:07.000Z"
    }
   ],
   "twenty": [
@@ -95,6 +95,14 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcV9mX3lHQjFVSnM0VXRxTVg4T3B3bUNSUWhjOW94dU5GVzNYM1gtMEFtS0hSQ1lMbEo0RkJlUkJTOFRmM0kxcExlZWFMTlRIV2FxYmRMSzAteVctTTJfcjNUN2F4Qnc0ajEwNDZMeHQ2NG1KOXRHQ1pNQVVObWlXS3pwRktOWGFQQ0hNdU95NFNDNC1ic0R6aTFQNlp3Vmg1WHZN?oc=5",
     "time": "2026-12-31T12:32:34.000Z"
+   },
+   {
+    "title": "“I’m shocked”: This is how the community experienced Storm Eric",
+    "titleDe": "«Bin schockiert»: So erlebt die Community das Sturmtief Eric",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU1dISUFyUktNNVB5Ynp5LVVVM0JZSUEyVzl1NEJNd0hfLXlfazlUTU9OVDB1MVA3YTFQdUh4YVVSYndDTXl5NWFqbjRJVzVSb3Q2Y3J5dVBOcjJfb0k1RGxRLXQyMUpMNmtTVDBfMHdObk4xZTh6WHo1LTBZUjQteEVlbXBQZW1vRnYzWGJuX0NjNkd3OFAxVmVKNlNMY244OW5J?oc=5",
+    "time": "2027-01-01T21:15:03.000Z"
    },
    {
     "title": "News & Events from December 19, 2026",
@@ -137,6 +145,14 @@
     "time": "2026-12-31T12:42:07.000Z"
    },
    {
+    "title": "News & Events from December 21, 2026",
+    "titleDe": "Nachrichten & Ereignisse vom 21. Dezember 2026",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IRzhIVWdTZUFZbUlPZ0VUcFRIbFdYakVOeGVEaUQ2NXZpb2E3b2pUZkdZLTFOTXE3cEtVWmtqaEs2a3NfenZ5ODBMZ3djUlJk?oc=5",
+    "time": "2027-01-01T19:50:26.000Z"
+   },
+   {
     "title": "Horoscope",
     "titleDe": "Horoscope",
     "translated": true,
@@ -153,6 +169,11 @@
     "title": "Will 2027 finally see a new name on the Rugby World Cup?",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno?at_medium=RSS&at_campaign=rss",
     "time": "2027-01-01T08:54:41.000Z"
+   },
+   {
+    "title": "Knight shines as Gloucester beat Bristol in snow",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxx248y7d0o?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-01T23:06:34.000Z"
    },
    {
     "title": "England face Ireland, France and Italy in World Cup warm-ups",
@@ -183,11 +204,6 @@
     "title": "Rugby Union Weekly",
     "link": "https://www.bbc.co.uk/sounds/play/p0pwqh8r?at_medium=RSS&at_campaign=rss",
     "time": "2026-12-31T01:00:00.000Z"
-   },
-   {
-    "title": "How the Welsh clubs line up in derbies to start 2027",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c3rrr0vlj1weo?at_medium=RSS&at_campaign=rss",
-    "time": "2026-12-31T14:00:33.000Z"
    }
   ]
  },
