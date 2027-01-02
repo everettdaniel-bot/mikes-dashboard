@@ -1,19 +1,31 @@
 {
- "updated": "2027-01-02T00:05:14.101Z",
+ "updated": "2027-01-02T05:58:31.094Z",
  "water": {
   "rhein": {
-   "flow": 766.04,
+   "flow": 716.34,
    "temp": null,
-   "time": "2027-01-01T23:50:00.000Z"
+   "time": "2027-01-02T05:40:00.000Z"
   },
   "thunersee": {
-   "temp": 7.5,
+   "temp": 7.7,
    "source": "Aare at Thun, where it leaves the lake (FOEN)",
-   "time": "2027-01-01T23:50:00.000Z"
+   "time": "2027-01-02T05:40:00.000Z"
   }
  },
  "news": {
   "bbc": [
+   {
+    "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+    "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+    "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-02T03:28:53.000Z"
+   },
+   {
+    "title": "What we know about US and Israel's latest strikes on Iran",
+    "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+    "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-02T03:30:48.000Z"
+   },
    {
     "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
     "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
@@ -21,28 +33,28 @@
     "time": "2027-01-01T23:42:46.000Z"
    },
    {
-    "title": "Storm Eric brings snow and ice for parts of the UK",
-    "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
-    "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T19:31:21.000Z"
+    "title": "We're hearing sirens and seeing flares: BBC reporter in Jerusalem",
+    "summary": "Iran has vowed a response to US-Israel strikes and air raid sirens have been heard across Israel.",
+    "link": "https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-02T05:01:01.000Z"
    },
    {
-    "title": "Energy bills rise for millions as price cap jumps by 26%",
-    "summary": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.",
-    "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T10:43:50.000Z"
+    "title": "Storm Eric brings snow and ice for parts of the UK",
+    "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
+    "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-02T03:28:08.000Z"
+   },
+   {
+    "title": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
+    "summary": "The opener of the latest series has attracted positive reviews from critics.",
+    "link": "https://www.bbc.co.uk/news/articles/c90kk3nxrxl5o?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-02T05:27:29.000Z"
    },
    {
     "title": "Inside the Havana shipyard targeted by US strikes",
     "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
     "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
     "time": "2027-01-01T17:12:38.000Z"
-   },
-   {
-    "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-    "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
-    "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T18:18:02.000Z"
    },
    {
     "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
@@ -63,28 +75,16 @@
     "time": "2027-01-01T21:47:59.000Z"
    },
    {
-    "title": "Teen dies after car carrying seven people crashes",
-    "summary": "Police make five arrests in connection with the crash in the early hours of New Year's Day.",
-    "link": "https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T12:26:53.000Z"
-   },
-   {
     "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
     "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
     "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
     "time": "2027-01-01T22:20:53.000Z"
    },
    {
-    "title": "As war drags on, what are Russians' hopes and fears for 2027?",
-    "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
-    "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T14:39:55.000Z"
-   },
-   {
-    "title": "In pictures: World rings in new year with spectacular celebrations",
-    "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-    "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-    "time": "2027-01-01T11:47:07.000Z"
+    "title": "How Pepsi lost its fizz in the soda wars",
+    "summary": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
+    "link": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+    "time": "2027-01-02T01:07:52.000Z"
    }
   ],
   "twenty": [
@@ -113,6 +113,14 @@
     "time": "2027-01-01T00:51:56.000Z"
    },
    {
+    "title": "Fire protection in Crans-Montana: Interest in training quickly disappeared",
+    "titleDe": "Brandschutz nach Crans-Montana: Interesse an Schulungen schnell verflogen",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcE16a09kWVpQRWZjN1JvMWN2N002elRIZEV0ZDYtVnpwdTE4WVNaMjhWRWp2VUdNV1J2UFAwM0ZwQ3JiOVYxbktBYzl0cENBQS1BZDBZazJXYkhpY0c3TE9EV2RwdGVTMTY5c051Q0Nucm5wNGgzM2xqbnB1N2x0NThqRlVfcHNYNlJOd1U0bGMtempZUDQ1SXlIcnduUHpmVXZBU1dQRktoLURrRVdz?oc=5",
+    "time": "2027-01-02T03:57:27.000Z"
+   },
+   {
     "title": "Storm Eric: Warning level 4 for parts of northern and eastern Switzerland",
     "titleDe": "Sturm Eric: Warnstufe 4 für Teile der Nord- und Ostschweiz",
     "translated": true,
@@ -127,6 +135,14 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdml1VFFibmt0RFVJUFB6MUo1UGVnM3VkWlh2UVFsRzliV3o4eTM3elZ0REMtQU9VMnFGX0NYOVBXTFREd3ZmWWdOdkc4aFF5al83VC1Nb3VYS3FzME40SHVfT2xYcHc4T3dHZmpZWmprdXpMeFdWc3lSZXg2UV9NNmg5TGVGTWZ6dUZrSXZGSmRSWG5SMG5lWEZ4bS1qMWNmNV9aYjdJYi1WT1JreC1FLXJzaGc5S3pRbmc?oc=5",
     "time": "2027-01-01T09:30:09.000Z"
+   },
+   {
+    "title": "EU treaties: who benefits from whom - and what a no means",
+    "titleDe": "EU-Verträge: Wer profitiert von wem – und was ein Nein bedeutet",
+    "translated": true,
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbU1VSndwV0JDQUhNR0dYS2xST1FyajFYbXNKb21OS1lGdzlSWTFJRG9SUy1nYmQ5SXFfQkVHbWNoUi1IQVgxVElITHVzU2twLVY5dDFfX1NVYzk0OTZKNDZqN0hSQjZDQjNaa2RZNzNYS1pqVndWWGVGajdOR0dSckstd3IxYjJxQUFUQ0xySlhxV0VjMDdFOC1CbEtFYVdrak9FbXJYQlVrSnZhY19Sc2VBUnpNLUVfbUR4MTFxaw?oc=5",
+    "time": "2027-01-02T03:58:19.000Z"
    },
    {
     "title": "“Quite a regular event”: storm warning for Switzerland",
@@ -151,14 +167,6 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IRzhIVWdTZUFZbUlPZ0VUcFRIbFdYakVOeGVEaUQ2NXZpb2E3b2pUZkdZLTFOTXE3cEtVWmtqaEs2a3NfenZ5ODBMZ3djUlJk?oc=5",
     "time": "2027-01-01T19:50:26.000Z"
-   },
-   {
-    "title": "Horoscope",
-    "titleDe": "Horoscope",
-    "translated": true,
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE80T0RBb2ZVeVRMUnZlSDdFQkl2ZDNyYllmcmxicERSaC1fdGVFSURVOTNGMDRRN1ZTdU12R3JRaGU?oc=5",
-    "time": "2026-12-30T20:17:10.000Z"
    }
   ]
  },
